@@ -232,12 +232,18 @@
 1 FAMS @F204@
 1 FAMS @F205@
 1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE The sacred mirror Yata no Kagami, which stands for Amaterasu, was kept in the palace until his reign. After a series of plagues he was afraid to hav
+2 CONC e such a power so near, and entrusted the mirror to his daughter Toyosukiiri-hime, who took it to the village of Kasanui.
+2 CONT https://en.wikipedia.org/wiki/Yata_no_Kagami
 1 SOUR @S2@
 2 PAGE Emperor Sujin
+1 SOUR @S2@
+2 PAGE Yata no Kagami
 1 SOUR @S4@
 2 PAGE 崇神天皇
 1 SOUR @S3@
 2 PAGE Q333530
+1 OBJE @M1@
 0 @I11@ INDI
 1 NAME 11. Suinin
 1 SEX M
@@ -260,12 +266,18 @@
 1 FAMS @F214@
 1 FAMS @F246@
 1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE He had his daughter Yamato-hime find a lasting home for Amaterasu, whom the sacred mirror Yata no Kagami stands for. She chose Ise, where the mirror i
+2 CONC s said to be kept today.
+2 CONT https://en.wikipedia.org/wiki/Yata_no_Kagami
 1 SOUR @S2@
 2 PAGE Emperor Suinin
+1 SOUR @S2@
+2 PAGE Yata no Kagami
 1 SOUR @S4@
 2 PAGE 垂仁天皇
 1 SOUR @S3@
 2 PAGE Q314850
+1 OBJE @M1@
 0 @I12@ INDI
 1 NAME 12. Keikō
 1 SEX M
@@ -3829,13 +3841,20 @@
 2 DATE INT 860 B.C. (860 BC or before)
 1 FAMS @F176@
 1 NOTE A deity, or a child of deities, in the old chronicles.
+1 NOTE The sacred bronze mirror Yata no Kagami stands for her. In the chronicles, the other gods held it up to draw her out of the cave she was hiding in, an
+2 CONC d she later gave it to her grandson Ninigi, to honor as herself. It's one of the three treasures of the imperial house, and is said to be kept at he
+2 CONC r shrine in Ise, where the public can't see it.
+2 CONT https://en.wikipedia.org/wiki/Yata_no_Kagami
 1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Amaterasu
+1 SOUR @S2@
+2 PAGE Yata no Kagami
 1 SOUR @S4@
 2 PAGE 天照大神
 1 SOUR @S3@
 2 PAGE Q455602
+1 OBJE @M1@
 0 @I197@ INDI
 1 NAME Ame no Oshihomimi
 1 SEX M
@@ -3862,13 +3881,19 @@
 1 FAMC @F177@
 1 FAMS @F178@
 1 NOTE A deity, or a child of deities, in the old chronicles.
+1 NOTE Amaterasu gave him the sacred bronze mirror Yata no Kagami, with a jewel and a sword, when he came down from heaven to rule. She told him to honor th
+2 CONC e mirror as herself. The three became the treasures of the imperial house.
+2 CONT https://en.wikipedia.org/wiki/Yata_no_Kagami
 1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Ninigi-no-Mikoto
+1 SOUR @S2@
+2 PAGE Yata no Kagami
 1 SOUR @S4@
 2 PAGE ニニギ
 1 SOUR @S3@
 2 PAGE Q1056017
+1 OBJE @M1@
 0 @I199@ INDI
 1 NAME Konohanasakuya-hime
 1 SEX F
@@ -4822,14 +4847,20 @@
 1 DEAT Y
 1 FAMC @F204@
 1 NOTE The first to serve Amaterasu outside the palace, as the high priestesses of Ise later did.
+1 NOTE Her father, Emperor Sujin, entrusted her with the sacred mirror Yata no Kagami, which stands for Amaterasu. She took it from the palace to the villag
+2 CONC e of Kasanui.
+2 CONT https://en.wikipedia.org/wiki/Yata_no_Kagami
 1 SOUR @S6@
 2 PAGE Volume 5
 1 SOUR @S2@
 2 PAGE Toyosukiirihime
+1 SOUR @S2@
+2 PAGE Yata no Kagami
 1 SOUR @S4@
 2 PAGE 豊鍬入姫命
 1 SOUR @S3@
 2 PAGE Q10532771
+1 OBJE @M1@
 0 @I275@ INDI
 1 NAME Owari no Ōama-hime
 1 SEX F
@@ -4948,14 +4979,20 @@
 1 DEAT Y
 1 FAMC @F11@
 1 NOTE Said to have founded the Ise Shrine.
+1 NOTE She followed Toyosukiiri-hime in caring for the sacred mirror Yata no Kagami, which stands for Amaterasu, and took it from place to place until Amater
+2 CONC asu chose Ise. The shrine there is said to keep it today.
+2 CONT https://en.wikipedia.org/wiki/Yata_no_Kagami
 1 SOUR @S6@
 2 PAGE Volume 6
 1 SOUR @S2@
 2 PAGE Yamatohime-no-mikoto
+1 SOUR @S2@
+2 PAGE Yata no Kagami
 1 SOUR @S4@
 2 PAGE 倭姫命
 1 SOUR @S3@
 2 PAGE Q4388732
+1 OBJE @M1@
 0 @I285@ INDI
 1 NAME Wakakiniirihiko
 1 SEX M
@@ -7026,4 +7063,9 @@
 1 TITL Kojiki, finished in 712. As given on Japanese Wikipedia
 1 PUBL https://ja.wikipedia.org/wiki/古事記
 1 NOTE Read on 30 December 2026.
+0 @M1@ OBJE
+1 FILE https://upload.wikimedia.org/wikipedia/commons/e/ef/Yata_no_Kagami%2C_artist_impression.png
+2 FORM png
+2 TITL Yata no Kagami mirror. (Artist's impression)
+1 NOTE https://en.wikipedia.org/wiki/Yata_no_Kagami
 0 TRLR

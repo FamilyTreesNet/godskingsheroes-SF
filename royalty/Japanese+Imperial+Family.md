@@ -16,7 +16,19 @@ The line of emperors now goes back past 1. Jimmu to Amaterasu, the goddess of th
 - **The years** are births. Jimmu's is the traditional one. The earlier ones are our estimates, counting back 30 years for each generation from his birth, only to show where these people belong in time. No source gives them, so the family file has them as "860 BC or before", with a note on each person. The Nihon Shoki counts far longer: in its [volume 3](https://zh.wikisource.org/wiki/日本書紀/卷第三), Jimmu says that more than 1,792,470 years have passed since his ancestor came down from heaven.
 - **Fighting with the sun:** the Nihon Shoki says Jimmu lost a battle while facing east, into the sun. He then went around to the other coast, and attacked toward the west with the sun behind him.
 - **His brothers** Itsuse <!-- I205 --> (died 663 BC by the traditional count), Inahi <!-- I206 --> and Mikeirino <!-- I207 --> were added too.
+- **The mirror:** [Yata no Kagami](https://en.wikipedia.org/wiki/Yata_no_Kagami), the bronze mirror among the three treasures, stands for Amaterasu. The table below has the people in its story, and the family file has a note and a picture for each of them. The picture is an [artist's impression](https://commons.wikimedia.org/wiki/File:Yata_no_Kagami,_artist_impression.png) from Wikimedia Commons, in the public domain, since the public can't see the mirror.
 - **Legend, not history:** the people before Jimmu are gods or children of gods, and no evidence has been found that Jimmu himself existed. Jimmu's own dates are traditional.
+
+## The sacred mirror
+
+| Person | Part in the mirror's story |
+|---|---|
+| Amaterasu <!-- I196 --> | The other gods held it up to draw her out of a cave. She later gave it to Ninigi, to honor as herself |
+| Ninigi <!-- I198 --> | Brought it down from heaven, with the jewel and the sword |
+| 10. Sujin <!-- I10 --> | Was afraid to keep it in the palace after a series of plagues, and entrusted it to his daughter |
+| Toyosukiiri-hime <!-- I274 --> | Took it to the village of Kasanui |
+| 11. Suinin <!-- I11 --> | Had his daughter find it a lasting home |
+| Yamato-hime <!-- I284 --> | Took it from place to place until Amaterasu chose Ise, where it is said to be kept today |
 
 # Initial Tree Updates - Dates and locations added
 
