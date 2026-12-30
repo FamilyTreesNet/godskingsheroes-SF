@@ -1,9 +1,15 @@
 0 HEAD
-1 SOUR PAF 2.2
-1 DEST PAF
-1 DATE 03 MAR 95
-1 FILE p-imp.ged      from japan.prn     
-1 CHAR ANSEL
+1 SOUR GODSKINGSHEROES
+2 NAME Godskingsheroes
+1 DATE 30 DEC 2026
+1 SUBM @S1@
+1 FILE Japanese+Imperial+Family.ged
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 NOTE Compiled by Doug White, 3 March 1995. Revised in December 2026.
+2 CONT More about the sources is in Japanese+Imperial+Family.md.
 0 @S1@ SUBM
 1 NAME Doug White
 1 ADDR School Social Science
@@ -11,1041 +17,6050 @@
 2 CONT Internet Email address: drwhite@uci.edu
 1 PHON 714-824-5893
 0 @I1@ INDI
-1 NAME 1. Jimmu                                
+1 NAME 1. Jimmu
 1 SEX M
+1 TITL 1st Emperor of Japan
+2 DATE FROM 660 B.C. TO 585 B.C.
+1 BIRT
+2 DATE CAL 711 B.C.
+1 DEAT
+2 DATE CAL 585 B.C.
+1 BURI
+2 PLAC Unebi-yama no ushitora no sumi no misasagi, Kashihara, Nara, Japan
+2 SOUR @S5@
+1 FAMC @F180@
 1 FAMS @F1@
+1 FAMS @F181@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE His birth is also given as 721 BC.
+1 SOUR @S2@
+2 PAGE Emperor Jimmu
+1 SOUR @S4@
+2 PAGE 神武天皇
+1 SOUR @S3@
+2 PAGE Q200188
 0 @I2@ INDI
-1 NAME 2. Suizei                               
+1 NAME 2. Suizei
 1 SEX M
-1 FAMS @F2@
+1 TITL 2nd Emperor of Japan
+2 DATE FROM 581 B.C. TO 549 B.C.
+1 BIRT
+2 DATE CAL 632 B.C.
+1 DEAT
+2 DATE CAL 549 B.C.
+1 BURI
+2 PLAC Tsukida no oka no e no misasagi, Kashihara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F1@
+1 FAMS @F2@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Suizei
+1 SOUR @S4@
+2 PAGE 綏靖天皇
+1 SOUR @S3@
+2 PAGE Q313321
 0 @I3@ INDI
-1 NAME 3. Annei                                
+1 NAME 3. Annei
 1 SEX M
-1 FAMS @F3@
+1 TITL 3rd Emperor of Japan
+2 DATE FROM 549 B.C. TO 511 B.C.
+1 BIRT
+2 DATE CAL 567 B.C.
+1 DEAT
+2 DATE CAL 511 B.C.
+1 BURI
+2 PLAC Unebi-yama no hitsujisaru no mihodo no i no e no misasagi, Kashihara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F2@
+1 FAMS @F3@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Annei
+1 SOUR @S4@
+2 PAGE 安寧天皇
+1 SOUR @S3@
+2 PAGE Q313345
 0 @I4@ INDI
-1 NAME 4. Itoku                                
+1 NAME 4. Itoku
 1 SEX M
-1 FAMS @F4@
+1 TITL 4th Emperor of Japan
+2 DATE FROM 510 B.C. TO 477 B.C.
+1 BIRT
+2 DATE CAL 553 B.C.
+1 DEAT
+2 DATE CAL 477 B.C.
+1 BURI
+2 PLAC Unebi-yama no minami no manago no tani no e no misasagi, Kashihara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F3@
+1 FAMS @F4@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Itoku
+1 SOUR @S4@
+2 PAGE 懿徳天皇
+1 SOUR @S3@
+2 PAGE Q271536
 0 @I5@ INDI
-1 NAME 5. K?sh?                                
+1 NAME 5. Kōshō
 1 SEX M
-1 FAMS @F5@
+1 TITL 5th Emperor of Japan
+2 DATE FROM 475 B.C. TO 393 B.C.
+1 BIRT
+2 DATE CAL 501 B.C.
+1 DEAT
+2 DATE CAL 393 B.C.
+1 BURI
+2 PLAC Waki no kami no hakata no yama no e no misasagi, Gose, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F4@
+1 FAMS @F5@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Kōshō
+1 SOUR @S4@
+2 PAGE 孝昭天皇
+1 SOUR @S3@
+2 PAGE Q312841
 0 @I6@ INDI
-1 NAME 6. K?an                                 
+1 NAME 6. Kōan
 1 SEX M
-1 FAMS @F6@
+1 TITL 6th Emperor of Japan
+2 DATE FROM 392 B.C. TO 291 B.C.
+1 BIRT
+2 DATE CAL 427 B.C.
+1 DEAT
+2 DATE CAL 291 B.C.
+1 BURI
+2 PLAC Tamate no oka no e no misasagi, Gose, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F5@
+1 FAMS @F6@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Kōan
+1 SOUR @S4@
+2 PAGE 孝安天皇
+1 SOUR @S3@
+2 PAGE Q312821
 0 @I7@ INDI
-1 NAME 7. K?rei                                
+1 NAME 7. Kōrei
 1 SEX M
-1 FAMS @F7@
+1 TITL 7th Emperor of Japan
+2 DATE FROM 290 B.C. TO 215 B.C.
+1 BIRT
+2 DATE CAL 342 B.C.
+1 DEAT
+2 DATE CAL 215 B.C.
+1 BURI
+2 PLAC Kataoka no umasaka no misasagi, Ōji, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F6@
+1 FAMS @F7@
+1 FAMS @F186@
+1 FAMS @F188@
+1 FAMS @F189@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Kōrei
+1 SOUR @S4@
+2 PAGE 孝霊天皇
+1 SOUR @S3@
+2 PAGE Q313041
 0 @I8@ INDI
-1 NAME 8. K?gen                                
+1 NAME 8. Kōgen
 1 SEX M
-1 FAMS @F8@
+1 TITL 8th Emperor of Japan
+2 DATE FROM 214 B.C. TO 158 B.C.
+1 BIRT
+2 DATE CAL 273 B.C.
+1 DEAT
+2 DATE CAL 158 B.C.
+1 BURI
+2 PLAC Tsurugi no ike no shima no e no misasagi, Kashihara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F7@
+1 FAMS @F8@
+1 FAMS @F190@
+1 FAMS @F191@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Kōgen
+1 SOUR @S4@
+2 PAGE 孝元天皇
+1 SOUR @S3@
+2 PAGE Q333572
 0 @I9@ INDI
-1 NAME 9. Kaika                                
+1 NAME 9. Kaika
 1 SEX M
-1 FAMS @F9@
+1 TITL 9th Emperor of Japan
+2 DATE FROM 157 B.C. TO 98 B.C.
+1 BIRT
+2 DATE CAL 208 B.C.
+1 DEAT
+2 DATE CAL 98 B.C.
+1 BURI
+2 PLAC Kasuga no izakawa no saka no e no misasagi, Nara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F8@
+1 FAMS @F9@
+1 FAMS @F194@
+1 FAMS @F195@
+1 FAMS @F196@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Kaika
+1 SOUR @S4@
+2 PAGE 開化天皇
+1 SOUR @S3@
+2 PAGE Q333548
 0 @I10@ INDI
-1 NAME 10. Sujin                               
+1 NAME 10. Sujin
 1 SEX M
-1 FAMS @F10@
+1 TITL 10th Emperor of Japan
+2 DATE FROM 97 B.C. TO 30 B.C.
+1 BIRT
+2 DATE CAL 148 B.C.
+1 DEAT
+2 DATE CAL 30 B.C.
+1 BURI
+2 PLAC Yamanobe no michi no magari no oka no e no misasagi, Tenri, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F9@
+1 FAMS @F10@
+1 FAMS @F204@
+1 FAMS @F205@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Sujin
+1 SOUR @S4@
+2 PAGE 崇神天皇
+1 SOUR @S3@
+2 PAGE Q333530
 0 @I11@ INDI
-1 NAME 11. Suinin                              
+1 NAME 11. Suinin
 1 SEX M
-1 FAMS @F11@
+1 TITL 11th Emperor of Japan
+2 DATE FROM 29 B.C. TO 70
+1 BIRT
+2 DATE CAL 69 B.C.
+1 DEAT
+2 DATE CAL 70
+1 BURI
+2 PLAC Sugawara no fushimi no higashi no misasagi, Nara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F10@
+1 FAMS @F11@
+1 FAMS @F206@
+1 FAMS @F209@
+1 FAMS @F210@
+1 FAMS @F212@
+1 FAMS @F213@
+1 FAMS @F214@
+1 FAMS @F246@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Suinin
+1 SOUR @S4@
+2 PAGE 垂仁天皇
+1 SOUR @S3@
+2 PAGE Q314850
 0 @I12@ INDI
-1 NAME 12. Keik?                               
+1 NAME 12. Keikō
 1 SEX M
-1 FAMS @F12@
+1 TITL 12th Emperor of Japan
+2 DATE FROM 71 TO 130
+1 BIRT
+2 DATE CAL 13 B.C.
+1 DEAT
+2 DATE CAL 130
+1 BURI
+2 PLAC Yamanobe no michi no e no misasagi, Tenri, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F11@
+1 FAMS @F12@
+1 FAMS @F216@
+1 FAMS @F219@
+1 FAMS @F220@
+1 FAMS @F221@
+1 FAMS @F222@
+1 FAMS @F223@
+1 FAMS @F224@
+1 FAMS @F225@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE His birth is also given as 60.
+1 SOUR @S2@
+2 PAGE Emperor Keikō
+1 SOUR @S4@
+2 PAGE 景行天皇
+1 SOUR @S3@
+2 PAGE Q329723
 0 @I13@ INDI
-1 NAME 13. Seimu                               
+1 NAME 13. Seimu
 1 SEX M
-1 FAMS @F13@
+1 TITL 13th Emperor of Japan
+2 DATE FROM 131 TO 190
+1 BIRT
+2 DATE CAL 84
+1 DEAT
+2 DATE CAL 190
+1 BURI
+2 PLAC Saki no tatanami no ike no shiri no misasagi, Nara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F12@
+1 FAMS @F226@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Seimu
+1 SOUR @S4@
+2 PAGE 成務天皇
+1 SOUR @S3@
+2 PAGE Q316672
 0 @I14@ INDI
-1 NAME Brother                                 
+1 NAME Yamato Takeru
 1 SEX M
+1 DEAT Y
+1 BURI
+2 PLAC Nobono tomb, Kameyama, Mie, Japan
+2 SOUR @S5@
+1 FAMC @F216@
 1 FAMS @F14@
-1 FAMC @F12@
+1 FAMS @F227@
+1 FAMS @F228@
+1 FAMS @F229@
+1 FAMS @F230@
+1 FAMS @F247@
+1 NOTE Old chronicles put his death around 111 to 113, long before the birth they give for his son Chūai, so no dates are given here.
+1 SOUR @S2@
+2 PAGE Yamato Takeru
+1 SOUR @S4@
+2 PAGE ヤマトタケル
+1 SOUR @S3@
+2 PAGE Q461258
 0 @I15@ INDI
-1 NAME 14. Chuai                               
+1 NAME 14. Chūai
 1 SEX M
-1 FAMS @F15@
+1 TITL 14th Emperor of Japan
+2 DATE FROM 192 TO 200
+1 BIRT
+2 DATE CAL 149
+1 DEAT
+2 DATE CAL 200
+1 BURI
+2 PLAC Ega no nagano no nishi no misasagi, Fujiidera, Osaka, Japan
+2 SOUR @S5@
 1 FAMC @F14@
+1 FAMS @F15@
+1 FAMS @F234@
+1 FAMS @F235@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Chūai
+1 SOUR @S4@
+2 PAGE 仲哀天皇
+1 SOUR @S3@
+2 PAGE Q179971
 0 @I16@ INDI
-1 NAME 15. ?jin                                
+1 NAME 15. Ōjin
 1 SEX M
-1 FAMS @F16@
+1 TITL 15th Emperor of Japan
+2 DATE FROM 270 TO 310
+1 BIRT
+2 DATE CAL 201
+2 PLAC Umi, Fukuoka, Japan
+1 DEAT
+2 DATE CAL 310
+1 BURI
+2 PLAC Ega no mofushi no oka no misasagi, Habikino, Osaka, Japan
+2 SOUR @S5@
 1 FAMC @F15@
+1 FAMS @F16@
+1 FAMS @F238@
+1 FAMS @F239@
+1 FAMS @F240@
+1 FAMS @F241@
+1 FAMS @F243@
+1 FAMS @F244@
+1 FAMS @F245@
+1 FAMS @F248@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Ōjin
+1 SOUR @S4@
+2 PAGE 応神天皇
+1 SOUR @S3@
+2 PAGE Q317997
 0 @I17@ INDI
-1 NAME 16. Nintoku                             
+1 NAME 16. Nintoku
 1 SEX M
-1 FAMS @F17@
+1 TITL 16th Emperor of Japan
+2 DATE FROM 313 TO 399
+1 BIRT
+2 DATE CAL 290
+1 DEAT
+2 DATE CAL 399
+1 BURI
+2 PLAC Mozu no mimihara no naka no misasagi, Sakai, Osaka, Japan
+2 SOUR @S5@
 1 FAMC @F16@
+1 FAMS @F17@
+1 FAMS @F249@
+1 FAMS @F250@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Nintoku
+1 SOUR @S4@
+2 PAGE 仁徳天皇
+1 SOUR @S3@
+2 PAGE Q313119
 0 @I18@ INDI
-1 NAME 17. Richu                               
+1 NAME 17. Richū
 1 SEX M
+1 TITL 17th Emperor of Japan
+2 DATE FROM 400 TO 405
+1 BIRT
+2 DATE CAL 336
+1 DEAT
+2 DATE CAL 405
+1 BURI
+2 PLAC Mozu no mimihara no minami no misasagi, Sakai, Osaka, Japan
+2 SOUR @S5@
+1 FAMC @F17@
 1 FAMS @F18@
-1 FAMC @F17@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Richū
+1 SOUR @S4@
+2 PAGE 履中天皇
+1 SOUR @S3@
+2 PAGE Q329704
 0 @I19@ INDI
-1 NAME 18. Hanzei                              
+1 NAME 18. Hanzei
 1 SEX M
-1 FAMS @F19@
+1 TITL 18th Emperor of Japan
+2 DATE FROM 406 TO 411
+1 BIRT
+2 DATE CAL 352
+1 DEAT
+2 DATE CAL 410
+1 BURI
+2 PLAC Mozu no mimihara no kita no misasagi, Sakai, Osaka, Japan
+2 SOUR @S5@
 1 FAMC @F17@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Hanzei
+1 SOUR @S4@
+2 PAGE 反正天皇
+1 SOUR @S3@
+2 PAGE Q329769
 0 @I20@ INDI
-1 NAME 19. Ingy?                               
+1 NAME 19. Ingyō
 1 SEX M
+1 TITL 19th Emperor of Japan
+2 DATE FROM 411 TO 453
+1 BIRT
+2 DATE ABT 375
+1 DEAT
+2 DATE CAL 453
+1 BURI
+2 PLAC Ega no nagano no kita no misasagi, Fujiidera, Osaka, Japan
+2 SOUR @S5@
+1 FAMC @F17@
 1 FAMS @F20@
-1 FAMC @F17@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Ingyō
+1 SOUR @S4@
+2 PAGE 允恭天皇
+1 SOUR @S3@
+2 PAGE Q349258
 0 @I21@ INDI
-1 NAME 20. Ank?                                
+1 NAME 20. Ankō
 1 SEX M
-1 FAMS @F21@
+1 TITL 20th Emperor of Japan
+2 DATE FROM 453 TO 456
+1 BIRT
+2 DATE CAL 400
+1 DEAT
+2 DATE CAL 456
+1 BURI
+2 PLAC Sugawara no fushimi no nishi no misasagi, Nara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F20@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Ankō
+1 SOUR @S4@
+2 PAGE 安康天皇
+1 SOUR @S3@
+2 PAGE Q361010
 0 @I22@ INDI
-1 NAME 21. Yuryaku                             
+1 NAME 21. Yūryaku
 1 SEX M
-1 FAMS @F22@
+1 TITL 21st Emperor of Japan
+2 DATE FROM 456 TO 479
+1 BIRT
+2 DATE CAL 418
+1 DEAT
+2 DATE CAL 479
+1 BURI
+2 PLAC Tajihi no takawashi no hara no misasagi, Habikino, Osaka, Japan
+2 SOUR @S5@
 1 FAMC @F20@
+1 FAMS @F22@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Yūryaku
+1 SOUR @S4@
+2 PAGE 雄略天皇
+1 SOUR @S3@
+2 PAGE Q357235
 0 @I23@ INDI
-1 NAME 22. Seinei                              
+1 NAME 22. Seinei
 1 SEX M
-1 FAMS @F23@
+1 TITL 22nd Emperor of Japan
+2 DATE FROM 480 TO 484
+1 BIRT
+2 DATE CAL 444
+1 DEAT
+2 DATE CAL 484
+1 BURI
+2 PLAC Kōchi no sakado no hara no misasagi, Habikino, Osaka, Japan
+2 SOUR @S5@
 1 FAMC @F22@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Seinei
+1 SOUR @S4@
+2 PAGE 清寧天皇
+1 SOUR @S3@
+2 PAGE Q357273
 0 @I186@ INDI
-1 NAME 23Son                                   
+1 NAME Ichinobe no Oshiwa
 1 SEX M
+1 DEAT
+2 DATE CAL 456
+1 BURI
+2 PLAC Ichinobe tomb, Higashiōmi, Shiga, Japan
+2 SOUR @S5@
+1 FAMC @F18@
 1 FAMS @F24@
-1 FAMC @F17@
+1 SOUR @S2@
+2 PAGE Ichinobe no Oshiwa
+1 SOUR @S4@
+2 PAGE 市辺押磐皇子
+1 SOUR @S3@
+2 PAGE Q2297842
 0 @I24@ INDI
-1 NAME 23. Kenz?                               
+1 NAME 23. Kenzō
 1 SEX M
-1 FAMS @F25@
-1 FAMC @F23@
+1 TITL 23rd Emperor of Japan
+2 DATE FROM 485 TO 487
+1 BIRT
+2 DATE CAL 450
+1 DEAT
+2 DATE CAL 487
+2 PLAC Asuka, Nara, Japan
+1 BURI
+2 PLAC Kataoka no iwatsuki no oka no minami no misasagi, Kashiba, Nara, Japan
+2 SOUR @S5@
+1 FAMC @F24@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Kenzō
+1 SOUR @S4@
+2 PAGE 顕宗天皇
+1 SOUR @S3@
+2 PAGE Q360966
 0 @I25@ INDI
-1 NAME 24. Ninken                              
+1 NAME 24. Ninken
 1 SEX M
+1 TITL 24th Emperor of Japan
+2 DATE FROM 488 TO 498
+1 BIRT
+2 DATE CAL 449
+1 DEAT
+2 DATE CAL 9 SEP 498
+2 PLAC Tenri, Nara, Japan
+1 BURI
+2 PLAC Hanyū no sakamoto no misasagi, Fujiidera, Osaka, Japan
+2 SOUR @S5@
+1 FAMC @F24@
 1 FAMS @F26@
-1 FAMC @F23@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Ninken
+1 SOUR @S4@
+2 PAGE 仁賢天皇
+1 SOUR @S3@
+2 PAGE Q357266
 0 @I26@ INDI
-1 NAME 25. Buretsu                             
+1 NAME 25. Buretsu
 1 SEX M
-1 FAMS @F27@
+1 TITL 25th Emperor of Japan
+2 DATE FROM 499 TO 506
+1 BIRT
+2 DATE CAL 489
+1 DEAT
+2 DATE CAL 507
+1 BURI
+2 PLAC Kataoka no iwatsuki no oka no kita no misasagi, Kashiba, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F26@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Buretsu
+1 SOUR @S4@
+2 PAGE 武烈天皇
+1 SOUR @S3@
+2 PAGE Q334644
 0 @I27@ INDI
-1 NAME Brother                                 
+1 NAME Wakanuke no Futamata
 1 SEX M
+1 DEAT Y
+1 FAMC @F245@
 1 FAMS @F28@
-1 FAMC @F17@
-0 @I28@ INDI
-1 NAME Son                                     
+1 NOTE The line from Ōjin to Keitai rests on a surviving fragment of the Jōgūki.
+1 SOUR @S4@
+2 PAGE 稚野毛二派皇子
+1 SOUR @S3@
+2 PAGE Q13264213
+0 @I187@ INDI
+1 NAME Ōhodo no Ō
 1 SEX M
-1 FAMS @F29@
+1 DEAT Y
 1 FAMC @F28@
+1 FAMS @F168@
+1 NOTE The line from Ōjin to Keitai rests on a surviving fragment of the Jōgūki.
+1 SOUR @S4@
+2 PAGE 意富富杼王
+1 SOUR @S3@
+2 PAGE Q11493025
+0 @I188@ INDI
+1 NAME Ohi no Ō
+1 SEX M
+1 DEAT Y
+1 FAMC @F168@
+1 FAMS @F169@
+1 NOTE The line from Ōjin to Keitai rests on a surviving fragment of the Jōgūki.
+1 SOUR @S4@
+2 PAGE 乎非王
+1 SOUR @S3@
+2 PAGE Q11369801
+0 @I28@ INDI
+1 NAME Hikoushi no Ō
+1 SEX M
+1 DEAT Y
+1 FAMC @F169@
+1 FAMS @F29@
+1 NOTE The line from Ōjin to Keitai rests on a surviving fragment of the Jōgūki.
+1 SOUR @S4@
+2 PAGE 彦主人王
+1 SOUR @S3@
+2 PAGE Q11487892
 0 @I29@ INDI
-1 NAME 26. Keiti                               
+1 NAME 26. Keitai
 1 SEX M
-1 FAMS @F30@
+1 TITL 26th Emperor of Japan
+2 DATE FROM 507 TO 531
+1 BIRT
+2 DATE CAL 450
+1 DEAT
+2 DATE CAL 10 MAR 531
+1 BURI
+2 PLAC Mishima no aino no misasagi, Ibaraki, Osaka, Japan
+2 SOUR @S5@
 1 FAMC @F29@
+1 FAMS @F30@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE The Kojiki puts his death in 527, the Nihon Shoki in 531 or 534.
+1 SOUR @S2@
+2 PAGE Emperor Keitai
+1 SOUR @S4@
+2 PAGE 継体天皇
+1 SOUR @S3@
+2 PAGE Q349277
 0 @I30@ INDI
-1 NAME 27. Ankan                               
+1 NAME 27. Ankan
 1 SEX M
-1 FAMS @F31@
+1 TITL 27th Emperor of Japan
+2 DATE FROM 531 TO 536
+1 BIRT
+2 DATE CAL 466
+1 DEAT
+2 DATE CAL 25 JAN 536
+1 BURI
+2 PLAC Furuchi no takaya no oka no misasagi, Habikino, Osaka, Japan
+2 SOUR @S5@
 1 FAMC @F30@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Ankan
+1 SOUR @S4@
+2 PAGE 安閑天皇
+1 SOUR @S3@
+2 PAGE Q241765
 0 @I31@ INDI
-1 NAME 28. Senka                               
+1 NAME 28. Senka
 1 SEX M
-1 FAMS @F32@
+1 TITL 28th Emperor of Japan
+2 DATE FROM 536 TO 539
+1 BIRT
+2 DATE CAL 466
+1 DEAT
+2 DATE CAL 15 MAR 539
+1 BURI
+2 PLAC Musa no tsukisaka no e no misasagi, Kashihara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F30@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S2@
+2 PAGE Emperor Senka
+1 SOUR @S4@
+2 PAGE 宣化天皇
+1 SOUR @S3@
+2 PAGE Q329728
 0 @I32@ INDI
-1 NAME 29. Kinmei                              
+1 NAME 29. Kinmei
 1 SEX M
-1 FAMS @F33@
+1 TITL 29th Emperor of Japan
+2 DATE FROM 540 TO 571
+1 BIRT
+2 DATE 509
+1 DEAT
+2 DATE 24 MAY 571
+2 PLAC Asuka, Nara, Japan
+1 BURI
+2 PLAC Hinokuma no sakai no misasagi, Asuka, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F30@
+1 FAMS @F33@
+1 SOUR @S2@
+2 PAGE Emperor Kinmei
+1 SOUR @S4@
+2 PAGE 欽明天皇
+1 SOUR @S3@
+2 PAGE Q329792
 0 @I33@ INDI
-1 NAME 30. Bidatsu                             
+1 NAME 30. Bidatsu
 1 SEX M
+1 TITL 30th Emperor of Japan
+2 DATE FROM 572 TO 585
+1 BIRT
+2 DATE 538
+1 DEAT
+2 DATE 14 SEP 585
+1 BURI
+2 PLAC Kōchi no shinaga no naka no o no misasagi, Taishi, Osaka, Japan
+2 SOUR @S5@
+1 FAMC @F33@
 1 FAMS @F34@
 1 FAMS @F38@
-1 FAMC @F33@
+1 SOUR @S2@
+2 PAGE Emperor Bidatsu
+1 SOUR @S4@
+2 PAGE 敏達天皇
+1 SOUR @S3@
+2 PAGE Q316637
 0 @I34@ INDI
-1 NAME 33. Suika                               
+1 NAME 33. Suiko
 1 SEX F
+1 TITL 33rd Emperor of Japan
+2 DATE FROM 593 TO 628
+1 BIRT
+2 DATE 554
+1 DEAT
+2 DATE 15 APR 628
+1 BURI
+2 PLAC Shinaga no yamada no misasagi, Taishi, Osaka, Japan
+2 SOUR @S5@
+1 FAMC @F33@
 1 FAMS @F34@
-1 FAMC @F33@
+1 SOUR @S2@
+2 PAGE Empress Suiko
+1 SOUR @S4@
+2 PAGE 推古天皇
+1 SOUR @S3@
+2 PAGE Q298057
 0 @I35@ INDI
-1 NAME 31. Y?mei                               
+1 NAME 31. Yōmei
 1 SEX M
-1 FAMS @F35@
+1 TITL 31st Emperor of Japan
+2 DATE FROM 586 TO 587
+1 BIRT
+2 DATE ABT 540
+1 DEAT
+2 DATE 21 MAY 587
+1 BURI
+2 PLAC Kōchi no shinaga no hara no misasagi, Taishi, Osaka, Japan
+2 SOUR @S5@
 1 FAMC @F33@
+1 NOTE No year of birth is recorded. English Wikipedia gives 540.
+1 SOUR @S2@
+2 PAGE Emperor Yōmei
+1 SOUR @S4@
+2 PAGE 用明天皇
+1 SOUR @S3@
+2 PAGE Q349281
 0 @I36@ INDI
-1 NAME 32. Sushun                              
+1 NAME 32. Sushun
 1 SEX M
-1 FAMS @F36@
+1 TITL 32nd Emperor of Japan
+2 DATE FROM 587 TO 592
+1 BIRT
+2 DATE ABT 553
+1 DEAT
+2 DATE 12 DEC 592
+1 BURI
+2 PLAC Kurahashi no oka no misasagi, Sakurai, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F33@
+1 NOTE His year of birth is uncertain.
+1 SOUR @S2@
+2 PAGE Emperor Sushun
+1 SOUR @S4@
+2 PAGE 崇峻天皇
+1 SOUR @S3@
+2 PAGE Q349238
 0 @I37@ INDI
-1 NAME Oshizakahikobiton?e                     
+1 NAME Oshisaka no Hikohito no Ōe
 1 SEX M
-1 FAMS @F37@
+1 DEAT Y
 1 FAMC @F38@
+1 FAMS @F37@
+1 SOUR @S4@
+2 PAGE 押坂彦人大兄皇子
+1 SOUR @S3@
+2 PAGE Q11497661
 0 @I38@ INDI
-1 NAME 34. Jomei                               
+1 NAME 34. Jomei
 1 SEX M
-1 FAMS @F39@
-1 FAMS @F45@
+1 TITL 34th Emperor of Japan
+2 DATE FROM 629 TO 641
+1 BIRT
+2 DATE 593
+1 DEAT
+2 DATE 17 NOV 641
+1 BURI
+2 PLAC Osaka no uchi no misasagi, Sakurai, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F37@
+1 FAMS @F39@
+1 SOUR @S2@
+2 PAGE Emperor Jomei
+1 SOUR @S4@
+2 PAGE 舒明天皇
+1 SOUR @S3@
+2 PAGE Q329761
 0 @I40@ INDI
-1 NAME 35. K?gyoku/37. Saimei                  
+1 NAME 35. Kōgyoku and 37. Saimei
 1 SEX F
-1 FAMS @F39@
+1 TITL 35th Emperor of Japan
+2 DATE FROM 642 TO 645
+1 TITL 37th Emperor of Japan
+2 DATE FROM 655 TO 661
+1 BIRT
+2 DATE 594
+1 DEAT
+2 DATE 24 AUG 661
+2 PLAC Asakura, Fukuoka, Japan
+1 BURI
+2 PLAC Ochi no oka no e no misasagi, Takatori, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F40@
+1 FAMS @F39@
+1 SOUR @S2@
+2 PAGE Empress Kōgyoku
+1 SOUR @S4@
+2 PAGE 斉明天皇
+1 SOUR @S3@
+2 PAGE Q235296
 0 @I39@ INDI
-1 NAME Prince Chinu                            
+1 NAME Prince Chinu
 1 SEX M
+1 DEAT Y
+1 FAMC @F37@
 1 FAMS @F40@
-1 FAMC @F37@
+1 SOUR @S4@
+2 PAGE 茅渟王
+1 SOUR @S3@
+2 PAGE Q11617199
 0 @I41@ INDI
-1 NAME 36. K?tuku                              
+1 NAME 36. Kōtoku
 1 SEX M
-1 FAMS @F41@
-1 FAMC @F37@
+1 TITL 36th Emperor of Japan
+2 DATE FROM 645 TO 654
+1 BIRT
+2 DATE 596
+1 DEAT
+2 DATE 24 NOV 654
+2 PLAC Osaka, Japan
+1 BURI
+2 PLAC Ōsaka no shinaga no misasagi, Taishi, Osaka, Japan
+2 SOUR @S5@
+1 FAMC @F40@
+1 SOUR @S2@
+2 PAGE Emperor Kōtoku
+1 SOUR @S4@
+2 PAGE 孝徳天皇
+1 SOUR @S3@
+2 PAGE Q317980
 0 @I42@ INDI
-1 NAME 38. Tenchi                              
+1 NAME 38. Tenji
+1 NAME Tenchi
+2 TYPE aka
 1 SEX M
-1 FAMS @F42@
+1 TITL 38th Emperor of Japan
+2 DATE FROM 662 TO 672
+1 BIRT
+2 DATE 626
+1 DEAT
+2 DATE 7 JAN 672
+2 PLAC Ōtsu, Shiga, Japan
+1 BURI
+2 PLAC Yamashina no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F39@
+1 FAMS @F42@
+1 SOUR @S2@
+2 PAGE Emperor Tenji
+1 SOUR @S4@
+2 PAGE 天智天皇
+1 SOUR @S3@
+2 PAGE Q314802
 0 @I43@ INDI
-1 NAME 39. K?bun                               
+1 NAME 39. Kōbun
+1 NAME Prince Ōtomo
+2 TYPE aka
 1 SEX M
-1 FAMS @F43@
+1 TITL 39th Emperor of Japan
+2 DATE 672
+1 BIRT
+2 DATE 648
+1 DEAT
+2 DATE 21 AUG 672
+1 BURI
+2 PLAC Nagara no yamasaki no misasagi, Ōtsu, Shiga, Japan
+2 SOUR @S5@
 1 FAMC @F42@
+1 NOTE Counted as an emperor since 1870.
+1 SOUR @S2@
+2 PAGE Prince Ōtomo
+1 SOUR @S4@
+2 PAGE 弘文天皇
+1 SOUR @S3@
+2 PAGE Q357242
 0 @I44@ INDI
-1 NAME 40. Tenmu                               
+1 NAME 40. Tenmu
 1 SEX M
+1 TITL 40th Emperor of Japan
+2 DATE FROM 673 TO 686
+1 BIRT
+2 DATE ABT 630
+2 PLAC Asuka, Nara, Japan
+1 DEAT
+2 DATE 1 OCT 686
+2 PLAC Asuka, Nara, Japan
+1 BURI
+2 PLAC Hinokuma no ōuchi no misasagi, Asuka, Nara, Japan
+2 SOUR @S5@
+1 FAMC @F39@
 1 FAMS @F44@
-1 FAMC @F45@
+1 FAMS @F170@
+1 NOTE His year of birth is not recorded. About 630 is the usual estimate.
+1 SOUR @S2@
+2 PAGE Emperor Tenmu
+1 SOUR @S4@
+2 PAGE 天武天皇
+1 SOUR @S3@
+2 PAGE Q335181
 0 @I45@ INDI
-1 NAME 41. Jit?                                
+1 NAME 41. Jitō
 1 SEX F
-1 FAMS @F46@
+1 TITL 41st Emperor of Japan
+2 DATE FROM 687 TO 697
+1 BIRT
+2 DATE 645
+1 DEAT
+2 DATE 13 JAN 703
+2 PLAC Kashihara, Nara, Japan
+1 BURI
+2 PLAC Hinokuma no ōuchi no misasagi, Asuka, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F42@
+1 FAMS @F44@
+1 SOUR @S2@
+2 PAGE Empress Jitō
+1 SOUR @S4@
+2 PAGE 持統天皇
+1 SOUR @S3@
+2 PAGE Q232026
 0 @I46@ INDI
-1 NAME Prince Kusakabe                         
+1 NAME Prince Kusakabe
 1 SEX M
-1 FAMS @F47@
+1 BIRT
+2 DATE 662
+1 DEAT
+2 DATE 7 MAY 689
+1 BURI
+2 PLAC Mayumi no oka no misasagi, Takatori, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F44@
+1 FAMS @F47@
+1 SOUR @S2@
+2 PAGE Prince Kusakabe
+1 SOUR @S4@
+2 PAGE 草壁皇子
+1 SOUR @S3@
+2 PAGE Q1046438
 0 @I47@ INDI
-1 NAME Fujiwara no Fuhito                      
+1 NAME Fujiwara no Fuhito
 1 SEX M
+1 BIRT
+2 DATE 659
+1 DEAT
+2 DATE 9 SEP 720
 1 FAMS @F48@
+1 SOUR @S2@
+2 PAGE Fujiwara no Fuhito
+1 SOUR @S4@
+2 PAGE 藤原不比等
+1 SOUR @S3@
+2 PAGE Q177517
 0 @I49@ INDI
-1 NAME 42. Monmu                               
+1 NAME 42. Monmu
 1 SEX M
-1 FAMS @F49@
+1 TITL 42nd Emperor of Japan
+2 DATE FROM 697 TO 707
+1 BIRT
+2 DATE 683
+1 DEAT
+2 DATE 18 JUL 707
+2 PLAC Kashihara, Nara, Japan
+1 BURI
+2 PLAC Hinokuma no ako no oka no e no misasagi, Asuka, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F47@
+1 FAMS @F49@
+1 SOUR @S2@
+2 PAGE Emperor Monmu
+1 SOUR @S4@
+2 PAGE 文武天皇
+1 SOUR @S3@
+2 PAGE Q357246
 0 @I48@ INDI
-1 NAME Miyako                                  
+1 NAME Fujiwara no Miyako
+1 NAME Miyako
+2 TYPE aka
 1 SEX F
+1 BIRT
+2 DATE ABT 684
+1 DEAT
+2 DATE 11 AUG 754
+1 FAMC @F48@
 1 FAMS @F49@
-1 FAMC @F48@
+1 SOUR @S4@
+2 PAGE 藤原宮子
+1 SOUR @S3@
+2 PAGE Q11623185
 0 @I50@ INDI
-1 NAME 43. Genmei                              
+1 NAME 43. Genmei
 1 SEX F
-1 FAMS @F50@
+1 TITL 43rd Emperor of Japan
+2 DATE FROM 707 TO 715
+1 BIRT
+2 DATE 661
+1 DEAT
+2 DATE 29 DEC 721
+2 PLAC Nara, Nara, Japan
+1 BURI
+2 PLAC Nahoyama no higashi no misasagi, Nara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F42@
+1 FAMS @F47@
+1 SOUR @S2@
+2 PAGE Empress Genmei
+1 SOUR @S4@
+2 PAGE 元明天皇
+1 SOUR @S3@
+2 PAGE Q233224
 0 @I51@ INDI
-1 NAME 44. Gensh?                              
+1 NAME 44. Genshō
 1 SEX F
-1 FAMS @F51@
+1 TITL 44th Emperor of Japan
+2 DATE FROM 715 TO 724
+1 BIRT
+2 DATE 680
+2 PLAC Asuka, Nara, Japan
+1 DEAT
+2 DATE 22 MAY 748
+2 PLAC Nara, Nara, Japan
+1 BURI
+2 PLAC Nahoyama no nishi no misasagi, Nara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F47@
+1 SOUR @S2@
+2 PAGE Empress Genshō
+1 SOUR @S4@
+2 PAGE 元正天皇
+1 SOUR @S3@
+2 PAGE Q235343
 0 @I52@ INDI
-1 NAME 45. Sh?mu                               
+1 NAME 45. Shōmu
 1 SEX M
-1 FAMS @F52@
+1 TITL 45th Emperor of Japan
+2 DATE FROM 724 TO 749
+1 BIRT
+2 DATE 18 SEP 701
+1 DEAT
+2 DATE 4 JUN 756
+2 PLAC Nara, Nara, Japan
+1 BURI
+2 PLAC Sahoyama no minami no misasagi, Nara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F49@
-0 @I53@ INDI
-1 NAME K?my?                                   
-1 SEX F
 1 FAMS @F52@
+1 SOUR @S2@
+2 PAGE Emperor Shōmu
+1 SOUR @S4@
+2 PAGE 聖武天皇
+1 SOUR @S3@
+2 PAGE Q349263
+0 @I53@ INDI
+1 NAME Kōmyō
+1 SEX F
+1 BIRT
+2 DATE 701
+1 DEAT
+2 DATE 23 JUL 760
+1 BURI
+2 PLAC Sahoyama no higashi no misasagi, Nara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F48@
+1 FAMS @F52@
+1 SOUR @S2@
+2 PAGE Empress Kōmyō
+1 SOUR @S4@
+2 PAGE 光明皇后
+1 SOUR @S3@
+2 PAGE Q837932
 0 @I54@ INDI
-1 NAME 46. K?ken/48. Shotoku                   
+1 NAME 46. Kōken and 48. Shōtoku
 1 SEX F
-1 FAMS @F53@
+1 TITL 46th Emperor of Japan
+2 DATE FROM 749 TO 758
+1 TITL 48th Emperor of Japan
+2 DATE FROM 764 TO 770
+1 BIRT
+2 DATE 718
+2 PLAC Nara, Nara, Japan
+1 DEAT
+2 DATE 28 AUG 770
+2 PLAC Nara, Nara, Japan
+1 BURI
+2 PLAC Takano no misasagi, Nara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F52@
+1 SOUR @S2@
+2 PAGE Empress Kōken
+1 SOUR @S4@
+2 PAGE 孝謙天皇
+1 SOUR @S3@
+2 PAGE Q232955
 0 @I55@ INDI
-1 NAME Toneri-?                                
+1 NAME Prince Toneri
 1 SEX M
+1 BIRT
+2 DATE 28 JAN 676
+1 DEAT
+2 DATE 2 DEC 735
+1 FAMC @F170@
 1 FAMS @F54@
-1 FAMC @F45@
+1 SOUR @S2@
+2 PAGE Prince Toneri
+1 SOUR @S4@
+2 PAGE 舎人親王
+1 SOUR @S3@
+2 PAGE Q1362200
 0 @I56@ INDI
-1 NAME 47. Junnin                              
+1 NAME 47. Junnin
 1 SEX M
-1 FAMS @F55@
+1 TITL 47th Emperor of Japan
+2 DATE FROM 758 TO 764
+1 BIRT
+2 DATE 733
+1 DEAT
+2 DATE 10 NOV 765
+2 PLAC Awaji Island, Hyōgo, Japan
+1 BURI
+2 PLAC Awaji no misasagi, Minamiawaji, Hyōgo, Japan
+2 SOUR @S5@
 1 FAMC @F54@
+1 SOUR @S2@
+2 PAGE Emperor Junnin
+1 SOUR @S4@
+2 PAGE 淳仁天皇
+1 SOUR @S3@
+2 PAGE Q329713
 0 @I57@ INDI
-1 NAME Shiki-?                                 
+1 NAME Prince Shiki
 1 SEX M
-1 FAMS @F56@
+1 BIRT
+2 DATE ABT 668
+1 DEAT
+2 DATE 1 SEP 716
+1 BURI
+2 PLAC Tahara no nishi no misasagi, Nara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F42@
+1 FAMS @F56@
+1 SOUR @S2@
+2 PAGE Prince Shiki
+1 SOUR @S4@
+2 PAGE 志貴皇子
+1 SOUR @S3@
+2 PAGE Q11072254
 0 @I58@ INDI
-1 NAME 49. K?nin                               
+1 NAME 49. Kōnin
 1 SEX M
-1 FAMS @F57@
+1 TITL 49th Emperor of Japan
+2 DATE FROM 770 TO 781
+1 BIRT
+2 DATE 18 NOV 709
+1 DEAT
+2 DATE 11 JAN 782
+2 PLAC Nara, Nara, Japan
+1 BURI
+2 PLAC Tahara no higashi no misasagi, Nara, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F56@
+1 FAMS @F57@
+1 SOUR @S2@
+2 PAGE Emperor Kōnin
+1 SOUR @S4@
+2 PAGE 光仁天皇
+1 SOUR @S3@
+2 PAGE Q958662
 0 @I59@ INDI
-1 NAME 50. Kanmu/Kwammu                        
-1 SEX F
-1 FAMS @F58@
+1 NAME 50. Kanmu
+1 NAME Kwammu
+2 TYPE aka
+1 SEX M
+1 TITL 50th Emperor of Japan
+2 DATE FROM 781 TO 806
+1 BIRT
+2 DATE 737
+2 PLAC Nara, Nara, Japan
+1 DEAT
+2 DATE 9 APR 806
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Kashiwabara no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F57@
-0 @I60@ INDI
-1 NAME 51. Heizi/Heij?                         
-1 SEX M
-1 FAMS @F59@
-1 FAMC @F58@
-0 @I61@ INDI
-1 NAME 52. Saga                                
-1 SEX M
-1 FAMS @F60@
-1 FAMC @F58@
-0 @I62@ INDI
-1 NAME 53. Junna                               
-1 SEX M
-1 FAMS @F61@
-1 FAMC @F62@
-0 @I59@ INDI
-1 NAME                                         
-1 SEX M
+1 FAMS @F58@
 1 FAMS @F62@
+1 SOUR @S2@
+2 PAGE Emperor Kanmu
+1 SOUR @S4@
+2 PAGE 桓武天皇
+1 SOUR @S3@
+2 PAGE Q314846
+0 @I60@ INDI
+1 NAME 51. Heizei
+1 NAME Heijō
+2 TYPE aka
+1 SEX M
+1 TITL 51st Emperor of Japan
+2 DATE FROM 806 TO 809
+1 BIRT
+2 DATE 25 SEP 774
+1 DEAT
+2 DATE 5 AUG 824
+2 PLAC Nara, Nara, Japan
+1 BURI
+2 PLAC Yamamomo no misasagi, Nara, Nara, Japan
+2 SOUR @S5@
+1 FAMC @F58@
+1 SOUR @S2@
+2 PAGE Emperor Heizei
+1 SOUR @S4@
+2 PAGE 平城天皇
+1 SOUR @S3@
+2 PAGE Q353558
+0 @I61@ INDI
+1 NAME 52. Saga
+1 SEX M
+1 TITL 52nd Emperor of Japan
+2 DATE FROM 809 TO 823
+1 BIRT
+2 DATE 3 OCT 786
+1 DEAT
+2 DATE 24 AUG 842
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Saga no yama no e no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F58@
+1 FAMS @F60@
+1 SOUR @S2@
+2 PAGE Emperor Saga
+1 SOUR @S4@
+2 PAGE 嵯峨天皇
+1 SOUR @S3@
+2 PAGE Q316654
+0 @I62@ INDI
+1 NAME 53. Junna
+1 SEX M
+1 TITL 53rd Emperor of Japan
+2 DATE FROM 823 TO 833
+1 BIRT
+2 DATE 786
+1 DEAT
+2 DATE 11 JUN 840
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Ōharano no nishi no mine no e no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F62@
+1 SOUR @S2@
+2 PAGE Emperor Junna
+1 SOUR @S4@
+2 PAGE 淳和天皇
+1 SOUR @S3@
+2 PAGE Q374136
 0 @I63@ INDI
-1 NAME 54. Ninmy?                              
+1 NAME 54. Ninmyō
 1 SEX M
-1 FAMS @F63@
+1 TITL 54th Emperor of Japan
+2 DATE FROM 833 TO 850
+1 BIRT
+2 DATE 25 OCT 810
+1 DEAT
+2 DATE 6 MAY 850
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Fukakusa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F60@
+1 FAMS @F63@
+1 SOUR @S2@
+2 PAGE Emperor Ninmyō
+1 SOUR @S4@
+2 PAGE 仁明天皇
+1 SOUR @S3@
+2 PAGE Q349271
 0 @I64@ INDI
-1 NAME 55. Montoku                             
+1 NAME 55. Montoku
 1 SEX M
+1 TITL 55th Emperor of Japan
+2 DATE FROM 850 TO 858
+1 BIRT
+2 DATE AUG 827
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 7 OCT 858
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Tamura no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F63@
 1 FAMS @F64@
-1 FAMC @F63@
+1 SOUR @S2@
+2 PAGE Emperor Montoku
+1 SOUR @S4@
+2 PAGE 文徳天皇
+1 SOUR @S3@
+2 PAGE Q357225
 0 @I65@ INDI
-1 NAME 56. Seiwa                               
+1 NAME 56. Seiwa
 1 SEX M
-1 FAMS @F65@
+1 TITL 56th Emperor of Japan
+2 DATE FROM 858 TO 876
+1 BIRT
+2 DATE 10 MAY 850
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 7 JAN 881
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Mizunoo-yama no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F64@
+1 FAMS @F65@
+1 SOUR @S2@
+2 PAGE Emperor Seiwa
+1 SOUR @S4@
+2 PAGE 清和天皇
+1 SOUR @S3@
+2 PAGE Q349243
 0 @I66@ INDI
-1 NAME 57. Y?zei                               
+1 NAME 57. Yōzei
 1 SEX M
-1 FAMS @F66@
+1 TITL 57th Emperor of Japan
+2 DATE FROM 876 TO 884
+1 BIRT
+2 DATE 2 JAN 869
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 23 OCT 949
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Kaguragaoka no higashi no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F65@
+1 SOUR @S2@
+2 PAGE Emperor Yōzei
+1 SOUR @S4@
+2 PAGE 陽成天皇
+1 SOUR @S3@
+2 PAGE Q349280
 0 @I67@ INDI
-1 NAME 58. K?k?                                
+1 NAME 58. Kōkō
 1 SEX M
-1 FAMS @F67@
+1 TITL 58th Emperor of Japan
+2 DATE FROM 884 TO 887
+1 BIRT
+2 DATE 830
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 17 SEP 887
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Nochi no tamura no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F63@
+1 FAMS @F67@
+1 SOUR @S2@
+2 PAGE Emperor Kōkō
+1 SOUR @S4@
+2 PAGE 光孝天皇
+1 SOUR @S3@
+2 PAGE Q440518
 0 @I68@ INDI
-1 NAME 59. Uda                                 
+1 NAME 59. Uda
 1 SEX M
-1 FAMS @F68@
+1 TITL 59th Emperor of Japan
+2 DATE FROM 887 TO 897
+1 BIRT
+2 DATE 10 JUN 867
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 3 SEP 931
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Ōuchiyama no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F67@
+1 FAMS @F68@
+1 SOUR @S2@
+2 PAGE Emperor Uda
+1 SOUR @S4@
+2 PAGE 宇多天皇
+1 SOUR @S3@
+2 PAGE Q349267
 0 @I69@ INDI
-1 NAME 60. Daigo                               
+1 NAME 60. Daigo
 1 SEX M
-1 FAMS @F69@
+1 TITL 60th Emperor of Japan
+2 DATE FROM 897 TO 930
+1 BIRT
+2 DATE 6 FEB 885
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 23 OCT 930
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Nochi no yamashina no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F68@
+1 FAMS @F69@
+1 SOUR @S2@
+2 PAGE Emperor Daigo
+1 SOUR @S4@
+2 PAGE 醍醐天皇
+1 SOUR @S3@
+2 PAGE Q329753
 0 @I70@ INDI
-1 NAME 61. Suzaku                              
+1 NAME 61. Suzaku
 1 SEX M
-1 FAMS @F70@
+1 TITL 61st Emperor of Japan
+2 DATE FROM 930 TO 946
+1 BIRT
+2 DATE 7 SEP 923
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 6 SEP 952
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Daigo no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F69@
+1 SOUR @S2@
+2 PAGE Emperor Suzaku
+1 SOUR @S4@
+2 PAGE 朱雀天皇
+1 SOUR @S3@
+2 PAGE Q361019
 0 @I71@ INDI
-1 NAME 62. Murakami                            
+1 NAME 62. Murakami
 1 SEX M
-1 FAMS @F71@
+1 TITL 62nd Emperor of Japan
+2 DATE FROM 946 TO 967
+1 BIRT
+2 DATE 14 JUL 926
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 5 JUL 967
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Murakami no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F69@
+1 FAMS @F71@
+1 SOUR @S2@
+2 PAGE Emperor Murakami
+1 SOUR @S4@
+2 PAGE 村上天皇
+1 SOUR @S3@
+2 PAGE Q374015
 0 @I72@ INDI
-1 NAME 63. Reizei                              
+1 NAME 63. Reizei
 1 SEX M
+1 TITL 63rd Emperor of Japan
+2 DATE FROM 967 TO 969
+1 BIRT
+2 DATE 12 JUN 950
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 21 NOV 1011
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Sakuramoto no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F71@
 1 FAMS @F72@
-1 FAMC @F71@
+1 SOUR @S2@
+2 PAGE Emperor Reizei
+1 SOUR @S4@
+2 PAGE 冷泉天皇
+1 SOUR @S3@
+2 PAGE Q374125
 0 @I73@ INDI
-1 NAME 64. Enyu                                
+1 NAME 64. En'yū
 1 SEX M
-1 FAMS @F73@
+1 TITL 64th Emperor of Japan
+2 DATE FROM 969 TO 984
+1 BIRT
+2 DATE 12 APR 959
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 1 MAR 991
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Nochi no murakami no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F71@
+1 FAMS @F73@
+1 SOUR @S2@
+2 PAGE Emperor En'yū
+1 SOUR @S4@
+2 PAGE 円融天皇
+1 SOUR @S3@
+2 PAGE Q374104
 0 @I74@ INDI
-1 NAME 65. Kazan                               
+1 NAME 65. Kazan
 1 SEX M
-1 FAMS @F74@
+1 TITL 65th Emperor of Japan
+2 DATE FROM 984 TO 986
+1 BIRT
+2 DATE 29 NOV 968
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 17 MAR 1008
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Kamiyagawa no hotori no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F72@
+1 SOUR @S2@
+2 PAGE Emperor Kazan
+1 SOUR @S4@
+2 PAGE 花山天皇
+1 SOUR @S3@
+2 PAGE Q361000
 0 @I75@ INDI
-1 NAME 66. Ichij?                              
+1 NAME 66. Ichijō
 1 SEX M
-1 FAMS @F75@
-1 FAMS @F76@
+1 TITL 66th Emperor of Japan
+2 DATE FROM 986 TO 1011
+1 BIRT
+2 DATE 15 JUL 980
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 25 JUL 1011
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC En'yū-ji no kita no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F73@
-0 @I78@ INDI
-1 NAME Akiko                                   
-1 SEX F
-1 FAMS @F75@
-1 FAMC @F77@
-0 @I85@ INDI
-1 NAME Fujiwara no Sh?shi                      
-1 SEX F
 1 FAMS @F76@
+1 SOUR @S2@
+2 PAGE Emperor Ichijō
+1 SOUR @S4@
+2 PAGE 一条天皇
+1 SOUR @S3@
+2 PAGE Q449540
+0 @I85@ INDI
+1 NAME Fujiwara no Shōshi
+1 NAME Akiko
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 988
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 25 OCT 1074
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Uji no misasagi, Uji, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F77@
+1 FAMS @F76@
+1 NOTE Akiko is another reading of Shōshi.
+1 SOUR @S2@
+2 PAGE Empress Shōshi
+1 SOUR @S4@
+2 PAGE 藤原彰子
+1 SOUR @S3@
+2 PAGE Q901949
 0 @I76@ INDI
-1 NAME Fujiwara no Michinaga                   
+1 NAME Fujiwara no Michinaga
 1 SEX M
+1 BIRT
+2 DATE 966
+1 DEAT
+2 DATE 3 JAN 1028
 1 FAMS @F77@
+1 SOUR @S2@
+2 PAGE Fujiwara no Michinaga
+1 SOUR @S4@
+2 PAGE 藤原道長
+1 SOUR @S3@
+2 PAGE Q433133
 0 @I77@ INDI
-1 NAME Minamoto no Rinshi                      
+1 NAME Minamoto no Rinshi
 1 SEX F
+1 BIRT
+2 DATE 964
+1 DEAT
+2 DATE 19 JUN 1053
 1 FAMS @F77@
+1 SOUR @S4@
+2 PAGE 源倫子
+1 SOUR @S3@
+2 PAGE Q11563997
 0 @I79@ INDI
-1 NAME 67. Sanj?                               
+1 NAME 67. Sanjō
 1 SEX M
-1 FAMS @F78@
+1 TITL 67th Emperor of Japan
+2 DATE FROM 1011 TO 1016
+1 BIRT
+2 DATE 5 FEB 976
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 5 JUN 1017
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Kitayama no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F72@
-0 @I80@ INDI
-1 NAME Kenshi                                  
-1 SEX F
 1 FAMS @F78@
+1 SOUR @S2@
+2 PAGE Emperor Sanjō
+1 SOUR @S4@
+2 PAGE 三条天皇
+1 SOUR @S3@
+2 PAGE Q357231
+0 @I80@ INDI
+1 NAME Fujiwara no Kenshi
+1 NAME Kenshi
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE APR 994
+1 DEAT
+2 DATE 16 OCT 1027
+1 BURI
+2 PLAC Uji no misasagi, Uji, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F77@
+1 FAMS @F78@
+1 SOUR @S4@
+2 PAGE 藤原妍子
+1 SOUR @S3@
+2 PAGE Q5507521
 0 @I81@ INDI
-1 NAME 68. Go-Ichij?                           
+1 NAME 68. Go-Ichijō
 1 SEX M
-1 FAMS @F79@
+1 TITL 68th Emperor of Japan
+2 DATE FROM 1016 TO 1036
+1 BIRT
+2 DATE 12 OCT 1008
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 15 MAY 1036
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Bodaiju-in no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F76@
+1 FAMS @F79@
+1 SOUR @S2@
+2 PAGE Emperor Go-Ichijō
+1 SOUR @S4@
+2 PAGE 後一条天皇
+1 SOUR @S3@
+2 PAGE Q374087
 0 @I82@ INDI
-1 NAME Toshiko                                 
+1 NAME Fujiwara no Ishi
+1 NAME Toshiko
+2 TYPE aka
 1 SEX F
+1 BIRT
+2 DATE 1 FEB 1000
+1 DEAT
+2 DATE 28 SEP 1036
+1 BURI
+2 PLAC Uji no misasagi, Uji, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F77@
 1 FAMS @F79@
-1 FAMC @F77@
+1 SOUR @S2@
+2 PAGE Fujiwara no Ishi
+1 SOUR @S4@
+2 PAGE 藤原威子
+1 SOUR @S3@
+2 PAGE Q5507516
 0 @I83@ INDI
-1 NAME 69. Go-Suzaku                           
+1 NAME 69. Go-Suzaku
 1 SEX M
-1 FAMS @F80@
+1 TITL 69th Emperor of Japan
+2 DATE FROM 1036 TO 1045
+1 BIRT
+2 DATE 14 DEC 1009
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 7 FEB 1045
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Enjō-ji no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F76@
-0 @I84@ INDI
-1 NAME Yoshiko                                 
-1 SEX F
 1 FAMS @F80@
+1 FAMS @F171@
+1 SOUR @S2@
+2 PAGE Emperor Go-Suzaku
+1 SOUR @S4@
+2 PAGE 後朱雀天皇
+1 SOUR @S3@
+2 PAGE Q349296
+0 @I189@ INDI
+1 NAME Princess Teishi
+1 SEX F
+1 BIRT
+2 DATE 15 AUG 1013
+1 DEAT
+2 DATE 3 FEB 1094
+1 BURI
+2 PLAC Enjō-ji no higashi no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F78@
+1 FAMS @F171@
+1 SOUR @S2@
+2 PAGE Princess Teishi
+1 SOUR @S4@
+2 PAGE 禎子内親王
+1 SOUR @S3@
+2 PAGE Q7244846
+0 @I84@ INDI
+1 NAME Fujiwara no Kishi
+1 NAME Yoshiko
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 26 JAN 1007
+1 DEAT
+2 DATE 30 AUG 1025
+1 BURI
+2 PLAC Uji no misasagi, Uji, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F77@
+1 FAMS @F80@
+1 NOTE Yoshiko is another reading of Kishi.
+1 SOUR @S4@
+2 PAGE 藤原嬉子
+1 SOUR @S3@
+2 PAGE Q11623137
 0 @I86@ INDI
-1 NAME 70. Go-Reizei                           
+1 NAME 70. Go-Reizei
 1 SEX M
-1 FAMS @F81@
-1 FAMS @F84@
+1 TITL 70th Emperor of Japan
+2 DATE FROM 1045 TO 1068
+1 BIRT
+2 DATE 28 AUG 1025
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 22 MAY 1068
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Enkyō-ji no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F80@
-0 @I87@ INDI
-1 NAME Hiroko                                  
-1 SEX F
 1 FAMS @F81@
+1 SOUR @S2@
+2 PAGE Emperor Go-Reizei
+1 SOUR @S4@
+2 PAGE 後冷泉天皇
+1 SOUR @S3@
+2 PAGE Q356060
+0 @I87@ INDI
+1 NAME Fujiwara no Kanshi
+1 NAME Hiroko
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 1036
+1 DEAT
+2 DATE 30 SEP 1127
+2 PLAC Uji, Kyoto, Japan
+1 BURI
+2 PLAC Uji no misasagi, Uji, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F82@
+1 FAMS @F81@
+1 NOTE Hiroko is another reading of Kanshi.
+1 SOUR @S2@
+2 PAGE Fujiwara no Hiroko
+1 SOUR @S4@
+2 PAGE 藤原寛子 (藤原頼通女)
+1 SOUR @S3@
+2 PAGE Q5507514
 0 @I88@ INDI
-1 NAME Fujiwara no Yorimichi                   
+1 NAME Fujiwara no Yorimichi
 1 SEX M
+1 BIRT
+2 DATE JAN 992
+1 DEAT
+2 DATE 2 MAR 1074
+1 FAMC @F77@
 1 FAMS @F82@
-1 FAMC @F77@
+1 SOUR @S2@
+2 PAGE Fujiwara no Yorimichi
+1 SOUR @S4@
+2 PAGE 藤原頼通
+1 SOUR @S3@
+2 PAGE Q1370620
 0 @I89@ INDI
-1 NAME 71. Go-Sanj?                            
+1 NAME 71. Go-Sanjō
 1 SEX M
+1 TITL 71st Emperor of Japan
+2 DATE FROM 1068 TO 1073
+1 BIRT
+2 DATE 3 SEP 1034
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 15 JUN 1073
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Ensō-ji no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F171@
 1 FAMS @F83@
-1 FAMC @F84@
+1 SOUR @S2@
+2 PAGE Emperor Go-Sanjō
+1 SOUR @S4@
+2 PAGE 後三条天皇
+1 SOUR @S3@
+2 PAGE Q45844
 0 @I90@ INDI
-1 NAME 72. Shirakawa                           
+1 NAME 72. Shirakawa
 1 SEX M
+1 TITL 72nd Emperor of Japan
+2 DATE FROM 1073 TO 1087
+1 BIRT
+2 DATE 7 JUL 1053
+1 DEAT
+2 DATE 24 JUL 1129
+1 BURI
+2 PLAC Jōbodai-in no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F83@
 1 FAMS @F85@
-1 FAMC @F84@
+1 SOUR @S2@
+2 PAGE Emperor Shirakawa
+1 SOUR @S4@
+2 PAGE 白河天皇
+1 SOUR @S3@
+2 PAGE Q60949
 0 @I91@ INDI
-1 NAME 73. Horikawa                            
+1 NAME 73. Horikawa
 1 SEX M
-1 FAMS @F86@
+1 TITL 73rd Emperor of Japan
+2 DATE FROM 1087 TO 1107
+1 BIRT
+2 DATE 8 AUG 1079
+1 DEAT
+2 DATE 9 AUG 1107
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Nochi no Enkyō-ji no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F85@
+1 FAMS @F86@
+1 SOUR @S2@
+2 PAGE Emperor Horikawa
+1 SOUR @S4@
+2 PAGE 堀河天皇
+1 SOUR @S3@
+2 PAGE Q464267
 0 @I92@ INDI
-1 NAME 74. Toba                                
+1 NAME 74. Toba
 1 SEX M
+1 TITL 74th Emperor of Japan
+2 DATE FROM 1107 TO 1123
+1 BIRT
+2 DATE 24 FEB 1103
+1 DEAT
+2 DATE 20 JUL 1156
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Anrakuju-in no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F86@
 1 FAMS @F87@
 1 FAMS @F88@
-1 FAMC @F86@
+1 SOUR @S2@
+2 PAGE Emperor Toba
+1 SOUR @S4@
+2 PAGE 鳥羽天皇
+1 SOUR @S3@
+2 PAGE Q349284
 0 @I94@ INDI
-1 NAME Tamako                                  
+1 NAME Fujiwara no Tamako
+1 NAME Tamako
+2 TYPE aka
 1 SEX F
-1 FAMS @F87@
+1 BIRT
+2 DATE 1101
+1 DEAT
+2 DATE 10 SEP 1145
+1 BURI
+2 PLAC Hanazono no nishi no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F89@
+1 FAMS @F87@
+1 SOUR @S2@
+2 PAGE Fujiwara no Tamako
+1 SOUR @S4@
+2 PAGE 藤原璋子
+1 SOUR @S3@
+2 PAGE Q900258
 0 @I95@ INDI
-1 NAME Tokuko                                  
+1 NAME Fujiwara no Nariko
+1 NAME Tokuko
+2 TYPE aka
 1 SEX F
+1 BIRT
+2 DATE 1117
+1 DEAT
+2 DATE 22 DEC 1160
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Kōyasan no misasagi, Kōya, Wakayama, Japan
+2 SOUR @S5@
 1 FAMS @F88@
+1 SOUR @S2@
+2 PAGE Fujiwara no Nariko
+1 SOUR @S4@
+2 PAGE 藤原得子
+1 SOUR @S3@
+2 PAGE Q5507535
 0 @I93@ INDI
-1 NAME Fujiwara no Kinzane                     
+1 NAME Fujiwara no Kinzane
 1 SEX M
+1 BIRT
+2 DATE 1053
+1 DEAT
+2 DATE 29 DEC 1107
 1 FAMS @F89@
-1 FAMC @F77@
+1 NOTE His father was Fujiwara no Sanesue.
+1 SOUR @S4@
+2 PAGE 藤原公実
+1 SOUR @S3@
+2 PAGE Q10514083
 0 @I96@ INDI
-1 NAME 75. Sutoku                              
+1 NAME 75. Sutoku
 1 SEX M
-1 FAMS @F90@
+1 TITL 75th Emperor of Japan
+2 DATE FROM 1123 TO 1142
+1 BIRT
+2 DATE 7 JUL 1119
+1 DEAT
+2 DATE 14 SEP 1164
+2 PLAC Sanuki Province (Kagawa), Japan
+1 BURI
+2 PLAC Shiramine no misasagi, Sakaide, Kagawa, Japan
+2 SOUR @S5@
 1 FAMC @F87@
+1 SOUR @S2@
+2 PAGE Emperor Sutoku
+1 SOUR @S4@
+2 PAGE 崇徳天皇
+1 SOUR @S3@
+2 PAGE Q349287
 0 @I97@ INDI
-1 NAME 76. Konoe                               
+1 NAME 76. Konoe
 1 SEX M
-1 FAMS @F91@
+1 TITL 76th Emperor of Japan
+2 DATE FROM 1142 TO 1155
+1 BIRT
+2 DATE 16 JUN 1139
+1 DEAT
+2 DATE 22 AUG 1155
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Anrakuju-in no minami no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F88@
+1 SOUR @S2@
+2 PAGE Emperor Konoe
+1 SOUR @S4@
+2 PAGE 近衛天皇
+1 SOUR @S3@
+2 PAGE Q373997
 0 @I98@ INDI
-1 NAME 77. Go-Shirakawa                        
+1 NAME 77. Go-Shirakawa
 1 SEX M
+1 TITL 77th Emperor of Japan
+2 DATE FROM 1155 TO 1158
+1 BIRT
+2 DATE 18 OCT 1127
+1 DEAT
+2 DATE 26 APR 1192
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Hōjū-ji no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F87@
 1 FAMS @F92@
 1 FAMS @F93@
-1 FAMC @F86@
+1 SOUR @S2@
+2 PAGE Emperor Go-Shirakawa
+1 SOUR @S4@
+2 PAGE 後白河天皇
+1 SOUR @S3@
+2 PAGE Q317984
 0 @I99@ INDI
-1 NAME Minamoto no Arihito                     
+1 NAME Minamoto no Yoshiko
+1 NAME Fujiwara no Yoshiko
+2 TYPE aka
 1 SEX F
+1 BIRT
+2 DATE 1116
+1 DEAT
+2 DATE 6 AUG 1143
 1 FAMS @F92@
+1 NOTE Born a daughter of Fujiwara no Tsunezane, and adopted by Minamoto no Arihito.
+1 SOUR @S4@
+2 PAGE 源懿子 (後白河天皇妃)
+1 SOUR @S3@
+2 PAGE Q10395980
 0 @I100@ INDI
-1 NAME Shigeko                                 
+1 NAME Taira no Shigeko
+1 NAME Shigeko
+2 TYPE aka
 1 SEX F
+1 BIRT
+2 DATE 1142
+1 DEAT
+2 DATE 14 AUG 1176
 1 FAMS @F93@
+1 SOUR @S4@
+2 PAGE 平滋子
+1 SOUR @S3@
+2 PAGE Q11061157
 0 @I101@ INDI
-1 NAME 78. Nij?                                
+1 NAME 78. Nijō
 1 SEX M
-1 FAMS @F94@
+1 TITL 78th Emperor of Japan
+2 DATE FROM 1158 TO 1165
+1 BIRT
+2 DATE 31 JUL 1143
+1 DEAT
+2 DATE 5 SEP 1165
+1 BURI
+2 PLAC Kōryū-ji no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F92@
+1 FAMS @F94@
+1 SOUR @S2@
+2 PAGE Emperor Nijō
+1 SOUR @S4@
+2 PAGE 二条天皇
+1 SOUR @S3@
+2 PAGE Q440149
 0 @I102@ INDI
-1 NAME 79. Rokuj?                              
+1 NAME 79. Rokujō
 1 SEX M
-1 FAMS @F95@
+1 TITL 79th Emperor of Japan
+2 DATE FROM 1165 TO 1168
+1 BIRT
+2 DATE 28 DEC 1164
+1 DEAT
+2 DATE 23 AUG 1176
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Seikan-ji no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F94@
+1 SOUR @S2@
+2 PAGE Emperor Rokujō
+1 SOUR @S4@
+2 PAGE 六条天皇
+1 SOUR @S3@
+2 PAGE Q357046
 0 @I103@ INDI
-1 NAME 80. Takakura                            
+1 NAME 80. Takakura
 1 SEX M
-1 FAMS @F96@
-1 FAMS @F97@
+1 TITL 80th Emperor of Japan
+2 DATE FROM 1168 TO 1180
+1 BIRT
+2 DATE 23 SEP 1161
+1 DEAT
+2 DATE 30 JAN 1181
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Nochi no Seikan-ji no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F93@
-0 @I104@ INDI
-1 NAME Tokuko                                  
-1 SEX F
 1 FAMS @F96@
-0 @I105@ INDI
-1 NAME Fujiwara no Masuko                      
-1 SEX F
 1 FAMS @F97@
+1 SOUR @S2@
+2 PAGE Emperor Takakura
+1 SOUR @S4@
+2 PAGE 高倉天皇
+1 SOUR @S3@
+2 PAGE Q357261
+0 @I104@ INDI
+1 NAME Taira no Tokuko
+1 NAME Tokuko
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 1155
+1 DEAT
+2 DATE 25 JAN 1214
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Ōhara no nishi no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMS @F96@
+1 SOUR @S2@
+2 PAGE Taira no Tokuko
+1 SOUR @S4@
+2 PAGE 平徳子
+1 SOUR @S3@
+2 PAGE Q3315855
+0 @I105@ INDI
+1 NAME Fujiwara no Shokushi
+1 NAME Fujiwara no Masuko
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 1157
+1 DEAT
+2 DATE 15 OCT 1228
+1 FAMS @F97@
+1 SOUR @S4@
+2 PAGE 藤原殖子
+1 SOUR @S3@
+2 PAGE Q11623362
 0 @I106@ INDI
-1 NAME 81. Antoku                              
+1 NAME 81. Antoku
 1 SEX M
-1 FAMS @F98@
+1 TITL 81st Emperor of Japan
+2 DATE FROM 1180 TO 1185
+1 BIRT
+2 DATE 22 DEC 1178
+1 DEAT
+2 DATE 25 APR 1185
+2 PLAC Dan-no-ura, Shimonoseki, Yamaguchi, Japan
+1 BURI
+2 PLAC Amida-ji no misasagi, Shimonoseki, Yamaguchi, Japan
+2 SOUR @S5@
 1 FAMC @F96@
+1 SOUR @S2@
+2 PAGE Emperor Antoku
+1 SOUR @S4@
+2 PAGE 安徳天皇
+1 SOUR @S3@
+2 PAGE Q316651
 0 @I107@ INDI
-1 NAME 82. Go-Toba                             
+1 NAME 82. Go-Toba
 1 SEX M
+1 TITL 82nd Emperor of Japan
+2 DATE FROM 1183 TO 1198
+1 BIRT
+2 DATE 6 AUG 1180
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 28 MAR 1239
+2 PLAC Oki Islands, Shimane, Japan
+1 BURI
+2 PLAC Ōhara no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F97@
 1 FAMS @F99@
 1 FAMS @F100@
 1 FAMS @F101@
-1 FAMC @F97@
+1 SOUR @S2@
+2 PAGE Emperor Go-Toba
+1 SOUR @S4@
+2 PAGE 後鳥羽天皇
+1 SOUR @S3@
+2 PAGE Q316658
 0 @I108@ INDI
-1 NAME Minamoto no Ariko                       
+1 NAME Minamoto no Ariko
 1 SEX F
+1 BIRT
+2 DATE 1171
+1 DEAT
+2 DATE 15 AUG 1257
 1 FAMS @F99@
+1 SOUR @S4@
+2 PAGE 源在子
+1 SOUR @S3@
+2 PAGE Q11564038
 0 @I109@ INDI
-1 NAME Fujiwara no Shigeko                     
+1 NAME Fujiwara no Shigeko
 1 SEX F
+1 BIRT
+2 DATE 1182
+1 DEAT
+2 DATE 20 SEP 1264
 1 FAMS @F100@
+1 SOUR @S4@
+2 PAGE 藤原重子
+1 SOUR @S3@
+2 PAGE Q11623607
 0 @I110@ INDI
-1 NAME Nishi-no-onkata                         
+1 NAME Nishi-no-onkata
 1 SEX F
+1 DEAT Y
 1 FAMS @F101@
+1 NOTE A daughter of Bōmon Nobukiyo, also called Bōmon no Tsubone. No dates found.
+1 SOUR @S4@
+2 PAGE 後鳥羽天皇
 0 @I111@ INDI
-1 NAME 83. Tsuchimikado                        
+1 NAME 83. Tsuchimikado
 1 SEX M
-1 FAMS @F102@
+1 TITL 83rd Emperor of Japan
+2 DATE FROM 1198 TO 1210
+1 BIRT
+2 DATE 3 JAN 1196
+1 DEAT
+2 DATE 6 NOV 1231
+2 PLAC Awa Province (Tokushima), Japan
+1 BURI
+2 PLAC Kanegahara no misasagi, Nagaokakyō, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F99@
-0 @I112@ INDI
-1 NAME Minamoto no Michiko                     
-1 SEX F
 1 FAMS @F102@
-0 @I113@ INDI
-1 NAME 84. Juntoku                             
-1 SEX M
-1 FAMS @F103@
-1 FAMC @F100@
-0 @I114@ INDI
-1 NAME Fujiwara no Tachiko                     
+1 SOUR @S2@
+2 PAGE Emperor Tsuchimikado
+1 SOUR @S4@
+2 PAGE 土御門天皇
+1 SOUR @S3@
+2 PAGE Q357269
+0 @I112@ INDI
+1 NAME Minamoto no Michiko
 1 SEX F
+1 DEAT
+2 DATE 1221
+1 FAMS @F102@
+1 SOUR @S4@
+2 PAGE 源通子
+1 SOUR @S3@
+2 PAGE Q11564315
+0 @I113@ INDI
+1 NAME 84. Juntoku
+1 SEX M
+1 TITL 84th Emperor of Japan
+2 DATE FROM 1210 TO 1221
+1 BIRT
+2 DATE 22 OCT 1197
+1 DEAT
+2 DATE 7 OCT 1242
+2 PLAC Sado, Niigata, Japan
+1 BURI
+2 PLAC Ōhara no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F100@
 1 FAMS @F103@
+1 SOUR @S2@
+2 PAGE Emperor Juntoku
+1 SOUR @S4@
+2 PAGE 順徳天皇
+1 SOUR @S3@
+2 PAGE Q357249
+0 @I114@ INDI
+1 NAME Fujiwara no Ritsushi
+1 NAME Fujiwara no Tachiko
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 1192
+1 DEAT
+2 DATE 18 JAN 1248
+1 FAMS @F103@
+1 SOUR @S4@
+2 PAGE 九条立子
+1 SOUR @S3@
+2 PAGE Q5507534
 0 @I115@ INDI
-1 NAME 85. Chukyo                              
+1 NAME 85. Chūkyō
 1 SEX M
-1 FAMS @F104@
+1 TITL 85th Emperor of Japan
+2 DATE FROM 1221 TO 1221
+1 BIRT
+2 DATE 30 OCT 1218
+1 DEAT
+2 DATE 18 JUN 1234
+1 BURI
+2 PLAC Kujō no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F103@
+1 NOTE Counted as an emperor since 1870.
+1 SOUR @S2@
+2 PAGE Emperor Chūkyō
+1 SOUR @S4@
+2 PAGE 仲恭天皇
+1 SOUR @S3@
+2 PAGE Q357253
 0 @I116@ INDI
-1 NAME Prince Morisada                         
+1 NAME Prince Morisada
 1 SEX M
-1 FAMS @F105@
+1 BIRT
+2 DATE 6 APR 1179
+1 DEAT
+2 DATE 14 JUN 1223
 1 FAMC @F97@
+1 FAMS @F105@
+1 SOUR @S2@
+2 PAGE Prince Morisada
+1 SOUR @S4@
+2 PAGE 守貞親王
+1 SOUR @S3@
+2 PAGE Q10946289
 0 @I117@ INDI
-1 NAME 86. Go-Horikawa                         
+1 NAME 86. Go-Horikawa
 1 SEX M
-1 FAMS @F106@
+1 TITL 86th Emperor of Japan
+2 DATE FROM 1221 TO 1232
+1 BIRT
+2 DATE 22 MAR 1212
+1 DEAT
+2 DATE 31 AUG 1234
+1 BURI
+2 PLAC Kannon-ji no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F105@
+1 FAMS @F106@
+1 SOUR @S2@
+2 PAGE Emperor Go-Horikawa
+1 SOUR @S4@
+2 PAGE 後堀河天皇
+1 SOUR @S3@
+2 PAGE Q357221
 0 @I118@ INDI
-1 NAME 87. Shij?                               
+1 NAME 87. Shijō
 1 SEX M
-1 FAMS @F107@
+1 TITL 87th Emperor of Japan
+2 DATE FROM 1232 TO 1242
+1 BIRT
+2 DATE 17 MAR 1231
+1 DEAT
+2 DATE 10 FEB 1242
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F106@
+1 SOUR @S2@
+2 PAGE Emperor Shijō
+1 SOUR @S4@
+2 PAGE 四条天皇
+1 SOUR @S3@
+2 PAGE Q374020
 0 @I119@ INDI
-1 NAME 88. Go-Saga                             
+1 NAME 88. Go-Saga
 1 SEX M
-1 FAMS @F108@
+1 TITL 88th Emperor of Japan
+2 DATE FROM 1242 TO 1246
+1 BIRT
+2 DATE 1 APR 1220
+1 DEAT
+2 DATE 17 MAR 1272
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Saga no minami no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F102@
+1 FAMS @F108@
+1 SOUR @S2@
+2 PAGE Emperor Go-Saga
+1 SOUR @S4@
+2 PAGE 後嵯峨天皇
+1 SOUR @S3@
+2 PAGE Q349259
 0 @I120@ INDI
-1 NAME 89. Go-Fukakasa                         
+1 NAME 89. Go-Fukakusa
 1 SEX M
+1 TITL 89th Emperor of Japan
+2 DATE FROM 1246 TO 1260
+1 BIRT
+2 DATE 28 JUN 1243
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 17 AUG 1304
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Fukakusa no kita no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F108@
 1 FAMS @F109@
-1 FAMC @F108@
+1 SOUR @S2@
+2 PAGE Emperor Go-Fukakusa
+1 SOUR @S4@
+2 PAGE 後深草天皇
+1 SOUR @S3@
+2 PAGE Q349246
 0 @I121@ INDI
-1 NAME 90. Kameyama                            
+1 NAME 90. Kameyama
 1 SEX M
-1 FAMS @F110@
+1 TITL 90th Emperor of Japan
+2 DATE FROM 1260 TO 1274
+1 BIRT
+2 DATE 9 JUL 1249
+1 DEAT
+2 DATE 4 OCT 1305
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Kameyama no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F108@
+1 FAMS @F110@
+1 SOUR @S2@
+2 PAGE Emperor Kameyama
+1 SOUR @S4@
+2 PAGE 亀山天皇
+1 SOUR @S3@
+2 PAGE Q360972
 0 @I122@ INDI
-1 NAME 91. Go-Uda                              
+1 NAME 91. Go-Uda
 1 SEX M
-1 FAMS @F111@
+1 TITL 91st Emperor of Japan
+2 DATE FROM 1274 TO 1287
+1 BIRT
+2 DATE 17 DEC 1267
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 16 JUL 1324
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Rengebu-ji no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F110@
+1 FAMS @F111@
+1 SOUR @S2@
+2 PAGE Emperor Go-Uda
+1 SOUR @S4@
+2 PAGE 後宇多天皇
+1 SOUR @S3@
+2 PAGE Q440538
 0 @I123@ INDI
-1 NAME 92. Fushimi                             
+1 NAME 92. Fushimi
 1 SEX M
+1 TITL 92nd Emperor of Japan
+2 DATE FROM 1287 TO 1298
+1 BIRT
+2 DATE 10 MAY 1265
+1 DEAT
+2 DATE 8 OCT 1317
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Fukakusa no kita no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F109@
 1 FAMS @F112@
-1 FAMC @F109@
+1 SOUR @S2@
+2 PAGE Emperor Fushimi
+1 SOUR @S4@
+2 PAGE 伏見天皇
+1 SOUR @S3@
+2 PAGE Q373949
 0 @I124@ INDI
-1 NAME 93. Go-Fushimi                          
+1 NAME 93. Go-Fushimi
 1 SEX M
-1 FAMS @F113@
+1 TITL 93rd Emperor of Japan
+2 DATE FROM 1298 TO 1301
+1 BIRT
+2 DATE 5 APR 1288
+1 DEAT
+2 DATE 17 MAY 1336
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Fukakusa no kita no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F112@
+1 FAMS @F113@
+1 SOUR @S2@
+2 PAGE Emperor Go-Fushimi
+1 SOUR @S4@
+2 PAGE 後伏見天皇
+1 SOUR @S3@
+2 PAGE Q440454
 0 @I125@ INDI
-1 NAME 94. Go-Nij?                             
+1 NAME 94. Go-Nijō
 1 SEX M
-1 FAMS @F114@
+1 TITL 94th Emperor of Japan
+2 DATE FROM 1301 TO 1308
+1 BIRT
+2 DATE 9 MAR 1285
+1 DEAT
+2 DATE 10 SEP 1308
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Kitashirakawa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F111@
+1 SOUR @S2@
+2 PAGE Emperor Go-Nijō
+1 SOUR @S4@
+2 PAGE 後二条天皇
+1 SOUR @S3@
+2 PAGE Q374075
 0 @I126@ INDI
-1 NAME 95. Hanazon?                            
+1 NAME 95. Hanazono
 1 SEX M
-1 FAMS @F115@
-1 FAMC @F109@
+1 TITL 95th Emperor of Japan
+2 DATE FROM 1308 TO 1318
+1 BIRT
+2 DATE 14 AUG 1297
+1 DEAT
+2 DATE 2 DEC 1348
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Jūrakuin no ue no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F112@
+1 SOUR @S2@
+2 PAGE Emperor Hanazono
+1 SOUR @S4@
+2 PAGE 花園天皇
+1 SOUR @S3@
+2 PAGE Q440503
 0 @I127@ INDI
-1 NAME 96. Go-Daigio                           
+1 NAME 96. Go-Daigo
 1 SEX M
-1 FAMS @F116@
+1 TITL 96th Emperor of Japan
+2 DATE FROM 1318 TO 1339
+1 BIRT
+2 DATE 26 NOV 1288
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 19 SEP 1339
+2 PLAC Yoshino, Nara, Japan
+1 BURI
+2 PLAC Tō no o no misasagi, Yoshino, Nara, Japan
+2 SOUR @S5@
 1 FAMC @F111@
+1 FAMS @F116@
+1 SOUR @S2@
+2 PAGE Emperor Go-Daigo
+1 SOUR @S4@
+2 PAGE 後醍醐天皇
+1 SOUR @S3@
+2 PAGE Q313942
 0 @I128@ INDI
-1 NAME 97. Go-Murakami                         
+1 NAME 97. Go-Murakami
 1 SEX M
-1 FAMS @F117@
+1 TITL 97th Emperor of Japan
+2 DATE FROM 1339 TO 1368
+1 BIRT
+2 DATE 1328
+1 DEAT
+2 DATE 29 MAR 1368
+2 PLAC Sumiyoshi, Osaka, Japan
+1 BURI
+2 PLAC Hinoo no misasagi, Kawachinagano, Osaka, Japan
+2 SOUR @S5@
 1 FAMC @F116@
+1 FAMS @F117@
+1 SOUR @S2@
+2 PAGE Emperor Go-Murakami
+1 SOUR @S4@
+2 PAGE 後村上天皇
+1 SOUR @S3@
+2 PAGE Q440447
 0 @I129@ INDI
-1 NAME 98. Ch?kei                              
+1 NAME 98. Chōkei
 1 SEX M
-1 FAMS @F118@
+1 TITL 98th Emperor of Japan
+2 DATE FROM 1368 TO 1383
+1 BIRT
+2 DATE 1343
+1 DEAT
+2 DATE 27 AUG 1394
+1 BURI
+2 PLAC Saga no higashi no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F117@
+1 SOUR @S2@
+2 PAGE Emperor Chōkei
+1 SOUR @S4@
+2 PAGE 長慶天皇
+1 SOUR @S3@
+2 PAGE Q464039
 0 @I130@ INDI
-1 NAME 99. Go-Kameyama                         
+1 NAME 99. Go-Kameyama
 1 SEX M
-1 FAMS @F119@
+1 TITL 99th Emperor of Japan
+2 DATE FROM 1383 TO 1392
+1 BIRT
+2 DATE 1347
+1 DEAT
+2 DATE 10 MAY 1424
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Saga no ogura no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F117@
+1 SOUR @S2@
+2 PAGE Emperor Go-Kameyama
+1 SOUR @S4@
+2 PAGE 後亀山天皇
+1 SOUR @S3@
+2 PAGE Q451864
 0 @I131@ INDI
-1 NAME 100. Go-Komatsu                         
+1 NAME 100. Go-Komatsu
 1 SEX M
-1 FAMS @F120@
+1 TITL 100th Emperor of Japan
+2 DATE FROM 1392 TO 1412
+1 BIRT
+2 DATE 1 AUG 1377
+1 DEAT
+2 DATE 1 DEC 1433
+1 BURI
+2 PLAC Fukakusa no kita no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F121@
+1 FAMS @F120@
+1 SOUR @S2@
+2 PAGE Emperor Go-Komatsu
+1 SOUR @S4@
+2 PAGE 後小松天皇
+1 SOUR @S3@
+2 PAGE Q123052
 0 @I185@ INDI
-1 NAME 5(N). Go-Enyu                           
+1 NAME 5(N). Go-En'yū
 1 SEX M
-1 FAMS @F121@
+1 TITL 5th Emperor of the Northern Court
+2 DATE FROM 1371 TO 1382
+1 BIRT
+2 DATE 11 JAN 1359
+1 DEAT
+2 DATE 6 JUN 1393
+1 BURI
+2 PLAC Fukakusa no kita no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F167@
+1 FAMS @F121@
+1 SOUR @S2@
+2 PAGE Emperor Go-En'yū
+1 SOUR @S4@
+2 PAGE 後円融天皇
+1 SOUR @S3@
+2 PAGE Q471799
 0 @I132@ INDI
-1 NAME 101. Sh?k?                              
+1 NAME 101. Shōkō
 1 SEX M
-1 FAMS @F122@
+1 TITL 101st Emperor of Japan
+2 DATE FROM 1412 TO 1428
+1 BIRT
+2 DATE 12 MAY 1401
+1 DEAT
+2 DATE 30 AUG 1428
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Fukakusa no kita no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F120@
+1 SOUR @S2@
+2 PAGE Emperor Shōkō
+1 SOUR @S4@
+2 PAGE 称光天皇
+1 SOUR @S3@
+2 PAGE Q451827
 0 @I133@ INDI
-1 NAME 102. Go-Hanazono                        
+1 NAME 102. Go-Hanazono
 1 SEX M
-1 FAMS @F123@
+1 TITL 102nd Emperor of Japan
+2 DATE FROM 1428 TO 1464
+1 BIRT
+2 DATE 10 JUL 1419
+1 DEAT
+2 DATE 18 JAN 1471
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Nochi no yamakuni no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F124@
+1 FAMS @F123@
+1 SOUR @S2@
+2 PAGE Emperor Go-Hanazono
+1 SOUR @S4@
+2 PAGE 後花園天皇
+1 SOUR @S3@
+2 PAGE Q451926
 0 @I182@ INDI
-1 NAME Prince Sadafusa                         
+1 NAME Prince Sadafusa
 1 SEX M
-1 FAMS @F124@
+1 BIRT
+2 DATE 29 APR 1372
+1 DEAT
+2 DATE 28 SEP 1456
+1 BURI
+2 PLAC Fushimi no Shōrin-in no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F165@
+1 FAMS @F124@
+1 SOUR @S4@
+2 PAGE 伏見宮貞成親王
+1 SOUR @S3@
+2 PAGE Q10885330
 0 @I134@ INDI
-1 NAME 103. Go-Tsuchimikado                    
+1 NAME 103. Go-Tsuchimikado
 1 SEX M
-1 FAMS @F125@
+1 TITL 103rd Emperor of Japan
+2 DATE FROM 1464 TO 1500
+1 BIRT
+2 DATE 3 JUL 1442
+1 DEAT
+2 DATE 21 OCT 1500
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Fukakusa no kita no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F123@
+1 FAMS @F125@
+1 SOUR @S2@
+2 PAGE Emperor Go-Tsuchimikado
+1 SOUR @S4@
+2 PAGE 後土御門天皇
+1 SOUR @S3@
+2 PAGE Q380623
 0 @I135@ INDI
-1 NAME 104. Go-Shiwabara                       
+1 NAME 104. Go-Kashiwabara
 1 SEX M
-1 FAMS @F126@
+1 TITL 104th Emperor of Japan
+2 DATE FROM 1500 TO 1526
+1 BIRT
+2 DATE 19 NOV 1464
+1 DEAT
+2 DATE 18 MAY 1526
+1 BURI
+2 PLAC Fukakusa no kita no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F125@
+1 FAMS @F126@
+1 SOUR @S2@
+2 PAGE Emperor Go-Kashiwabara
+1 SOUR @S4@
+2 PAGE 後柏原天皇
+1 SOUR @S3@
+2 PAGE Q349452
 0 @I136@ INDI
-1 NAME 105. Go-Nara                            
+1 NAME 105. Go-Nara
 1 SEX M
-1 FAMS @F127@
+1 TITL 105th Emperor of Japan
+2 DATE FROM 1526 TO 1557
+1 BIRT
+2 DATE 26 JAN 1497
+1 DEAT
+2 DATE 27 SEP 1557
+1 BURI
+2 PLAC Fukakusa no kita no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F126@
+1 FAMS @F127@
+1 SOUR @S2@
+2 PAGE Emperor Go-Nara
+1 SOUR @S4@
+2 PAGE 後奈良天皇
+1 SOUR @S3@
+2 PAGE Q349467
 0 @I137@ INDI
-1 NAME 106. Ogimachi                           
+1 NAME 106. Ōgimachi
 1 SEX M
-1 FAMS @F128@
+1 TITL 106th Emperor of Japan
+2 DATE FROM 1557 TO 1586
+1 BIRT
+2 DATE 18 JUN 1517
+1 DEAT
+2 DATE 6 FEB 1593
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Fukakusa no kita no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F127@
+1 FAMS @F128@
+1 SOUR @S2@
+2 PAGE Emperor Ōgimachi
+1 SOUR @S4@
+2 PAGE 正親町天皇
+1 SOUR @S3@
+2 PAGE Q334076
 0 @I138@ INDI
-1 NAME Prince Masahito                         
+1 NAME Prince Sanehito
+1 NAME Prince Masahito
+2 TYPE aka
 1 SEX M
-1 FAMS @F129@
+1 BIRT
+2 DATE 16 MAY 1552
+1 DEAT
+2 DATE 7 SEP 1586
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F128@
+1 FAMS @F129@
+1 NOTE Masahito is another reading of Sanehito.
+1 SOUR @S2@
+2 PAGE Prince Sanehito
+1 SOUR @S4@
+2 PAGE 誠仁親王
+1 SOUR @S3@
+2 PAGE Q837231
 0 @I139@ INDI
-1 NAME 107. Go-Y?zei                           
+1 NAME 107. Go-Yōzei
 1 SEX M
-1 FAMS @F130@
+1 TITL 107th Emperor of Japan
+2 DATE FROM 1586 TO 1611
+1 BIRT
+2 DATE 31 DEC 1571
+1 DEAT
+2 DATE 25 SEP 1617
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Fukakusa no kita no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F129@
+1 FAMS @F130@
+1 SOUR @S2@
+2 PAGE Emperor Go-Yōzei
+1 SOUR @S4@
+2 PAGE 後陽成天皇
+1 SOUR @S3@
+2 PAGE Q349440
 0 @I140@ INDI
-1 NAME 108. Go-Minoo                           
+1 NAME 108. Go-Mizunoo
+1 NAME Go-Minoo
+2 TYPE aka
 1 SEX M
+1 TITL 108th Emperor of Japan
+2 DATE FROM 1611 TO 1629
+1 BIRT
+2 DATE 29 JUN 1596
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 11 SEP 1680
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F130@
 1 FAMS @F131@
 1 FAMS @F134@
-1 FAMC @F130@
+1 SOUR @S2@
+2 PAGE Emperor Go-Mizunoo
+1 SOUR @S4@
+2 PAGE 後水尾天皇
+1 SOUR @S3@
+2 PAGE Q320229
 0 @I141@ INDI
-1 NAME Tokugawa Kazuko                         
+1 NAME Tokugawa Masako
+1 NAME Tokugawa Kazuko
+2 TYPE aka
 1 SEX F
+1 BIRT
+2 DATE 23 NOV 1607
+2 PLAC Tokyo, Japan
+1 DEAT
+2 DATE 2 AUG 1678
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMS @F131@
+1 SOUR @S2@
+2 PAGE Tokugawa Masako
+1 SOUR @S4@
+2 PAGE 徳川和子
+1 SOUR @S3@
+2 PAGE Q911334
 0 @I142@ INDI
-1 NAME 109. My?shu                             
+1 NAME 109. Meishō
 1 SEX F
-1 FAMS @F132@
+1 TITL 109th Emperor of Japan
+2 DATE FROM 1629 TO 1643
+1 BIRT
+2 DATE 9 JAN 1624
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 4 DEC 1696
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F131@
+1 SOUR @S2@
+2 PAGE Empress Meishō
+1 SOUR @S4@
+2 PAGE 明正天皇
+1 SOUR @S3@
+2 PAGE Q120564
 0 @I143@ INDI
-1 NAME 110. Go-K?my?                           
+1 NAME 110. Go-Kōmyō
 1 SEX M
-1 FAMS @F133@
+1 TITL 110th Emperor of Japan
+2 DATE FROM 1643 TO 1654
+1 BIRT
+2 DATE 20 APR 1633
+1 DEAT
+2 DATE 30 OCT 1654
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F134@
+1 SOUR @S2@
+2 PAGE Emperor Go-Kōmyō
+1 SOUR @S4@
+2 PAGE 後光明天皇
+1 SOUR @S3@
+2 PAGE Q329765
 0 @I144@ INDI
-1 NAME 111. Go-Sai                             
+1 NAME 111. Go-Sai
 1 SEX M
-1 FAMS @F135@
+1 TITL 111th Emperor of Japan
+2 DATE FROM 1655 TO 1663
+1 BIRT
+2 DATE 1 JAN 1638
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 26 MAR 1685
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F134@
+1 SOUR @S2@
+2 PAGE Emperor Go-Sai
+1 SOUR @S4@
+2 PAGE 後西天皇
+1 SOUR @S3@
+2 PAGE Q349414
 0 @I145@ INDI
-1 NAME 112. Reigen                             
+1 NAME 112. Reigen
 1 SEX M
-1 FAMS @F136@
+1 TITL 112th Emperor of Japan
+2 DATE FROM 1663 TO 1687
+1 BIRT
+2 DATE 9 JUL 1654
+1 DEAT
+2 DATE 24 SEP 1732
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F134@
+1 FAMS @F136@
+1 SOUR @S2@
+2 PAGE Emperor Reigen
+1 SOUR @S4@
+2 PAGE 霊元天皇
+1 SOUR @S3@
+2 PAGE Q313808
 0 @I146@ INDI
-1 NAME 113. Higashiyama                        
+1 NAME 113. Higashiyama
 1 SEX M
-1 FAMS @F137@
+1 TITL 113th Emperor of Japan
+2 DATE FROM 1687 TO 1709
+1 BIRT
+2 DATE 21 OCT 1675
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 16 JAN 1710
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F136@
+1 FAMS @F137@
+1 SOUR @S2@
+2 PAGE Emperor Higashiyama
+1 SOUR @S4@
+2 PAGE 東山天皇
+1 SOUR @S3@
+2 PAGE Q313801
 0 @I147@ INDI
-1 NAME 114. Nakamikado                         
+1 NAME 114. Nakamikado
 1 SEX M
+1 TITL 114th Emperor of Japan
+2 DATE FROM 1709 TO 1735
+1 BIRT
+2 DATE 14 JAN 1702
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 10 MAY 1737
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F137@
 1 FAMS @F138@
-1 FAMC @F137@
+1 SOUR @S2@
+2 PAGE Emperor Nakamikado
+1 SOUR @S4@
+2 PAGE 中御門天皇
+1 SOUR @S3@
+2 PAGE Q314817
 0 @I148@ INDI
-1 NAME 115. Sakuramachi                        
+1 NAME 115. Sakuramachi
 1 SEX M
-1 FAMS @F139@
+1 TITL 115th Emperor of Japan
+2 DATE FROM 1735 TO 1747
+1 BIRT
+2 DATE 8 FEB 1720
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 28 MAY 1750
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F138@
+1 FAMS @F139@
+1 SOUR @S2@
+2 PAGE Emperor Sakuramachi
+1 SOUR @S4@
+2 PAGE 桜町天皇
+1 SOUR @S3@
+2 PAGE Q313870
 0 @I149@ INDI
-1 NAME 116. Monozono                           
+1 NAME 116. Momozono
 1 SEX M
+1 TITL 116th Emperor of Japan
+2 DATE FROM 1747 TO 1762
+1 BIRT
+2 DATE 14 APR 1741
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 31 AUG 1762
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F139@
 1 FAMS @F140@
-1 FAMC @F139@
+1 SOUR @S2@
+2 PAGE Emperor Momozono
+1 SOUR @S4@
+2 PAGE 桃園天皇
+1 SOUR @S3@
+2 PAGE Q313864
 0 @I150@ INDI
-1 NAME 117. Go-Sakuramachi                     
+1 NAME 117. Go-Sakuramachi
 1 SEX F
-1 FAMS @F141@
+1 TITL 117th Emperor of Japan
+2 DATE FROM 1762 TO 1771
+1 BIRT
+2 DATE 23 SEP 1740
+1 DEAT
+2 DATE 24 DEC 1813
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F139@
+1 SOUR @S2@
+2 PAGE Empress Go-Sakuramachi
+1 SOUR @S4@
+2 PAGE 後桜町天皇
+1 SOUR @S3@
+2 PAGE Q230525
 0 @I151@ INDI
-1 NAME 118. Go-Monozono                        
+1 NAME 118. Go-Momozono
 1 SEX M
-1 FAMS @F142@
+1 TITL 118th Emperor of Japan
+2 DATE FROM 1771 TO 1779
+1 BIRT
+2 DATE 5 AUG 1758
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 16 DEC 1779
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F140@
+1 FAMS @F142@
+1 SOUR @S2@
+2 PAGE Emperor Go-Momozono
+1 SOUR @S4@
+2 PAGE 後桃園天皇
+1 SOUR @S3@
+2 PAGE Q314063
 0 @I152@ INDI
-1 NAME 119. K?kaku                             
+1 NAME 119. Kōkaku
 1 SEX M
-1 FAMS @F143@
+1 TITL 119th Emperor of Japan
+2 DATE FROM 1779 TO 1817
+1 BIRT
+2 DATE 23 SEP 1771
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 11 DEC 1840
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Nochi no tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F144@
-0 @I155@ INDI
-1 NAME Yoshiko                                 
-1 SEX F
 1 FAMS @F143@
+1 FAMS @F173@
+1 SOUR @S2@
+2 PAGE Emperor Kōkaku
+1 SOUR @S4@
+2 PAGE 光格天皇
+1 SOUR @S3@
+2 PAGE Q313806
+0 @I155@ INDI
+1 NAME Princess Yoshiko
+1 NAME Shin-Seiwa-in
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 11 MAR 1779
+1 DEAT
+2 DATE 11 AUG 1846
+1 BURI
+2 PLAC Nochi no tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F142@
+1 FAMS @F143@
+1 NOTE She adopted Ninkō.
+1 SOUR @S2@
+2 PAGE Princess Yoshiko (consort of Kōkaku)
+1 SOUR @S4@
+2 PAGE 欣子内親王
+1 SOUR @S3@
+2 PAGE Q378987
+0 @I191@ INDI
+1 NAME Kajūji Tadako
+1 SEX F
+1 BIRT
+2 DATE 1 DEC 1780
+1 DEAT
+2 DATE 20 APR 1843
+1 BURI
+2 PLAC Unryū-in, Sennyū-ji, Kyoto, Japan
+2 SOUR @S5@
+1 FAMS @F173@
+1 SOUR @S4@
+2 PAGE 勧修寺婧子
+1 SOUR @S3@
+2 PAGE Q10901486
 0 @I153@ INDI
-1 NAME Prince Kan'in Sukehito                  
+1 NAME Prince Kan'in Sukehito
 1 SEX M
+1 BIRT
+2 DATE 1 APR 1733
+1 DEAT
+2 DATE 1 AUG 1794
+1 BURI
+2 PLAC Rozan-ji no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F172@
 1 FAMS @F144@
-1 FAMS @F145@
+1 SOUR @S2@
+2 PAGE Sukehito, Prince Kan'in
+1 SOUR @S4@
+2 PAGE 閑院宮典仁親王
+1 SOUR @S3@
+2 PAGE Q5355626
+0 @I190@ INDI
+1 NAME Prince Kan'in Naohito
+1 SEX M
+1 BIRT
+2 DATE 7 OCT 1704
+1 DEAT
+2 DATE 3 JUL 1753
+1 BURI
+2 PLAC Rozan-ji, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F137@
+1 FAMS @F172@
+1 SOUR @S4@
+2 PAGE 閑院宮直仁親王
+1 SOUR @S3@
+2 PAGE Q11655352
 0 @I154@ INDI
-1 NAME Tashibano ni Iwayo-ko                   
+1 NAME Ōe Iwashiro
 1 SEX F
-1 FAMS @F145@
+1 BIRT
+2 DATE 1744
+2 PLAC Kurayoshi, Tottori, Japan
+1 DEAT
+2 DATE 11 JAN 1813
+1 BURI
+2 PLAC Rozan-ji, Kyoto, Japan
+2 SOUR @S5@
+1 FAMS @F144@
+1 SOUR @S2@
+2 PAGE Ōe Iwashiro
+1 SOUR @S4@
+2 PAGE 大江磐代
+1 SOUR @S3@
+2 PAGE Q11436873
 0 @I157@ INDI
-1 NAME 120. Nink?                              
+1 NAME 120. Ninkō
 1 SEX M
+1 TITL 120th Emperor of Japan
+2 DATE FROM 1817 TO 1846
+1 BIRT
+2 DATE 16 MAR 1800
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 21 FEB 1846
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Nochi no tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F173@
 1 FAMS @F146@
 1 FAMS @F149@
-1 FAMC @F143@
+1 FAMS @F174@
+1 SOUR @S2@
+2 PAGE Emperor Ninkō
+1 SOUR @S4@
+2 PAGE 仁孝天皇
+1 SOUR @S3@
+2 PAGE Q312351
 0 @I156@ INDI
-1 NAME Yasuko/Shin Seiwa-In                    
+1 NAME Takatsukasa Yasuko
+1 NAME Yasuko
+2 TYPE aka
 1 SEX F
+1 BIRT
+2 DATE 19 MAR 1811
+1 DEAT
+2 DATE 20 NOV 1847
+1 BURI
+2 PLAC Nochi no tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMS @F146@
+1 NOTE Also called Shin-Sakuheimon-in.
+1 SOUR @S4@
+2 PAGE 鷹司祺子
+1 SOUR @S3@
+2 PAGE Q7140841
 0 @I158@ INDI
-1 NAME Shin K?wiga-In                          
+1 NAME Takatsukasa Tsunako
+1 NAME Shin-Kōkamon-in
+2 TYPE aka
 1 SEX F
-1 FAMS @F147@
+1 BIRT
+2 DATE 17 MAR 1798
+1 DEAT
+2 DATE 14 MAY 1823
+1 BURI
+2 PLAC Nochi no tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMS @F149@
+1 SOUR @S4@
+2 PAGE 鷹司繋子
+1 SOUR @S3@
+2 PAGE Q7140596
+0 @I192@ INDI
+1 NAME Ōgimachi Naoko
+1 SEX F
+1 BIRT
+2 DATE 14 DEC 1803
+1 DEAT
+2 DATE 6 AUG 1856
+1 BURI
+2 PLAC Tsuki no wa no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMS @F174@
+1 SOUR @S4@
+2 PAGE 正親町雅子
+1 SOUR @S3@
+2 PAGE Q11123561
 0 @I159@ INDI
-1 NAME 121. Komei                              
+1 NAME 121. Kōmei
 1 SEX M
+1 TITL 121st Emperor of Japan
+2 DATE FROM 1846 TO 1867
+1 BIRT
+2 DATE 22 JUL 1831
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 30 JAN 1867
+2 PLAC Kyoto, Japan
+1 BURI
+2 PLAC Nochi no tsuki no wa no higashiyama no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F174@
 1 FAMS @F148@
-1 FAMC @F149@
+1 FAMS @F175@
+1 SOUR @S2@
+2 PAGE Emperor Kōmei
+1 SOUR @S4@
+2 PAGE 孝明天皇
+1 SOUR @S3@
+2 PAGE Q299179
 0 @I160@ INDI
-1 NAME Eish?                                   
+1 NAME Empress Eishō
+1 NAME Kujō Asako
+2 TYPE aka
 1 SEX F
+1 BIRT
+2 DATE 11 JAN 1835
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 11 JAN 1897
+2 PLAC Tokyo, Japan
+1 BURI
+2 PLAC Nochi no tsuki no wa no tōhoku no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMS @F148@
+1 NOTE She was the official mother of Meiji, whose birth mother was Nakayama Yoshiko.
+1 SOUR @S2@
+2 PAGE Empress Dowager Eishō
+1 SOUR @S4@
+2 PAGE 英照皇太后
+1 SOUR @S3@
+2 PAGE Q862582
+0 @I193@ INDI
+1 NAME Nakayama Yoshiko
+1 SEX F
+1 BIRT
+2 DATE 16 JAN 1836
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 5 OCT 1907
+1 BURI
+2 PLAC Toshimagaoka Cemetery, Bunkyō, Tokyo, Japan
+2 SOUR @S5@
+1 FAMS @F175@
+1 SOUR @S2@
+2 PAGE Nakayama Yoshiko
+1 SOUR @S4@
+2 PAGE 中山慶子
+1 SOUR @S3@
+2 PAGE Q463940
 0 @I161@ INDI
-1 NAME 122. Meiji                              
+1 NAME 122. Meiji
 1 SEX M
+1 TITL 122nd Emperor of Japan
+2 DATE FROM 1867 TO 1912
+1 BIRT
+2 DATE 3 NOV 1852
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 30 JUL 1912
+2 PLAC Tokyo, Japan
+1 BURI
+2 PLAC Fushimi no momoyama no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F175@
 1 FAMS @F150@
 1 FAMS @F152@
-1 FAMC @F148@
+1 NOTE His death was announced as 30 July 1912. Some sources give 29 July.
+1 SOUR @S2@
+2 PAGE Emperor Meiji
+1 SOUR @S4@
+2 PAGE 明治天皇
+1 SOUR @S3@
+2 PAGE Q174231
 0 @I162@ INDI
-1 NAME Sh?ken                                  
+1 NAME Empress Shōken
+1 NAME Ichijō Masako
+2 TYPE aka
 1 SEX F
+1 BIRT
+2 DATE 9 MAY 1849
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 9 APR 1914
+2 PLAC Numazu, Shizuoka, Japan
+1 BURI
+2 PLAC Fushimi no momoyama no higashi no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMS @F150@
+1 SOUR @S2@
+2 PAGE Empress Shōken
+1 SOUR @S4@
+2 PAGE 昭憲皇太后
+1 SOUR @S3@
+2 PAGE Q269520
 0 @I163@ INDI
-1 NAME 123. Taish?                             
+1 NAME 123. Taishō
 1 SEX M
-1 FAMS @F151@
+1 TITL 123rd Emperor of Japan
+2 DATE FROM 1912 TO 1926
+1 BIRT
+2 DATE 31 AUG 1879
+2 PLAC Tokyo, Japan
+1 DEAT
+2 DATE 25 DEC 1926
+2 PLAC Hayama, Kanagawa, Japan
+1 BURI
+2 PLAC Tama no misasagi, Hachiōji, Tokyo, Japan
+2 SOUR @S5@
 1 FAMC @F152@
-0 @I165@ INDI
-1 NAME Teimei                                  
-1 SEX F
 1 FAMS @F151@
+1 SOUR @S2@
+2 PAGE Emperor Taishō
+1 SOUR @S4@
+2 PAGE 大正天皇
+1 SOUR @S3@
+2 PAGE Q157052
+0 @I165@ INDI
+1 NAME Empress Teimei
+1 NAME Kujō Sadako
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 25 JUN 1884
+2 PLAC Tokyo, Japan
+1 DEAT
+2 DATE 17 MAY 1951
+2 PLAC Tokyo, Japan
+1 BURI
+2 PLAC Tama no higashi no misasagi, Hachiōji, Tokyo, Japan
+2 SOUR @S5@
+1 FAMS @F151@
+1 SOUR @S2@
+2 PAGE Empress Teimei
+1 SOUR @S4@
+2 PAGE 貞明皇后
+1 SOUR @S3@
+2 PAGE Q1197656
 0 @I164@ INDI
-1 NAME Yanagiwara Naruko                       
+1 NAME Yanagiwara Naruko
 1 SEX F
+1 BIRT
+2 DATE 26 JUN 1859
+2 PLAC Kyoto, Japan
+1 DEAT
+2 DATE 16 OCT 1943
+2 PLAC Tokyo, Japan
+1 BURI
+2 PLAC Yūten-ji, Meguro, Tokyo, Japan
+2 SOUR @S5@
 1 FAMS @F152@
-1 FAMS @F153@
+1 NOTE Some sources give 1855 as her year of birth.
+1 SOUR @S2@
+2 PAGE Yanagiwara Naruko
+1 SOUR @S4@
+2 PAGE 柳原愛子
+1 SOUR @S3@
+2 PAGE Q8193045
 0 @I166@ INDI
-1 NAME 124. Sh?wa                              
+1 NAME 124. Shōwa (Hirohito)
 1 SEX M
-1 FAMS @F154@
+1 TITL 124th Emperor of Japan
+2 DATE FROM 1926 TO 1989
+1 BIRT
+2 DATE 29 APR 1901
+2 PLAC Tokyo, Japan
+1 DEAT
+2 DATE 7 JAN 1989
+2 PLAC Tokyo, Japan
+1 BURI
+2 PLAC Musashino no misasagi, Hachiōji, Tokyo, Japan
+2 SOUR @S5@
 1 FAMC @F151@
-0 @I167@ INDI
-1 NAME Kojun                                   
-1 SEX F
 1 FAMS @F154@
+1 SOUR @S2@
+2 PAGE Hirohito
+1 SOUR @S4@
+2 PAGE 昭和天皇
+1 SOUR @S3@
+2 PAGE Q34479
+0 @I167@ INDI
+1 NAME Empress Kōjun
+1 NAME Nagako
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 6 MAR 1903
+2 PLAC Tokyo, Japan
+1 DEAT
+2 DATE 16 JUN 2000
+2 PLAC Tokyo, Japan
+1 BURI
+2 PLAC Musashino no higashi no misasagi, Hachiōji, Tokyo, Japan
+2 SOUR @S5@
+1 FAMS @F154@
+1 SOUR @S2@
+2 PAGE Empress Nagako
+1 SOUR @S4@
+2 PAGE 香淳皇后
+1 SOUR @S3@
+2 PAGE Q230697
 0 @I168@ INDI
-1 NAME 125. The Emperor Akihito                
+1 NAME 125. Akihito
 1 SEX M
-1 FAMS @F155@
+1 TITL 125th Emperor of Japan
+2 DATE FROM 1989 TO 2019
+1 BIRT
+2 DATE 23 DEC 1933
+2 PLAC Tokyo, Japan
 1 FAMC @F154@
-0 @I169@ INDI
-1 NAME The Empress Michiko                     
-1 SEX F
 1 FAMS @F155@
+1 SOUR @S2@
+2 PAGE Akihito
+1 SOUR @S4@
+2 PAGE 明仁
+1 SOUR @S3@
+2 PAGE Q37979
+0 @I169@ INDI
+1 NAME Empress Michiko
+1 NAME Shōda Michiko
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 20 OCT 1934
+2 PLAC Tokyo, Japan
+1 FAMS @F155@
+1 SOUR @S2@
+2 PAGE Empress Michiko
+1 SOUR @S4@
+2 PAGE 上皇后美智子
+1 SOUR @S3@
+2 PAGE Q87610
 0 @I170@ INDI
-1 NAME The Crown Prince Naruhito               
+1 NAME 126. Naruhito
 1 SEX M
-1 FAMS @F156@
+1 TITL 126th Emperor of Japan
+2 DATE FROM 1 MAY 2019
+1 BIRT
+2 DATE 23 FEB 1960
+2 PLAC Tokyo, Japan
 1 FAMC @F155@
+1 FAMS @F156@
+1 SOUR @S2@
+2 PAGE Naruhito
+1 SOUR @S4@
+2 PAGE 徳仁
+1 SOUR @S3@
+2 PAGE Q217096
 0 @I171@ INDI
-1 NAME The Crown Princess Masako               
+1 NAME Empress Masako
+1 NAME Owada Masako
+2 TYPE aka
 1 SEX F
+1 BIRT
+2 DATE 9 DEC 1963
+2 PLAC Tokyo, Japan
 1 FAMS @F156@
+1 SOUR @S2@
+2 PAGE Empress Masako
+1 SOUR @S4@
+2 PAGE 皇后雅子
+1 SOUR @S3@
+2 PAGE Q230433
 0 @I173@ INDI
-1 NAME Prince Akishino                         
+1 NAME Fumihito, Prince Akishino
 1 SEX M
-1 FAMS @F157@
+1 BIRT
+2 DATE 30 NOV 1965
+2 PLAC Tokyo, Japan
 1 FAMC @F155@
+1 FAMS @F157@
+1 SOUR @S2@
+2 PAGE Fumihito, Crown Prince of Japan
+1 SOUR @S4@
+2 PAGE 秋篠宮文仁親王
+1 SOUR @S3@
+2 PAGE Q311174
+0 @I194@ INDI
+1 NAME Kiko, Princess Akishino
+1 NAME Kawashima Kiko
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 11 SEP 1966
+2 PLAC Shizuoka, Japan
+1 FAMS @F157@
+1 SOUR @S2@
+2 PAGE Kiko, Crown Princess of Japan
+1 SOUR @S4@
+2 PAGE 文仁親王妃紀子
+1 SOUR @S3@
+2 PAGE Q232636
 0 @I172@ INDI
-1 NAME Princess Toshi                          
+1 NAME Aiko, Princess Toshi
 1 SEX F
-1 FAMS @F157@
+1 BIRT
+2 DATE 1 DEC 2001
+2 PLAC Tokyo, Japan
 1 FAMC @F156@
+1 SOUR @S2@
+2 PAGE Aiko, Princess Toshi
+1 SOUR @S4@
+2 PAGE 愛子内親王
+1 SOUR @S3@
+2 PAGE Q743509
 0 @I174@ INDI
-1 NAME Princess Mako                           
+1 NAME Mako Komuro
+1 NAME Princess Mako
+2 TYPE aka
 1 SEX F
-1 FAMS @F158@
+1 BIRT
+2 DATE 23 OCT 1991
+2 PLAC Tokyo, Japan
 1 FAMC @F157@
+1 NOTE She left the imperial family when she married in 2021.
+1 SOUR @S2@
+2 PAGE Mako Komuro
+1 SOUR @S4@
+2 PAGE 小室眞子
+1 SOUR @S3@
+2 PAGE Q509565
 0 @I175@ INDI
-1 NAME Princess Kako                           
+1 NAME Princess Kako
 1 SEX F
-1 FAMS @F159@
+1 BIRT
+2 DATE 29 DEC 1994
+2 PLAC Tokyo, Japan
 1 FAMC @F157@
-0 @I176@ INDI
-1 NAME Princess Nori                           
-1 SEX F
-1 FAMS @F160@
-1 FAMC @F155@
-0 @I177@ INDI
-1 NAME 1(N). K?gon                             
+1 SOUR @S2@
+2 PAGE Princess Kako of Akishino
+1 SOUR @S4@
+2 PAGE 佳子内親王
+1 SOUR @S3@
+2 PAGE Q1152111
+0 @I195@ INDI
+1 NAME Prince Hisahito
 1 SEX M
+1 BIRT
+2 DATE 6 SEP 2006
+2 PLAC Tokyo, Japan
+1 FAMC @F157@
+1 SOUR @S2@
+2 PAGE Prince Hisahito of Akishino
+1 SOUR @S4@
+2 PAGE 悠仁親王
+1 SOUR @S3@
+2 PAGE Q844333
+0 @I176@ INDI
+1 NAME Sayako Kuroda
+1 NAME Princess Nori
+2 TYPE aka
+1 NAME Princess Sayako
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 18 APR 1969
+2 PLAC Tokyo, Japan
+1 FAMC @F155@
+1 NOTE She left the imperial family when she married in 2005.
+1 SOUR @S2@
+2 PAGE Sayako Kuroda
+1 SOUR @S4@
+2 PAGE 黒田清子
+1 SOUR @S3@
+2 PAGE Q229333
+0 @I177@ INDI
+1 NAME 1(N). Kōgon
+1 SEX M
+1 TITL 1st Emperor of the Northern Court
+2 DATE FROM 1331 TO 1333
+1 BIRT
+2 DATE 1 AUG 1313
+1 DEAT
+2 DATE 5 AUG 1364
+2 PLAC Jōshōkō-ji, Kyoto, Japan
+1 BURI
+2 PLAC Yamakuni no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F113@
 1 FAMS @F161@
 1 FAMS @F164@
-1 FAMC @F113@
+1 SOUR @S2@
+2 PAGE Emperor Kōgon
+1 SOUR @S4@
+2 PAGE 光厳天皇
+1 SOUR @S3@
+2 PAGE Q471885
 0 @I178@ INDI
-1 NAME Kwan-shi-Naishinn?                      
+1 NAME Princess Kanshi
+1 NAME Kwan-shi-Naishinnō
+2 TYPE aka
 1 SEX F
-1 FAMS @F161@
+1 BIRT
+2 DATE 13 NOV 1315
+1 DEAT
+2 DATE 30 MAY 1362
 1 FAMC @F116@
+1 FAMS @F161@
+1 SOUR @S4@
+2 PAGE 懽子内親王
+1 SOUR @S3@
+2 PAGE Q11495331
 0 @I179@ INDI
-1 NAME 2(N). K?myo                             
+1 NAME 2(N). Kōmyō
 1 SEX M
-1 FAMS @F162@
+1 TITL 2nd Emperor of the Northern Court
+2 DATE FROM 1336 TO 1348
+1 BIRT
+2 DATE 11 JAN 1322
+1 DEAT
+2 DATE 26 JUL 1380
+2 PLAC Sakurai, Nara, Japan
+1 BURI
+2 PLAC Daikōmyō-ji no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F113@
+1 SOUR @S2@
+2 PAGE Emperor Kōmyō
+1 SOUR @S4@
+2 PAGE 光明天皇
+1 SOUR @S3@
+2 PAGE Q555520
 0 @I180@ INDI
-1 NAME 3(N). Suk?                              
+1 NAME 3(N). Sukō
 1 SEX M
+1 TITL 3rd Emperor of the Northern Court
+2 DATE FROM 1348 TO 1351
+1 BIRT
+2 DATE 25 MAY 1334
+1 DEAT
+2 DATE 31 JAN 1398
+1 BURI
+2 PLAC Daikōmyō-ji no misasagi, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F164@
 1 FAMS @F163@
-1 FAMC @F164@
+1 SOUR @S2@
+2 PAGE Emperor Sukō
+1 SOUR @S4@
+2 PAGE 崇光天皇
+1 SOUR @S3@
+2 PAGE Q471888
 0 @I181@ INDI
-1 NAME Prince Yoshihito                        
+1 NAME Prince Yoshihito
 1 SEX M
-1 FAMS @F165@
+1 BIRT
+2 DATE 1351
+1 DEAT
+2 DATE 9 DEC 1416
+1 BURI
+2 PLAC Fukakusa no kita no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F163@
+1 FAMS @F165@
+1 SOUR @S4@
+2 PAGE 伏見宮栄仁親王
+1 SOUR @S3@
+2 PAGE Q10885328
 0 @I183@ INDI
-1 NAME Prince Sadastune                        
+1 NAME Prince Sadatsune
 1 SEX M
-1 FAMS @F166@
+1 BIRT
+2 DATE 27 JAN 1426
+1 DEAT
+2 DATE 15 AUG 1474
+1 BURI
+2 PLAC Shōkoku-ji, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F124@
+1 SOUR @S4@
+2 PAGE 伏見宮貞常親王
+1 SOUR @S3@
+2 PAGE Q11381084
 0 @I184@ INDI
-1 NAME 4(N). Go-K?gon                          
+1 NAME 4(N). Go-Kōgon
 1 SEX M
-1 FAMS @F167@
+1 TITL 4th Emperor of the Northern Court
+2 DATE FROM 1352 TO 1371
+1 BIRT
+2 DATE 23 MAR 1338
+1 DEAT
+2 DATE 12 MAR 1374
+1 BURI
+2 PLAC Fukakusa no kita no misasagi, Kyoto, Japan
+2 SOUR @S5@
 1 FAMC @F164@
+1 FAMS @F167@
+1 SOUR @S2@
+2 PAGE Emperor Go-Kōgon
+1 SOUR @S4@
+2 PAGE 後光厳天皇
+1 SOUR @S3@
+2 PAGE Q555465
+0 @I196@ INDI
+1 NAME Amaterasu
+1 SEX F
+1 FAMS @F176@
+1 NOTE A deity, or a child of deities, in the old chronicles.
+1 SOUR @S2@
+2 PAGE Amaterasu
+1 SOUR @S4@
+2 PAGE 天照大神
+1 SOUR @S3@
+2 PAGE Q455602
+0 @I197@ INDI
+1 NAME Ame no Oshihomimi
+1 SEX M
+1 FAMC @F176@
+1 FAMS @F177@
+1 NOTE A deity, or a child of deities, in the old chronicles.
+1 SOUR @S2@
+2 PAGE Ame-no-oshihomimi
+1 SOUR @S4@
+2 PAGE アメノオシホミミ
+1 SOUR @S3@
+2 PAGE Q462555
+0 @I198@ INDI
+1 NAME Ninigi
+1 SEX M
+1 BURI
+2 PLAC E no misasagi, Satsumasendai, Kagoshima, Japan
+2 SOUR @S5@
+1 FAMC @F177@
+1 FAMS @F178@
+1 NOTE A deity, or a child of deities, in the old chronicles.
+1 SOUR @S2@
+2 PAGE Ninigi-no-Mikoto
+1 SOUR @S4@
+2 PAGE ニニギ
+1 SOUR @S3@
+2 PAGE Q1056017
+0 @I199@ INDI
+1 NAME Konohanasakuya-hime
+1 SEX F
+1 FAMS @F178@
+1 NOTE A deity, or a child of deities, in the old chronicles. Daughter of the mountain god Ōyamatsumi.
+1 SOUR @S2@
+2 PAGE Konohanasakuya-hime
+1 SOUR @S4@
+2 PAGE コノハナノサクヤビメ
+1 SOUR @S3@
+2 PAGE Q1781862
+0 @I200@ INDI
+1 NAME Hoderi
+1 SEX M
+1 FAMC @F178@
+1 NOTE A deity, or a child of deities, in the old chronicles. In other versions his name is Hosuseri. The Hayato people of southern Kyushu are said to descend from him.
+1 SOUR @S2@
+2 PAGE Hoderi
+1 SOUR @S4@
+2 PAGE ホデリ
+1 SOUR @S3@
+2 PAGE Q2716491
+0 @I201@ INDI
+1 NAME Hoori
+1 SEX M
+1 BURI
+2 PLAC Takaya no yama no e no misasagi, Kirishima, Kagoshima, Japan
+2 SOUR @S5@
+1 FAMC @F178@
+1 FAMS @F179@
+1 NOTE A deity, or a child of deities, in the old chronicles.
+1 SOUR @S2@
+2 PAGE Hoori
+1 SOUR @S4@
+2 PAGE ホオリ
+1 SOUR @S3@
+2 PAGE Q1051960
+0 @I202@ INDI
+1 NAME Toyotama-hime
+1 SEX F
+1 FAMS @F179@
+1 NOTE A deity, or a child of deities, in the old chronicles. Daughter of the sea god Watatsumi, and sister of Tamayori-hime.
+1 SOUR @S2@
+2 PAGE Toyotama-hime
+1 SOUR @S4@
+2 PAGE トヨタマヒメ
+1 SOUR @S3@
+2 PAGE Q2329261
+0 @I203@ INDI
+1 NAME Ugayafukiaezu
+1 SEX M
+1 BURI
+2 PLAC Ahira no yama no e no misasagi, Kanoya, Kagoshima, Japan
+2 SOUR @S5@
+1 FAMC @F179@
+1 FAMS @F180@
+1 NOTE A deity, or a child of deities, in the old chronicles.
+1 SOUR @S6@
+2 PAGE Volume 3
+1 SOUR @S2@
+2 PAGE Ugayafukiaezu
+1 SOUR @S4@
+2 PAGE ウガヤフキアエズ
+1 SOUR @S3@
+2 PAGE Q1373935
+0 @I204@ INDI
+1 NAME Tamayori-hime
+1 SEX F
+1 FAMS @F180@
+1 NOTE A deity, or a child of deities, in the old chronicles. Daughter of the sea god Watatsumi, and sister of Toyotama-hime.
+1 SOUR @S6@
+2 PAGE Volume 3
+1 SOUR @S2@
+2 PAGE Tamayori-hime (mother of Jimmu)
+1 SOUR @S4@
+2 PAGE タマヨリビメ (日向神話)
+1 SOUR @S3@
+2 PAGE Q3082751
+0 @I205@ INDI
+1 NAME Itsuse
+1 SEX M
+1 DEAT
+2 DATE CAL 663 B.C.
+2 PLAC Kamayama, Wakayama, Japan
+1 BURI
+2 PLAC Kamayama tomb, Wakayama, Japan
+2 SOUR @S5@
+1 FAMC @F180@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE Died of an arrow wound on the way east to Yamato.
+1 SOUR @S6@
+2 PAGE Volume 3
+1 SOUR @S2@
+2 PAGE Itsuse no Mikoto
+1 SOUR @S4@
+2 PAGE 彦五瀬命
+1 SOUR @S3@
+2 PAGE Q10881970
+0 @I206@ INDI
+1 NAME Inahi
+1 SEX M
+1 DEAT Y
+1 FAMC @F180@
+1 SOUR @S6@
+2 PAGE Volume 3
+1 SOUR @S2@
+2 PAGE Inahi no Mikoto
+1 SOUR @S4@
+2 PAGE 稲飯命
+1 SOUR @S3@
+2 PAGE Q11420805
+0 @I207@ INDI
+1 NAME Mikeirino
+1 SEX M
+1 DEAT Y
+1 FAMC @F180@
+1 SOUR @S6@
+2 PAGE Volume 3
+1 SOUR @S2@
+2 PAGE Mikeirino no Mikoto
+1 SOUR @S4@
+2 PAGE 三毛入野命
+1 SOUR @S3@
+2 PAGE Q11071195
+0 @I208@ INDI
+1 NAME Ahiratsu-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F181@
+1 NOTE From Ata in Hyūga, in the south of Kyushu.
+1 SOUR @S6@
+2 PAGE Volume 3
+1 SOUR @S2@
+2 PAGE Ahiratsu-hime
+1 SOUR @S4@
+2 PAGE 吾平津媛
+1 SOUR @S3@
+2 PAGE Q10919837
+0 @I209@ INDI
+1 NAME Tagishimimi
+1 SEX M
+1 DEAT
+2 DATE CAL 582 B.C.
+1 FAMC @F181@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE Killed by his half-brothers in a dispute over the throne.
+1 SOUR @S6@
+2 PAGE Volume 3
+1 SOUR @S2@
+2 PAGE Tagishimimi
+1 SOUR @S4@
+2 PAGE 手研耳命
+1 SOUR @S3@
+2 PAGE Q11075750
+0 @I210@ INDI
+1 NAME Kisumimi
+1 SEX M
+1 DEAT Y
+1 FAMC @F181@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Jimmu
+1 SOUR @S2@
+2 PAGE Kisumimi
+1 SOUR @S4@
+2 PAGE 岐須美美命
+1 SOUR @S3@
+2 PAGE Q13257020
+0 @I211@ INDI
+1 NAME Kotoshironushi
+1 SEX M
+1 FAMS @F182@
+1 NOTE A deity. The Kojiki makes Ōmononushi the father of Jimmu's empress instead.
+1 SOUR @S6@
+2 PAGE Volume 3
+1 SOUR @S2@
+2 PAGE Kotoshironushi
+1 SOUR @S4@
+2 PAGE 事代主
+1 SOUR @S3@
+2 PAGE Q8009611
+0 @I212@ INDI
+1 NAME Himetataraisuzu-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F182@
+1 FAMS @F1@
+1 SOUR @S6@
+2 PAGE Volume 3
+1 SOUR @S2@
+2 PAGE Himetataraisuzu-hime
+1 SOUR @S4@
+2 PAGE ヒメタタライスズヒメ
+1 SOUR @S3@
+2 PAGE Q5353793
+0 @I213@ INDI
+1 NAME Hikoyai
+1 SEX M
+1 DEAT Y
+1 FAMC @F1@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Jimmu
+1 SOUR @S2@
+2 PAGE Hikoyai
+1 SOUR @S4@
+2 PAGE 日子八井命
+1 SOUR @S3@
+2 PAGE Q11086120
+0 @I214@ INDI
+1 NAME Kamuyaimimi
+1 SEX M
+1 DEAT
+2 DATE CAL 578 B.C.
+1 BURI
+2 PLAC Unebi-yama no kita, Kashihara, Nara, Japan
+2 SOUR @S5@
+1 FAMC @F1@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S2@
+2 PAGE Kamuyaimimi
+1 SOUR @S4@
+2 PAGE 神八井耳命
+1 SOUR @S3@
+2 PAGE Q11588756
+0 @I215@ INDI
+1 NAME Isuzuyori-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F182@
+1 FAMS @F2@
+1 NOTE The Kojiki names Kawamata-hime as the empress instead.
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S2@
+2 PAGE Isuzuyori-hime
+1 SOUR @S4@
+2 PAGE 五十鈴依媛命
+1 SOUR @S3@
+2 PAGE Q10881557
+0 @I216@ INDI
+1 NAME Nunasokonakatsu-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F3@
+1 NOTE Daughter of Kamo no Kimi, a descendant of Kotoshironushi. The Kojiki names Akuto-hime as the empress instead.
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S2@
+2 PAGE Nunasokonakatsu-hime
+1 SOUR @S4@
+2 PAGE 渟名底仲媛
+1 SOUR @S3@
+2 PAGE Q11561868
+0 @I217@ INDI
+1 NAME Okisomimi
+1 SEX M
+1 DEAT Y
+1 FAMC @F3@
+1 FAMS @F184@
+1 NOTE The Kojiki has Tokonetsuhiko Irone in his place.
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S4@
+2 PAGE 息石耳命
+1 SOUR @S3@
+2 PAGE Q11492323
+0 @I218@ INDI
+1 NAME Shikitsuhiko
+1 SEX M
+1 DEAT Y
+1 FAMC @F3@
+1 FAMS @F183@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S4@
+2 PAGE 磯城津彦命
+1 SOUR @S3@
+2 PAGE Q106617602
+0 @I219@ INDI
+1 NAME Wachitsumi
+1 SEX M
+1 DEAT Y
+1 FAMC @F183@
+1 FAMS @F187@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Annei
+1 SOUR @S3@
+2 PAGE Q106617607
+0 @I220@ INDI
+1 NAME Amatoyotsu-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F184@
+1 FAMS @F4@
+1 NOTE The Kojiki names Futomawaka-hime as the empress instead.
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S2@
+2 PAGE Amonotoyototsu-hime
+1 SOUR @S4@
+2 PAGE 天豊津媛命
+1 SOUR @S3@
+2 PAGE Q10940731
+0 @I221@ INDI
+1 NAME Takeshihiko Kushitomose
+1 SEX M
+1 DEAT Y
+1 FAMC @F4@
+1 SOUR @S6@
+2 PAGE Volume 4
+0 @I222@ INDI
+1 NAME Yosotarashi-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F5@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S2@
+2 PAGE Yosotarashi-hime
+1 SOUR @S4@
+2 PAGE 世襲足媛
+1 SOUR @S3@
+2 PAGE Q10869205
+0 @I223@ INDI
+1 NAME Ametarashihiko Kunioshihito
+1 SEX M
+1 DEAT Y
+1 FAMC @F5@
+1 FAMS @F185@
+1 NOTE Several clans claimed him as their ancestor, among them the Wani, Kasuga and Ono.
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S4@
+2 PAGE 天足彦国押人命
+1 SOUR @S3@
+2 PAGE Q11443593
+0 @I224@ INDI
+1 NAME Oshi-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F185@
+1 FAMS @F6@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S2@
+2 PAGE Oshihime
+1 SOUR @S4@
+2 PAGE 押媛
+1 SOUR @S3@
+2 PAGE Q11076797
+0 @I225@ INDI
+1 NAME Ōkibi no Morosusumi
+1 SEX M
+1 DEAT Y
+1 FAMC @F6@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Kōan
+0 @I226@ INDI
+1 NAME Kuwashi-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F7@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S2@
+2 PAGE Kuwashi-hime
+1 SOUR @S4@
+2 PAGE 細媛命
+1 SOUR @S3@
+2 PAGE Q11605816
+0 @I227@ INDI
+1 NAME Kasuga no Chichihayayamaka-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F186@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S4@
+2 PAGE 春日千乳早山香媛
+1 SOUR @S3@
+2 PAGE Q97539424
+0 @I228@ INDI
+1 NAME Chichihaya-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F186@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Kōrei
+1 SOUR @S4@
+2 PAGE 孝霊天皇
+1 SOUR @S3@
+2 PAGE Q10904825
+0 @I229@ INDI
+1 NAME Yamato no Kunika-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F187@
+1 FAMS @F188@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S4@
+2 PAGE 倭国香媛
+1 SOUR @S3@
+2 PAGE Q97539246
+0 @I230@ INDI
+1 NAME Yamato Totohi Momoso-hime
+1 SEX F
+1 DEAT
+2 DATE CAL 88 B.C.
+1 BURI
+2 PLAC Hashihaka Kofun, Sakurai, Nara, Japan
+2 SOUR @S5@
+1 FAMC @F188@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S2@
+2 PAGE Yamato-totohi-momoso-hime
+1 SOUR @S4@
+2 PAGE 倭迹迹日百襲姫命
+1 SOUR @S3@
+2 PAGE Q11387098
+0 @I231@ INDI
+1 NAME Hikosashikatawake
+1 SEX M
+1 DEAT Y
+1 FAMC @F188@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Kōrei
+0 @I232@ INDI
+1 NAME Kibitsuhiko
+1 SEX M
+1 DEAT Y
+1 BURI
+2 PLAC Nakayama Chausuyama Kofun, Okayama, Japan
+2 SOUR @S5@
+1 FAMC @F188@
+1 NOTE One of the four generals said to have been sent out to the provinces under Sujin. He is linked with the folk tale of Momotarō.
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S2@
+2 PAGE Kibitsuhiko-no-mikoto
+1 SOUR @S4@
+2 PAGE 吉備津彦命
+1 SOUR @S3@
+2 PAGE Q65318
+0 @I233@ INDI
+1 NAME Yamato Totowakaya-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F188@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S4@
+2 PAGE 孝霊天皇
+1 SOUR @S3@
+2 PAGE Q11387099
+0 @I234@ INDI
+1 NAME Haeirodo
+1 SEX F
+1 DEAT Y
+1 FAMC @F187@
+1 FAMS @F189@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S3@
+2 PAGE Q106617634
+0 @I235@ INDI
+1 NAME Hikosashima
+1 SEX M
+1 DEAT Y
+1 FAMC @F189@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S4@
+2 PAGE 彦狭島命
+1 SOUR @S3@
+2 PAGE Q11487957
+0 @I236@ INDI
+1 NAME Wakatakehiko
+1 SEX M
+1 DEAT Y
+1 FAMC @F189@
+1 FAMS @F215@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S4@
+2 PAGE 稚武彦命
+1 SOUR @S3@
+2 PAGE Q11596350
+0 @I237@ INDI
+1 NAME Utsushikome
+1 SEX F
+1 DEAT Y
+1 FAMS @F8@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S2@
+2 PAGE Utsushikome
+1 SOUR @S4@
+2 PAGE 欝色謎命
+1 SOUR @S3@
+2 PAGE Q11544859
+0 @I238@ INDI
+1 NAME Ōhiko
+1 SEX M
+1 DEAT Y
+1 FAMC @F8@
+1 FAMS @F203@
+1 NOTE One of the four generals said to have been sent out to the provinces under Sujin. An inscription of 471 on the Inariyama sword names an ancestor called Ohohiko, who may be the same man.
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S2@
+2 PAGE Prince Ōhiko
+1 SOUR @S4@
+2 PAGE 大彦命
+1 SOUR @S3@
+2 PAGE Q11435420
+0 @I239@ INDI
+1 NAME Sukunahiko Okokoro
+1 SEX M
+1 DEAT Y
+1 FAMC @F8@
+1 SOUR @S6@
+2 PAGE Volume 4
+0 @I240@ INDI
+1 NAME Yamato Toto-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F8@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S4@
+2 PAGE 孝元天皇
+1 SOUR @S3@
+2 PAGE Q11387096
+0 @I241@ INDI
+1 NAME Ikagashikome
+1 SEX F
+1 DEAT Y
+1 FAMS @F9@
+1 FAMS @F190@
+1 NOTE Wife of Kōgen, and later of his son Kaika.
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S2@
+2 PAGE Ikagashikome
+1 SOUR @S4@
+2 PAGE 伊香色謎命
+1 SOUR @S3@
+2 PAGE Q10885176
+0 @I242@ INDI
+1 NAME Hikofutsuoshi no Makoto
+1 SEX M
+1 DEAT Y
+1 FAMC @F190@
+1 FAMS @F192@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S4@
+2 PAGE 彦太忍信命
+1 SOUR @S3@
+2 PAGE Q11487911
+0 @I243@ INDI
+1 NAME Haniyasu-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F191@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S4@
+2 PAGE 埴安媛
+1 SOUR @S3@
+2 PAGE Q97539290
+0 @I244@ INDI
+1 NAME Takehaniyasuhiko
+1 SEX M
+1 DEAT
+2 DATE CAL 88 B.C.
+1 FAMC @F191@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE Killed in a revolt against Sujin.
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S4@
+2 PAGE 武埴安彦命
+1 SOUR @S3@
+2 PAGE Q11545865
+0 @I245@ INDI
+1 NAME Yanushi Oshio Takeogokoro
+1 SEX M
+1 DEAT Y
+1 FAMC @F192@
+1 FAMS @F193@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S4@
+2 PAGE 屋主忍男武雄心命
+1 SOUR @S3@
+2 PAGE Q11465637
+0 @I246@ INDI
+1 NAME Takenouchi no Sukune
+1 SEX M
+1 BIRT
+2 DATE CAL 84
+1 DEAT Y
+1 FAMC @F193@
+1 NOTE Said to have served five emperors, from Keikō to Nintoku. The Kojiki makes him a son of Hikofutsuoshi no Makoto.
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S2@
+2 PAGE Takenouchi no Sukune
+1 SOUR @S4@
+2 PAGE 武内宿禰
+1 SOUR @S3@
+2 PAGE Q1073668
+0 @I247@ INDI
+1 NAME Mimatsu-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F9@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Kaika
+1 SOUR @S3@
+2 PAGE Q11489233
+0 @I248@ INDI
+1 NAME Taniwa no Takano-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F194@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S3@
+2 PAGE Q106379581
+0 @I249@ INDI
+1 NAME Hikoyumusumi
+1 SEX M
+1 DEAT Y
+1 FAMC @F194@
+1 FAMS @F197@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S3@
+2 PAGE Q106381839
+0 @I250@ INDI
+1 NAME Hahatsu-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F195@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S4@
+2 PAGE 意祁都比売命
+1 SOUR @S3@
+2 PAGE Q97496338
+0 @I251@ INDI
+1 NAME Hikoimasu
+1 SEX M
+1 DEAT Y
+1 BURI
+2 PLAC Iwata tomb, Gifu, Japan
+2 SOUR @S5@
+1 FAMC @F195@
+1 FAMS @F198@
+1 FAMS @F199@
+1 FAMS @F200@
+1 SOUR @S6@
+2 PAGE Volume 4
+1 SOUR @S4@
+2 PAGE 彦坐王
+1 SOUR @S3@
+2 PAGE Q11487910
+0 @I252@ INDI
+1 NAME Washi-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F196@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Kaika
+1 SOUR @S3@
+2 PAGE Q106381102
+0 @I253@ INDI
+1 NAME Taketoyohazurawake
+1 SEX M
+1 DEAT Y
+1 FAMC @F196@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Kaika
+0 @I254@ INDI
+1 NAME Ōtsutsukitarine
+1 SEX M
+1 DEAT Y
+1 FAMC @F197@
+1 FAMS @F211@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Kaika
+1 SOUR @S4@
+2 PAGE 大筒木垂根王
+1 SOUR @S3@
+2 PAGE Q97539311
+0 @I255@ INDI
+1 NAME Saho no Ōkuramitome
+1 SEX F
+1 DEAT Y
+1 FAMS @F198@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Kaika
+1 SOUR @S4@
+2 PAGE 沙本之大闇見戸売
+1 SOUR @S3@
+2 PAGE Q13360104
+0 @I256@ INDI
+1 NAME Sahohiko
+1 SEX M
+1 DEAT
+2 DATE CAL 25 B.C.
+1 FAMC @F198@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE Died in his revolt against Suinin.
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S4@
+2 PAGE 狭穂彦王
+1 SOUR @S3@
+2 PAGE Q11571755
+0 @I257@ INDI
+1 NAME Saho-hime
+1 SEX F
+1 DEAT
+2 DATE CAL 25 B.C.
+1 FAMC @F198@
+1 FAMS @F206@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE Suinin's first empress. She died with her brother Sahohiko when his fort burned.
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S2@
+2 PAGE Saho-hime
+1 SOUR @S4@
+2 PAGE 狭穂姫命
+1 SOUR @S3@
+2 PAGE Q11571754
+0 @I258@ INDI
+1 NAME Okinaga no Mizuyori-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F199@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Kaika
+0 @I259@ INDI
+1 NAME Tanba no Michinushi
+1 SEX M
+1 DEAT Y
+1 FAMC @F199@
+1 FAMS @F207@
+1 FAMS @F208@
+1 NOTE One of the four generals said to have been sent out to the provinces under Sujin. Another version makes him a son of Hikoyumusumi.
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S4@
+2 PAGE 丹波道主命
+1 SOUR @S3@
+2 PAGE Q11368587
+0 @I260@ INDI
+1 NAME Tanba no Kawakami no Masu no Iratsume
+1 SEX F
+1 DEAT Y
+1 FAMS @F207@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Kaika
+0 @I261@ INDI
+1 NAME Oketsu-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F200@
+1 NOTE Younger sister of Hikoimasu's mother. Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Kaika
+0 @I262@ INDI
+1 NAME Yamashiro no Ōtsutsuki no Mawaka
+1 SEX M
+1 DEAT Y
+1 FAMC @F200@
+1 FAMS @F201@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Kaika
+1 SOUR @S4@
+2 PAGE 山代之大筒木真若王
+1 SOUR @S3@
+2 PAGE Q11466268
+0 @I263@ INDI
+1 NAME Kanimeikazuchi
+1 SEX M
+1 DEAT Y
+1 FAMC @F201@
+1 FAMS @F202@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Kaika
+1 SOUR @S4@
+2 PAGE 迦邇米雷王
+1 SOUR @S3@
+2 PAGE Q11639141
+0 @I264@ INDI
+1 NAME Okinaga no Sukune
+1 SEX M
+1 DEAT Y
+1 FAMC @F202@
+1 FAMS @F232@
+1 SOUR @S6@
+2 PAGE Volume 9
+1 SOUR @S4@
+2 PAGE 息長宿禰王
+1 SOUR @S3@
+2 PAGE Q11492327
+0 @I265@ INDI
+1 NAME Katsuragi no Takanuka-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F232@
+1 NOTE Said to descend from Amenohiboko, a prince of Silla in Korea.
+1 SOUR @S6@
+2 PAGE Volume 9
+1 SOUR @S4@
+2 PAGE 葛城高顙媛
+1 SOUR @S3@
+2 PAGE Q21995144
+0 @I266@ INDI
+1 NAME Mimaki-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F203@
+1 FAMS @F10@
+1 SOUR @S6@
+2 PAGE Volume 5
+1 SOUR @S2@
+2 PAGE Mimaki-hime
+1 SOUR @S4@
+2 PAGE 御間城姫
+1 SOUR @S3@
+2 PAGE Q11071228
+0 @I267@ INDI
+1 NAME Hikoisachi
+1 SEX M
+1 DEAT Y
+1 FAMC @F10@
+1 SOUR @S6@
+2 PAGE Volume 5
+0 @I268@ INDI
+1 NAME Kunikata-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F10@
+1 SOUR @S6@
+2 PAGE Volume 5
+1 SOUR @S3@
+2 PAGE Q10926851
+0 @I269@ INDI
+1 NAME Chichitsukuyamato-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F10@
+1 SOUR @S6@
+2 PAGE Volume 5
+1 SOUR @S4@
+2 PAGE 崇神天皇
+1 SOUR @S3@
+2 PAGE Q10904824
+0 @I270@ INDI
+1 NAME Yamatohiko
+1 SEX M
+1 DEAT
+2 DATE CAL 2 B.C.
+1 BURI
+2 PLAC Musa no tsukisaka tomb, Kashihara, Nara, Japan
+2 SOUR @S5@
+1 FAMC @F10@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE His servants were buried alive with him. That is said to be why clay figures, haniwa, were used from then on.
+1 SOUR @S6@
+2 PAGE Volume 5
+1 SOUR @S4@
+2 PAGE 倭彦命
+1 SOUR @S3@
+2 PAGE Q11387083
+0 @I271@ INDI
+1 NAME Ikatsuruhiko
+1 SEX M
+1 DEAT Y
+1 FAMC @F10@
+1 SOUR @S6@
+2 PAGE Volume 5
+0 @I272@ INDI
+1 NAME Tōtsu Ayume Maguwashi-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F204@
+1 SOUR @S6@
+2 PAGE Volume 5
+1 SOUR @S4@
+2 PAGE 遠津年魚眼眼妙媛
+1 SOUR @S3@
+2 PAGE Q97539597
+0 @I273@ INDI
+1 NAME Toyokiirihiko
+1 SEX M
+1 DEAT Y
+1 FAMC @F204@
+1 SOUR @S6@
+2 PAGE Volume 5
+1 SOUR @S4@
+2 PAGE 豊城入彦命
+1 SOUR @S3@
+2 PAGE Q11633375
+0 @I274@ INDI
+1 NAME Toyosukiiri-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F204@
+1 NOTE The first to serve Amaterasu outside the palace, as the high priestesses of Ise later did.
+1 SOUR @S6@
+2 PAGE Volume 5
+1 SOUR @S2@
+2 PAGE Toyosukiirihime
+1 SOUR @S4@
+2 PAGE 豊鍬入姫命
+1 SOUR @S3@
+2 PAGE Q10532771
+0 @I275@ INDI
+1 NAME Owari no Ōama-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F205@
+1 SOUR @S6@
+2 PAGE Volume 5
+1 SOUR @S4@
+2 PAGE 尾張大海媛
+1 SOUR @S3@
+2 PAGE Q136390932
+0 @I276@ INDI
+1 NAME Yasakairihiko
+1 SEX M
+1 DEAT Y
+1 BURI
+2 PLAC Kukuri tomb, Kani, Gifu, Japan
+2 SOUR @S5@
+1 FAMC @F205@
+1 FAMS @F217@
+1 SOUR @S6@
+2 PAGE Volume 5
+1 SOUR @S3@
+2 PAGE Q14759414
+0 @I277@ INDI
+1 NAME Nunakiiri-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F205@
+1 SOUR @S6@
+2 PAGE Volume 5
+1 SOUR @S4@
+2 PAGE 渟名城入姫命
+1 SOUR @S3@
+2 PAGE Q11561867
+0 @I278@ INDI
+1 NAME Tōchiniiri-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F205@
+1 SOUR @S6@
+2 PAGE Volume 5
+1 SOUR @S3@
+2 PAGE Q10904619
+0 @I279@ INDI
+1 NAME Ōirīki
+1 SEX M
+1 DEAT Y
+1 BURI
+2 PLAC Kodanaka Shinnōzuka Kofun, Nakanoto, Ishikawa, Japan
+2 SOUR @S5@
+1 FAMC @F205@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Sujin
+1 SOUR @S4@
+2 PAGE 大入杵命
+1 SOUR @S3@
+2 PAGE Q115530425
+0 @I280@ INDI
+1 NAME Homutsuwake
+1 SEX M
+1 DEAT Y
+1 FAMC @F206@
+1 NOTE Said to have been unable to speak until he saw a swan fly over.
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S4@
+2 PAGE 誉津別命
+1 SOUR @S3@
+2 PAGE Q11631423
+0 @I281@ INDI
+1 NAME Hibasu-hime
+1 SEX F
+1 DEAT
+2 DATE CAL 3
+1 BURI
+2 PLAC Saki no terama no misasagi, Nara, Nara, Japan
+2 SOUR @S5@
+1 FAMC @F207@
+1 FAMS @F11@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE Suinin's second empress. The first haniwa, clay tomb figures, are said to have been made for her burial.
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S2@
+2 PAGE Hibasu-hime
+1 SOUR @S4@
+2 PAGE 日葉酢媛命
+1 SOUR @S3@
+2 PAGE Q8375821
+0 @I282@ INDI
+1 NAME Inishikiirihiko
+1 SEX M
+1 DEAT Y
+1 BURI
+2 PLAC Uto tomb, Misaki, Osaka, Japan
+2 SOUR @S5@
+1 FAMC @F11@
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S4@
+2 PAGE 五十瓊敷入彦命
+1 SOUR @S3@
+2 PAGE Q11372194
+0 @I283@ INDI
+1 NAME Ōnakatsu-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F11@
+1 SOUR @S6@
+2 PAGE Volume 6
+0 @I284@ INDI
+1 NAME Yamato-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F11@
+1 NOTE Said to have founded the Ise Shrine.
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S2@
+2 PAGE Yamatohime-no-mikoto
+1 SOUR @S4@
+2 PAGE 倭姫命
+1 SOUR @S3@
+2 PAGE Q4388732
+0 @I285@ INDI
+1 NAME Wakakiniirihiko
+1 SEX M
+1 DEAT Y
+1 FAMC @F11@
+1 SOUR @S6@
+2 PAGE Volume 6
+0 @I286@ INDI
+1 NAME Nubataniiri-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F208@
+1 FAMS @F209@
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S3@
+2 PAGE Q108043975
+0 @I287@ INDI
+1 NAME Nuteshiwake
+1 SEX M
+1 DEAT Y
+1 FAMC @F209@
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S3@
+2 PAGE Q106379492
+0 @I288@ INDI
+1 NAME Ikatarashi-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F209@
+1 SOUR @S6@
+2 PAGE Volume 6
+0 @I289@ INDI
+1 NAME Matono-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F207@
+1 FAMS @F246@
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S3@
+2 PAGE Q109930164
+0 @I290@ INDI
+1 NAME Azaminiiri-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F208@
+1 FAMS @F210@
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S3@
+2 PAGE Q109930863
+0 @I291@ INDI
+1 NAME Ikohayawake
+1 SEX M
+1 DEAT Y
+1 FAMC @F210@
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S4@
+2 PAGE 息速別命
+1 SOUR @S3@
+2 PAGE Q11492324
+0 @I292@ INDI
+1 NAME Wakaasatsu-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F210@
+1 SOUR @S6@
+2 PAGE Volume 6
+0 @I293@ INDI
+1 NAME Kaguya-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F211@
+1 FAMS @F212@
+1 NOTE Her name may be the source of the folk tale of Princess Kaguya. Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Suinin
+1 SOUR @S4@
+2 PAGE 迦具夜比売命
+1 SOUR @S3@
+2 PAGE Q97539584
+0 @I294@ INDI
+1 NAME Onabe
+1 SEX M
+1 DEAT Y
+1 FAMC @F212@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Suinin
+0 @I295@ INDI
+1 NAME Karihatatobe
+1 SEX F
+1 DEAT Y
+1 FAMS @F213@
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S3@
+2 PAGE Q109931020
+0 @I296@ INDI
+1 NAME Ochiwake
+1 SEX M
+1 DEAT Y
+1 FAMC @F213@
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S4@
+2 PAGE 祖別命
+1 SOUR @S3@
+2 PAGE Q11620549
+0 @I297@ INDI
+1 NAME Ikatarashihiko
+1 SEX M
+1 DEAT Y
+1 FAMC @F213@
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S4@
+2 PAGE 五十日足彦命
+1 SOUR @S3@
+2 PAGE Q11372186
+0 @I298@ INDI
+1 NAME Itakeruwake
+1 SEX M
+1 DEAT Y
+1 FAMC @F213@
+1 SOUR @S6@
+2 PAGE Volume 6
+0 @I299@ INDI
+1 NAME Kanihatatobe
+1 SEX F
+1 DEAT Y
+1 FAMS @F214@
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S3@
+2 PAGE Q109931034
+0 @I300@ INDI
+1 NAME Iwatsukuwake
+1 SEX M
+1 DEAT Y
+1 BURI
+2 PLAC Hakui Shrine, Hakui, Ishikawa, Japan
+2 SOUR @S5@
+1 FAMC @F214@
+1 FAMS @F218@
+1 NOTE Also an ancestor of Keitai through Keitai's mother.
+1 SOUR @S6@
+2 PAGE Volume 6
+1 SOUR @S4@
+2 PAGE 磐衝別命
+1 SOUR @S3@
+2 PAGE Q11587884
+0 @I301@ INDI
+1 NAME Futajiiri-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F214@
+1 FAMS @F14@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S2@
+2 PAGE Futaji Irihime
+1 SOUR @S4@
+2 PAGE 両道入姫命
+1 SOUR @S3@
+2 PAGE Q65248127
+0 @I302@ INDI
+1 NAME Harima no Inabi no Ōiratsume
+1 SEX F
+1 DEAT
+2 DATE CAL 122
+1 BURI
+2 PLAC Hinooka no misasagi, Kakogawa, Hyōgo, Japan
+2 SOUR @S5@
+1 FAMC @F215@
+1 FAMS @F216@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S2@
+2 PAGE Harima no Inabi no Ōiratsume
+1 SOUR @S4@
+2 PAGE 播磨稲日大郎姫
+1 SOUR @S3@
+2 PAGE Q11078587
+0 @I303@ INDI
+1 NAME Kushitsunowake
+1 SEX M
+1 DEAT Y
+1 FAMC @F216@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Keikō
+0 @I304@ INDI
+1 NAME Ōusu
+1 SEX M
+1 DEAT Y
+1 BURI
+2 PLAC Sanage Shrine, Toyota, Aichi, Japan
+2 SOUR @S5@
+1 FAMC @F216@
+1 NOTE Twin brother of Yamato Takeru.
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S4@
+2 PAGE 大碓皇子
+1 SOUR @S3@
+2 PAGE Q11438297
+0 @I305@ INDI
+1 NAME Yasakairi-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F217@
+1 FAMS @F12@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S2@
+2 PAGE Yasakairi-hime
+1 SOUR @S4@
+2 PAGE 八坂入媛命
+1 SOUR @S3@
+2 PAGE Q10892048
+0 @I306@ INDI
+1 NAME Iokiirihiko
+1 SEX M
+1 DEAT Y
+1 FAMC @F12@
+1 FAMS @F236@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S4@
+2 PAGE 五百城入彦皇子
+1 SOUR @S3@
+2 PAGE Q11372557
+0 @I307@ INDI
+1 NAME Oshinowake
+1 SEX M
+1 DEAT Y
+1 FAMC @F12@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I308@ INDI
+1 NAME Wakayamatoneko
+1 SEX M
+1 DEAT Y
+1 FAMC @F12@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S3@
+2 PAGE Q110449883
+0 @I309@ INDI
+1 NAME Ōsuwake
+1 SEX M
+1 DEAT Y
+1 FAMC @F12@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I310@ INDI
+1 NAME Nunoshi-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F12@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S4@
+2 PAGE 渟熨斗姫命
+1 SOUR @S3@
+2 PAGE Q65272539
+0 @I311@ INDI
+1 NAME Nunaki-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F12@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I312@ INDI
+1 NAME Iokiiri-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F12@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I313@ INDI
+1 NAME Kagoyori-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F12@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I314@ INDI
+1 NAME Isakiirihiko
+1 SEX M
+1 DEAT Y
+1 BURI
+2 PLAC Washiyama Kofun, Okazaki, Aichi, Japan
+2 SOUR @S5@
+1 FAMC @F12@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S4@
+2 PAGE 五十狭城入彦皇子
+1 SOUR @S3@
+2 PAGE Q18700560
+0 @I315@ INDI
+1 NAME Kibi no Ehiko
+1 SEX M
+1 DEAT Y
+1 FAMC @F12@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I316@ INDI
+1 NAME Takakiiri-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F12@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I317@ INDI
+1 NAME Oto-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F12@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I318@ INDI
+1 NAME Mizuha no Iratsume
+1 SEX F
+1 DEAT Y
+1 FAMC @F218@
+1 FAMS @F219@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S3@
+2 PAGE Q108044394
+0 @I319@ INDI
+1 NAME Iono
+1 SEX F
+1 DEAT Y
+1 FAMC @F219@
+1 NOTE Served Amaterasu at Ise.
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I320@ INDI
+1 NAME Ikawa-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F220@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S3@
+2 PAGE Q110450080
+0 @I321@ INDI
+1 NAME Kamukushi
+1 SEX M
+1 DEAT Y
+1 BURI
+2 PLAC Mure tomb, Takamatsu, Kagawa, Japan
+2 SOUR @S5@
+1 FAMC @F220@
+1 NOTE The Kojiki makes him a son of Harima no Inabi no Ōiratsume.
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S4@
+2 PAGE 神櫛皇子
+1 SOUR @S3@
+2 PAGE Q11590432
+0 @I322@ INDI
+1 NAME Inaseirihiko
+1 SEX M
+1 DEAT Y
+1 FAMC @F220@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S3@
+2 PAGE Q108044445
+0 @I323@ INDI
+1 NAME Takada-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F221@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S3@
+2 PAGE Q108044510
+0 @I324@ INDI
+1 NAME Takekunikoriwake
+1 SEX M
+1 DEAT Y
+1 FAMC @F221@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S4@
+2 PAGE 武国凝別皇子
+1 SOUR @S3@
+2 PAGE Q11545861
+0 @I325@ INDI
+1 NAME Himuka no Kaminaga Ōtane
+1 SEX F
+1 DEAT Y
+1 FAMS @F222@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I326@ INDI
+1 NAME Himuka no Sotsuhiko
+1 SEX M
+1 DEAT Y
+1 FAMC @F222@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I327@ INDI
+1 NAME So no Take-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F223@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I328@ INDI
+1 NAME Kunichiwake
+1 SEX M
+1 DEAT Y
+1 FAMC @F223@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I329@ INDI
+1 NAME Kunisewake
+1 SEX M
+1 DEAT Y
+1 FAMC @F223@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I330@ INDI
+1 NAME Toyotowake
+1 SEX M
+1 DEAT Y
+1 FAMC @F223@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S4@
+2 PAGE 豊門別命
+1 SOUR @S3@
+2 PAGE Q104539067
+0 @I331@ INDI
+1 NAME Himuka no Mihakashi-bime
+1 SEX F
+1 DEAT Y
+1 FAMS @F224@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I332@ INDI
+1 NAME Toyokuniwake
+1 SEX M
+1 DEAT Y
+1 FAMC @F224@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I333@ INDI
+1 NAME Inabi no Wakairatsume
+1 SEX F
+1 DEAT Y
+1 FAMC @F215@
+1 FAMS @F225@
+1 NOTE Sister of Harima no Inabi no Ōiratsume. Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Keikō
+1 SOUR @S3@
+2 PAGE Q108044550
+0 @I334@ INDI
+1 NAME Mawaka
+1 SEX M
+1 DEAT Y
+1 FAMC @F225@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Keikō
+0 @I335@ INDI
+1 NAME Hikohito no Ōe
+1 SEX M
+1 DEAT Y
+1 FAMC @F225@
+1 FAMS @F233@
+1 SOUR @S6@
+2 PAGE Volume 8
+1 SOUR @S4@
+2 PAGE 彦人大兄命
+1 SOUR @S3@
+2 PAGE Q11487893
+0 @I336@ INDI
+1 NAME Ototakara no Iratsume
+1 SEX F
+1 DEAT Y
+1 FAMS @F226@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Seimu
+0 @I337@ INDI
+1 NAME Wakanuke
+1 SEX M
+1 DEAT Y
+1 FAMC @F226@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Seimu
+0 @I338@ INDI
+1 NAME Inayoriwake
+1 SEX M
+1 DEAT Y
+1 FAMC @F14@
+1 NOTE The Kojiki gives his mother as Futaji-hime.
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S3@
+2 PAGE Q106382191
+0 @I339@ INDI
+1 NAME Nunoshiiri-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F14@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I340@ INDI
+1 NAME Wakatake
+1 SEX M
+1 DEAT Y
+1 FAMC @F14@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I341@ INDI
+1 NAME Kibi no Anato no Take-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F227@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S3@
+2 PAGE Q106382386
+0 @I342@ INDI
+1 NAME Takekaiko
+1 SEX M
+1 DEAT Y
+1 FAMC @F227@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I343@ INDI
+1 NAME Tōkiwake
+1 SEX M
+1 DEAT Y
+1 FAMC @F227@
+1 SOUR @S6@
+2 PAGE Volume 7
+0 @I344@ INDI
+1 NAME Ototachibana-hime
+1 SEX F
+1 DEAT
+2 DATE CAL 110
+2 PLAC Hashirimizu, Yokosuka, Kanagawa, Japan
+1 FAMS @F228@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE Said to have thrown herself into the sea to calm a storm and save Yamato Takeru.
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S4@
+2 PAGE 弟橘媛
+1 SOUR @S3@
+2 PAGE Q11487396
+0 @I345@ INDI
+1 NAME Wakatakehiko no Ō
+1 SEX M
+1 DEAT Y
+1 FAMC @F228@
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S3@
+2 PAGE Q106382493
+0 @I346@ INDI
+1 NAME Miyazu-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F247@
+1 NOTE Said to have kept the sword Kusanagi after Yamato Takeru's death. Atsuta Shrine was founded for it.
+1 SOUR @S6@
+2 PAGE Volume 7
+1 SOUR @S2@
+2 PAGE Miyazu-hime
+1 SOUR @S4@
+2 PAGE 宮簀媛
+1 SOUR @S3@
+2 PAGE Q11455216
+0 @I347@ INDI
+1 NAME Yamashiro no Kukumamori-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F229@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Chūai
+0 @I348@ INDI
+1 NAME Ashikami no Kamamiwake
+1 SEX M
+1 DEAT Y
+1 FAMC @F229@
+1 NOTE Put to death by his half-brother Chūai.
+1 SOUR @S6@
+2 PAGE Volume 8
+1 SOUR @S4@
+2 PAGE 蘆髪蒲見別王
+1 SOUR @S3@
+2 PAGE Q11625165
+0 @I349@ INDI
+1 NAME Okinagatawake
+1 SEX M
+1 DEAT Y
+1 FAMC @F230@
+1 FAMS @F231@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Chūai
+0 @I350@ INDI
+1 NAME Kuimatanagahiko
+1 SEX M
+1 DEAT Y
+1 FAMC @F231@
+1 FAMS @F242@
+1 SOUR @S6@
+2 PAGE Volume 10
+1 SOUR @S4@
+2 PAGE 杙俣長日子王
+1 SOUR @S3@
+2 PAGE Q97961931
+0 @I351@ INDI
+1 NAME Empress Jingū
+1 SEX F
+1 BIRT
+2 DATE CAL 170
+1 DEAT
+2 DATE CAL 269
+2 PLAC Sakurai, Nara, Japan
+1 BURI
+2 PLAC Saki no tatanami no ike no e no misasagi, Nara, Nara, Japan
+2 SOUR @S5@
+1 FAMC @F232@
+1 FAMS @F15@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE Said to have ruled as regent for Ōjin from 201 to 269.
+1 SOUR @S6@
+2 PAGE Volume 8
+1 SOUR @S2@
+2 PAGE Empress Jingū
+1 SOUR @S4@
+2 PAGE 神功皇后
+1 SOUR @S3@
+2 PAGE Q232803
+0 @I352@ INDI
+1 NAME Ōnakatsu-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F233@
+1 FAMS @F234@
+1 SOUR @S6@
+2 PAGE Volume 8
+0 @I353@ INDI
+1 NAME Kagosaka
+1 SEX M
+1 DEAT
+2 DATE CAL 201
+1 FAMC @F234@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 SOUR @S6@
+2 PAGE Volume 8
+1 SOUR @S4@
+2 PAGE 麛坂皇子
+1 SOUR @S3@
+2 PAGE Q11263696
+0 @I354@ INDI
+1 NAME Oshikuma
+1 SEX M
+1 DEAT
+2 DATE CAL 201
+2 PLAC Seta, Ōtsu, Shiga, Japan
+1 FAMC @F234@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE Drowned himself after losing a war against Jingū over the succession.
+1 SOUR @S6@
+2 PAGE Volume 8
+1 SOUR @S4@
+2 PAGE 忍熊皇子
+1 SOUR @S3@
+2 PAGE Q11490761
+0 @I355@ INDI
+1 NAME Oto-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F235@
+1 SOUR @S6@
+2 PAGE Volume 8
+0 @I356@ INDI
+1 NAME Homuyawake
+1 SEX M
+1 DEAT Y
+1 FAMC @F235@
+1 NOTE The Kojiki makes him a son of Jingū.
+1 SOUR @S6@
+2 PAGE Volume 8
+0 @I357@ INDI
+1 NAME Homudamawaka
+1 SEX M
+1 DEAT Y
+1 FAMC @F236@
+1 FAMS @F237@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Ōjin
+1 SOUR @S3@
+2 PAGE Q14759204
+0 @I358@ INDI
+1 NAME Nakatsu-hime
+1 SEX F
+1 DEAT Y
+1 BURI
+2 PLAC Nakatsuyama no misasagi, Fujiidera, Osaka, Japan
+2 SOUR @S5@
+1 FAMC @F237@
+1 FAMS @F16@
+1 SOUR @S6@
+2 PAGE Volume 10
+1 SOUR @S2@
+2 PAGE Nakatsuhime
+1 SOUR @S4@
+2 PAGE 仲姫命
+1 SOUR @S3@
+2 PAGE Q11378496
+0 @I359@ INDI
+1 NAME Arata
+1 SEX F
+1 DEAT Y
+1 FAMC @F16@
+1 SOUR @S6@
+2 PAGE Volume 10
+0 @I360@ INDI
+1 NAME Netori
+1 SEX M
+1 DEAT Y
+1 FAMC @F16@
+1 FAMS @F252@
+1 SOUR @S6@
+2 PAGE Volume 10
+0 @I361@ INDI
+1 NAME Takakiiri-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F237@
+1 FAMS @F238@
+1 SOUR @S6@
+2 PAGE Volume 10
+1 SOUR @S4@
+2 PAGE 高城入姫命
+1 SOUR @S3@
+2 PAGE Q55406525
+0 @I362@ INDI
+1 NAME Nukata no Ōnakatsuhiko
+1 SEX M
+1 DEAT Y
+1 FAMC @F238@
+1 SOUR @S6@
+2 PAGE Volume 10
+1 SOUR @S4@
+2 PAGE 額田大中彦皇子
+1 SOUR @S3@
+2 PAGE Q55177820
+0 @I363@ INDI
+1 NAME Ōyamamori
+1 SEX M
+1 DEAT
+2 DATE CAL 310
+2 PLAC Uji, Kyoto, Japan
+1 BURI
+2 PLAC Narayama tomb, Nara, Nara, Japan
+2 SOUR @S5@
+1 FAMC @F238@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE Drowned in a revolt over the succession.
+1 SOUR @S6@
+2 PAGE Volume 10
+1 SOUR @S4@
+2 PAGE 大山守皇子
+1 SOUR @S3@
+2 PAGE Q11434606
+0 @I364@ INDI
+1 NAME Izanomawaka
+1 SEX M
+1 DEAT Y
+1 FAMC @F238@
+1 SOUR @S6@
+2 PAGE Volume 10
+0 @I365@ INDI
+1 NAME Ōhara
+1 SEX F
+1 DEAT Y
+1 FAMC @F238@
+1 SOUR @S6@
+2 PAGE Volume 10
+0 @I366@ INDI
+1 NAME Komukuta
+1 SEX F
+1 DEAT Y
+1 FAMC @F238@
+1 SOUR @S6@
+2 PAGE Volume 10
+0 @I367@ INDI
+1 NAME Oto-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F237@
+1 FAMS @F239@
+1 SOUR @S6@
+2 PAGE Volume 10
+1 SOUR @S4@
+2 PAGE 弟姫命
+1 SOUR @S3@
+2 PAGE Q55406538
+0 @I368@ INDI
+1 NAME Abe
+1 SEX F
+1 DEAT Y
+1 FAMC @F239@
+1 SOUR @S6@
+2 PAGE Volume 10
+0 @I369@ INDI
+1 NAME Awaji no Mihara
+1 SEX F
+1 DEAT Y
+1 FAMC @F239@
+1 FAMS @F252@
+1 SOUR @S6@
+2 PAGE Volume 10
+0 @I370@ INDI
+1 NAME Ki no Uno
+1 SEX F
+1 DEAT Y
+1 FAMC @F239@
+1 SOUR @S6@
+2 PAGE Volume 10
+0 @I371@ INDI
+1 NAME Mino no Iratsume
+1 SEX F
+1 DEAT Y
+1 FAMC @F239@
+1 NOTE Named in the Kojiki, but not in the Nihon Shoki.
+1 SOUR @S7@
+2 PAGE Reign of Ōjin
+0 @I372@ INDI
+1 NAME Miyanushi Yaka-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F240@
+1 SOUR @S6@
+2 PAGE Volume 10
+1 SOUR @S3@
+2 PAGE Q108043716
+0 @I373@ INDI
+1 NAME Uji no Wakiiratsuko
+1 SEX M
+1 DEAT
+2 DATE CAL 312
+2 PLAC Uji, Kyoto, Japan
+1 BURI
+2 PLAC Uji tomb, Uji, Kyoto, Japan
+2 SOUR @S5@
+1 FAMC @F240@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE Ōjin's chosen heir. He is said to have killed himself so that his half-brother Nintoku would take the throne.
+1 SOUR @S6@
+2 PAGE Volume 10
+1 SOUR @S4@
+2 PAGE 菟道稚郎子
+1 SOUR @S3@
+2 PAGE Q11619989
+0 @I374@ INDI
+1 NAME Yata
+1 SEX F
+1 DEAT Y
+1 FAMC @F240@
+1 FAMS @F249@
+1 SOUR @S6@
+2 PAGE Volume 10
+1 SOUR @S2@
+2 PAGE Princess Yata
+1 SOUR @S4@
+2 PAGE 八田皇女
+1 SOUR @S3@
+2 PAGE Q10892311
+0 @I375@ INDI
+1 NAME Metori
+1 SEX F
+1 DEAT
+2 DATE CAL 352
+1 FAMC @F240@
+1 FAMS @F251@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE Killed with her husband Hayabusawake after a revolt against Nintoku.
+1 SOUR @S6@
+2 PAGE Volume 10
+1 SOUR @S4@
+2 PAGE 雌鳥皇女
+1 SOUR @S3@
+2 PAGE Q55525858
+0 @I376@ INDI
+1 NAME Onabe-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F241@
+1 NOTE Sister of Miyanushi Yaka-hime.
+1 SOUR @S6@
+2 PAGE Volume 10
+0 @I377@ INDI
+1 NAME Uji no Wakiiratsume
+1 SEX F
+1 DEAT Y
+1 FAMC @F241@
+1 FAMS @F250@
+1 SOUR @S6@
+2 PAGE Volume 10
+0 @I378@ INDI
+1 NAME Okinaga Mawakanakatsu-hime
+1 SEX F
+1 DEAT Y
+1 FAMC @F242@
+1 FAMS @F245@
+1 NOTE The Nihon Shoki calls her Oto-hime.
+1 SOUR @S7@
+2 PAGE Reign of Ōjin
+1 SOUR @S3@
+2 PAGE Q134447373
+0 @I379@ INDI
+1 NAME Ito-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F243@
+1 SOUR @S6@
+2 PAGE Volume 10
+0 @I380@ INDI
+1 NAME Hayabusawake
+1 SEX M
+1 DEAT
+2 DATE CAL 352
+1 FAMC @F243@
+1 FAMS @F251@
+1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
+1 NOTE Killed after a revolt against Nintoku.
+1 SOUR @S6@
+2 PAGE Volume 10
+1 SOUR @S4@
+2 PAGE 隼別皇子
+1 SOUR @S3@
+2 PAGE Q4378819
+0 @I381@ INDI
+1 NAME Himuka no Izumi no Naga-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F244@
+1 SOUR @S6@
+2 PAGE Volume 10
+0 @I382@ INDI
+1 NAME Ōhae
+1 SEX M
+1 DEAT Y
+1 FAMC @F244@
+1 SOUR @S6@
+2 PAGE Volume 10
+0 @I383@ INDI
+1 NAME Ohae
+1 SEX M
+1 DEAT Y
+1 FAMC @F244@
+1 SOUR @S6@
+2 PAGE Volume 10
+0 @I384@ INDI
+1 NAME E-hime
+1 SEX F
+1 DEAT Y
+1 FAMS @F248@
+1 NOTE A sister of Mitomowake of Kibi. She went home to see her parents, and Ōjin later visited her there.
+1 SOUR @S6@
+2 PAGE Volume 10
+1 SOUR @S3@
+2 PAGE Q108043809
 0 @F1@ FAM
 1 REFN F1
 1 HUSB @I1@
+1 WIFE @I212@
+1 CHIL @I213@
+1 CHIL @I214@
 1 CHIL @I2@
 0 @F2@ FAM
 1 REFN F2
 1 HUSB @I2@
+1 WIFE @I215@
 1 CHIL @I3@
 0 @F3@ FAM
 1 REFN F3
 1 HUSB @I3@
+1 WIFE @I216@
+1 CHIL @I217@
 1 CHIL @I4@
+1 CHIL @I218@
 0 @F4@ FAM
 1 REFN F4
 1 HUSB @I4@
+1 WIFE @I220@
 1 CHIL @I5@
+1 CHIL @I221@
 0 @F5@ FAM
 1 REFN F5
 1 HUSB @I5@
+1 WIFE @I222@
+1 CHIL @I223@
 1 CHIL @I6@
 0 @F6@ FAM
 1 REFN F6
 1 HUSB @I6@
+1 WIFE @I224@
+1 CHIL @I225@
 1 CHIL @I7@
 0 @F7@ FAM
 1 REFN F7
 1 HUSB @I7@
+1 WIFE @I226@
 1 CHIL @I8@
 0 @F8@ FAM
 1 REFN F8
 1 HUSB @I8@
+1 WIFE @I237@
+1 CHIL @I238@
 1 CHIL @I9@
+1 CHIL @I239@
+1 CHIL @I240@
 0 @F9@ FAM
 1 REFN F9
 1 HUSB @I9@
+1 WIFE @I241@
 1 CHIL @I10@
+1 CHIL @I247@
 0 @F10@ FAM
 1 REFN F10
 1 HUSB @I10@
+1 WIFE @I266@
 1 CHIL @I11@
+1 CHIL @I267@
+1 CHIL @I268@
+1 CHIL @I269@
+1 CHIL @I270@
+1 CHIL @I271@
 0 @F11@ FAM
 1 REFN F11
 1 HUSB @I11@
+1 WIFE @I281@
+1 CHIL @I282@
 1 CHIL @I12@
+1 CHIL @I283@
+1 CHIL @I284@
+1 CHIL @I285@
 0 @F12@ FAM
 1 REFN F12
 1 HUSB @I12@
+1 WIFE @I305@
 1 CHIL @I13@
-1 CHIL @I14@
-0 @F13@ FAM
-1 REFN F13
-1 HUSB @I13@
+1 CHIL @I306@
+1 CHIL @I307@
+1 CHIL @I308@
+1 CHIL @I309@
+1 CHIL @I310@
+1 CHIL @I311@
+1 CHIL @I312@
+1 CHIL @I313@
+1 CHIL @I314@
+1 CHIL @I315@
+1 CHIL @I316@
+1 CHIL @I317@
 0 @F14@ FAM
 1 REFN F14
 1 HUSB @I14@
+1 WIFE @I301@
+1 CHIL @I338@
 1 CHIL @I15@
+1 CHIL @I339@
+1 CHIL @I340@
 0 @F15@ FAM
 1 REFN F15
 1 HUSB @I15@
+1 WIFE @I351@
 1 CHIL @I16@
 0 @F16@ FAM
 1 REFN F16
 1 HUSB @I16@
+1 WIFE @I358@
+1 CHIL @I359@
 1 CHIL @I17@
+1 CHIL @I360@
 0 @F17@ FAM
 1 REFN F17
 1 HUSB @I17@
 1 CHIL @I18@
 1 CHIL @I19@
 1 CHIL @I20@
-1 CHIL @I186@
-1 CHIL @I27@
 0 @F18@ FAM
 1 REFN F18
 1 HUSB @I18@
-0 @F19@ FAM
-1 REFN F19
-1 HUSB @I19@
+1 CHIL @I186@
 0 @F20@ FAM
 1 REFN F20
 1 HUSB @I20@
 1 CHIL @I21@
 1 CHIL @I22@
-0 @F21@ FAM
-1 REFN F21
-1 HUSB @I21@
 0 @F22@ FAM
 1 REFN F22
 1 HUSB @I22@
 1 CHIL @I23@
-0 @F23@ FAM
-1 REFN F23
-1 HUSB @I23@
-1 CHIL @I24@
-1 CHIL @I25@
 0 @F24@ FAM
 1 REFN F24
 1 HUSB @I186@
-0 @F25@ FAM
-1 REFN F25
-1 HUSB @I24@
+1 CHIL @I24@
+1 CHIL @I25@
 0 @F26@ FAM
 1 REFN F26
 1 HUSB @I25@
 1 CHIL @I26@
-0 @F27@ FAM
-1 REFN F27
-1 HUSB @I26@
 0 @F28@ FAM
 1 REFN F28
 1 HUSB @I27@
-1 CHIL @I28@
+1 CHIL @I187@
 0 @F29@ FAM
 1 REFN F29
 1 HUSB @I28@
@@ -1056,12 +6071,6 @@
 1 CHIL @I30@
 1 CHIL @I31@
 1 CHIL @I32@
-0 @F31@ FAM
-1 REFN F31
-1 HUSB @I30@
-0 @F32@ FAM
-1 REFN F32
-1 HUSB @I31@
 0 @F33@ FAM
 1 REFN F33
 1 HUSB @I32@
@@ -1073,18 +6082,11 @@
 1 REFN F34
 1 HUSB @I33@
 1 WIFE @I34@
-0 @F35@ FAM
-1 REFN F35
-1 HUSB @I35@
-0 @F36@ FAM
-1 REFN F36
-1 HUSB @I36@
 0 @F37@ FAM
 1 REFN F37
 1 HUSB @I37@
 1 CHIL @I38@
 1 CHIL @I39@
-1 CHIL @I41@
 0 @F38@ FAM
 1 REFN F38
 1 HUSB @I33@
@@ -1094,13 +6096,12 @@
 1 HUSB @I38@
 1 WIFE @I40@
 1 CHIL @I42@
+1 CHIL @I44@
 0 @F40@ FAM
 1 REFN F40
 1 HUSB @I39@
 1 CHIL @I40@
-0 @F41@ FAM
-1 REFN F41
-1 HUSB @I41@
+1 CHIL @I41@
 0 @F42@ FAM
 1 REFN F42
 1 HUSB @I42@
@@ -1108,24 +6109,15 @@
 1 CHIL @I45@
 1 CHIL @I50@
 1 CHIL @I57@
-0 @F43@ FAM
-1 REFN F43
-1 HUSB @I43@
 0 @F44@ FAM
 1 REFN F44
 1 HUSB @I44@
-1 CHIL @I46@
-0 @F45@ FAM
-1 REFN F45
-1 HUSB @I38@
-1 CHIL @I44@
-1 CHIL @I55@
-0 @F46@ FAM
-1 REFN F46
 1 WIFE @I45@
+1 CHIL @I46@
 0 @F47@ FAM
 1 REFN F47
 1 HUSB @I46@
+1 WIFE @I50@
 1 CHIL @I49@
 1 CHIL @I51@
 0 @F48@ FAM
@@ -1138,27 +6130,15 @@
 1 HUSB @I49@
 1 WIFE @I48@
 1 CHIL @I52@
-0 @F50@ FAM
-1 REFN F50
-1 WIFE @I50@
-0 @F51@ FAM
-1 REFN F51
-1 WIFE @I51@
 0 @F52@ FAM
 1 REFN F52
 1 HUSB @I52@
 1 WIFE @I53@
 1 CHIL @I54@
-0 @F53@ FAM
-1 REFN F53
-1 WIFE @I54@
 0 @F54@ FAM
 1 REFN F54
 1 HUSB @I55@
 1 CHIL @I56@
-0 @F55@ FAM
-1 REFN F55
-1 HUSB @I56@
 0 @F56@ FAM
 1 REFN F56
 1 HUSB @I57@
@@ -1169,19 +6149,13 @@
 1 CHIL @I59@
 0 @F58@ FAM
 1 REFN F58
-1 WIFE @I59@
+1 HUSB @I59@
 1 CHIL @I60@
 1 CHIL @I61@
-0 @F59@ FAM
-1 REFN F59
-1 HUSB @I60@
 0 @F60@ FAM
 1 REFN F60
 1 HUSB @I61@
 1 CHIL @I63@
-0 @F61@ FAM
-1 REFN F61
-1 HUSB @I62@
 0 @F62@ FAM
 1 REFN F62
 1 HUSB @I59@
@@ -1199,9 +6173,6 @@
 1 REFN F65
 1 HUSB @I65@
 1 CHIL @I66@
-0 @F66@ FAM
-1 REFN F66
-1 HUSB @I66@
 0 @F67@ FAM
 1 REFN F67
 1 HUSB @I67@
@@ -1215,9 +6186,6 @@
 1 HUSB @I69@
 1 CHIL @I70@
 1 CHIL @I71@
-0 @F70@ FAM
-1 REFN F70
-1 HUSB @I70@
 0 @F71@ FAM
 1 REFN F71
 1 HUSB @I71@
@@ -1232,13 +6200,6 @@
 1 REFN F73
 1 HUSB @I73@
 1 CHIL @I75@
-0 @F74@ FAM
-1 REFN F74
-1 HUSB @I74@
-0 @F75@ FAM
-1 REFN F75
-1 HUSB @I75@
-1 WIFE @I78@
 0 @F76@ FAM
 1 REFN F76
 1 HUSB @I75@
@@ -1249,16 +6210,16 @@
 1 REFN F77
 1 HUSB @I76@
 1 WIFE @I77@
-1 CHIL @I78@
+1 CHIL @I85@
 1 CHIL @I80@
 1 CHIL @I82@
 1 CHIL @I84@
 1 CHIL @I88@
-1 CHIL @I93@
 0 @F78@ FAM
 1 REFN F78
 1 HUSB @I79@
 1 WIFE @I80@
+1 CHIL @I189@
 0 @F79@ FAM
 1 REFN F79
 1 HUSB @I81@
@@ -1279,10 +6240,6 @@
 0 @F83@ FAM
 1 REFN F83
 1 HUSB @I89@
-0 @F84@ FAM
-1 REFN F84
-1 HUSB @I86@
-1 CHIL @I89@
 1 CHIL @I90@
 0 @F85@ FAM
 1 REFN F85
@@ -1292,12 +6249,12 @@
 1 REFN F86
 1 HUSB @I91@
 1 CHIL @I92@
-1 CHIL @I98@
 0 @F87@ FAM
 1 REFN F87
 1 HUSB @I92@
 1 WIFE @I94@
 1 CHIL @I96@
+1 CHIL @I98@
 0 @F88@ FAM
 1 REFN F88
 1 HUSB @I92@
@@ -1307,12 +6264,6 @@
 1 REFN F89
 1 HUSB @I93@
 1 CHIL @I94@
-0 @F90@ FAM
-1 REFN F90
-1 HUSB @I96@
-0 @F91@ FAM
-1 REFN F91
-1 HUSB @I97@
 0 @F92@ FAM
 1 REFN F92
 1 HUSB @I98@
@@ -1327,9 +6278,6 @@
 1 REFN F94
 1 HUSB @I101@
 1 CHIL @I102@
-0 @F95@ FAM
-1 REFN F95
-1 HUSB @I102@
 0 @F96@ FAM
 1 REFN F96
 1 HUSB @I103@
@@ -1341,9 +6289,6 @@
 1 WIFE @I105@
 1 CHIL @I107@
 1 CHIL @I116@
-0 @F98@ FAM
-1 REFN F98
-1 HUSB @I106@
 0 @F99@ FAM
 1 REFN F99
 1 HUSB @I107@
@@ -1368,9 +6313,6 @@
 1 HUSB @I113@
 1 WIFE @I114@
 1 CHIL @I115@
-0 @F104@ FAM
-1 REFN F104
-1 HUSB @I115@
 0 @F105@ FAM
 1 REFN F105
 1 HUSB @I116@
@@ -1379,9 +6321,6 @@
 1 REFN F106
 1 HUSB @I117@
 1 CHIL @I118@
-0 @F107@ FAM
-1 REFN F107
-1 HUSB @I118@
 0 @F108@ FAM
 1 REFN F108
 1 HUSB @I119@
@@ -1391,7 +6330,6 @@
 1 REFN F109
 1 HUSB @I120@
 1 CHIL @I123@
-1 CHIL @I126@
 0 @F110@ FAM
 1 REFN F110
 1 HUSB @I121@
@@ -1405,17 +6343,12 @@
 1 REFN F112
 1 HUSB @I123@
 1 CHIL @I124@
+1 CHIL @I126@
 0 @F113@ FAM
 1 REFN F113
 1 HUSB @I124@
 1 CHIL @I177@
 1 CHIL @I179@
-0 @F114@ FAM
-1 REFN F114
-1 HUSB @I125@
-0 @F115@ FAM
-1 REFN F115
-1 HUSB @I126@
 0 @F116@ FAM
 1 REFN F116
 1 HUSB @I127@
@@ -1426,12 +6359,6 @@
 1 HUSB @I128@
 1 CHIL @I129@
 1 CHIL @I130@
-0 @F118@ FAM
-1 REFN F118
-1 HUSB @I129@
-0 @F119@ FAM
-1 REFN F119
-1 HUSB @I130@
 0 @F120@ FAM
 1 REFN F120
 1 HUSB @I131@
@@ -1440,9 +6367,6 @@
 1 REFN F121
 1 HUSB @I185@
 1 CHIL @I131@
-0 @F122@ FAM
-1 REFN F122
-1 HUSB @I132@
 0 @F123@ FAM
 1 REFN F123
 1 HUSB @I133@
@@ -1481,21 +6405,15 @@
 1 HUSB @I140@
 1 WIFE @I141@
 1 CHIL @I142@
-0 @F132@ FAM
-1 REFN F132
-1 WIFE @I142@
-0 @F133@ FAM
-1 REFN F133
-1 HUSB @I143@
+1 MARR
+2 DATE 1620
+2 SOUR @S2@
 0 @F134@ FAM
 1 REFN F134
 1 HUSB @I140@
 1 CHIL @I143@
 1 CHIL @I144@
 1 CHIL @I145@
-0 @F135@ FAM
-1 REFN F135
-1 HUSB @I144@
 0 @F136@ FAM
 1 REFN F136
 1 HUSB @I145@
@@ -1504,7 +6422,7 @@
 1 REFN F137
 1 HUSB @I146@
 1 CHIL @I147@
-1 CHIL @I153@
+1 CHIL @I190@
 0 @F138@ FAM
 1 REFN F138
 1 HUSB @I147@
@@ -1518,9 +6436,6 @@
 1 REFN F140
 1 HUSB @I149@
 1 CHIL @I151@
-0 @F141@ FAM
-1 REFN F141
-1 WIFE @I150@
 0 @F142@ FAM
 1 REFN F142
 1 HUSB @I151@
@@ -1529,54 +6444,54 @@
 1 REFN F143
 1 HUSB @I152@
 1 WIFE @I155@
-1 CHIL @I157@
+1 MARR
+2 DATE 1794
+2 SOUR @S2@
 0 @F144@ FAM
 1 REFN F144
 1 HUSB @I153@
-1 CHIL @I152@
-0 @F145@ FAM
-1 REFN F145
-1 HUSB @I153@
 1 WIFE @I154@
+1 CHIL @I152@
 0 @F146@ FAM
 1 REFN F146
 1 HUSB @I157@
 1 WIFE @I156@
-0 @F147@ FAM
-1 REFN F147
-1 WIFE @I158@
 0 @F148@ FAM
 1 REFN F148
 1 HUSB @I159@
 1 WIFE @I160@
-1 CHIL @I161@
 0 @F149@ FAM
 1 REFN F149
 1 HUSB @I157@
 1 WIFE @I158@
-1 CHIL @I159@
 0 @F150@ FAM
 1 REFN F150
 1 HUSB @I161@
 1 WIFE @I162@
+1 MARR
+2 DATE 11 JAN 1869
+2 SOUR @S2@
 0 @F151@ FAM
 1 REFN F151
 1 HUSB @I163@
 1 WIFE @I165@
 1 CHIL @I166@
+1 MARR
+2 DATE 10 MAY 1900
+2 SOUR @S2@
 0 @F152@ FAM
 1 REFN F152
 1 HUSB @I161@
 1 WIFE @I164@
 1 CHIL @I163@
-0 @F153@ FAM
-1 REFN F153
-1 WIFE @I164@
 0 @F154@ FAM
 1 REFN F154
 1 HUSB @I166@
 1 WIFE @I167@
 1 CHIL @I168@
+1 MARR
+2 DATE 26 JAN 1924
+2 SOUR @S2@
 0 @F155@ FAM
 1 REFN F155
 1 HUSB @I168@
@@ -1584,33 +6499,31 @@
 1 CHIL @I170@
 1 CHIL @I173@
 1 CHIL @I176@
+1 MARR
+2 DATE 10 APR 1959
+2 SOUR @S2@
 0 @F156@ FAM
 1 REFN F156
 1 HUSB @I170@
 1 WIFE @I171@
 1 CHIL @I172@
+1 MARR
+2 DATE 9 JUN 1993
+2 SOUR @S2@
 0 @F157@ FAM
 1 REFN F157
 1 HUSB @I173@
-1 WIFE @I172@
+1 WIFE @I194@
 1 CHIL @I174@
 1 CHIL @I175@
-0 @F158@ FAM
-1 REFN F158
-1 WIFE @I174@
-0 @F159@ FAM
-1 REFN F159
-1 WIFE @I175@
-0 @F160@ FAM
-1 REFN F160
-1 WIFE @I176@
+1 CHIL @I195@
+1 MARR
+2 DATE 29 JUN 1990
+2 SOUR @S2@
 0 @F161@ FAM
 1 REFN F161
 1 HUSB @I177@
 1 WIFE @I178@
-0 @F162@ FAM
-1 REFN F162
-1 HUSB @I179@
 0 @F163@ FAM
 1 REFN F163
 1 HUSB @I180@
@@ -1624,11 +6537,466 @@
 1 REFN F165
 1 HUSB @I181@
 1 CHIL @I182@
-0 @F166@ FAM
-1 REFN F166
-1 HUSB @I183@
 0 @F167@ FAM
 1 REFN F167
 1 HUSB @I184@
 1 CHIL @I185@
+0 @F168@ FAM
+1 REFN F168
+1 HUSB @I187@
+1 CHIL @I188@
+0 @F169@ FAM
+1 REFN F169
+1 HUSB @I188@
+1 CHIL @I28@
+0 @F170@ FAM
+1 REFN F170
+1 HUSB @I44@
+1 CHIL @I55@
+0 @F171@ FAM
+1 REFN F171
+1 HUSB @I83@
+1 WIFE @I189@
+1 CHIL @I89@
+0 @F172@ FAM
+1 REFN F172
+1 HUSB @I190@
+1 CHIL @I153@
+0 @F173@ FAM
+1 REFN F173
+1 HUSB @I152@
+1 WIFE @I191@
+1 CHIL @I157@
+0 @F174@ FAM
+1 REFN F174
+1 HUSB @I157@
+1 WIFE @I192@
+1 CHIL @I159@
+0 @F175@ FAM
+1 REFN F175
+1 HUSB @I159@
+1 WIFE @I193@
+1 CHIL @I161@
+0 @F176@ FAM
+1 REFN F176
+1 WIFE @I196@
+1 CHIL @I197@
+0 @F177@ FAM
+1 REFN F177
+1 HUSB @I197@
+1 CHIL @I198@
+0 @F178@ FAM
+1 REFN F178
+1 HUSB @I198@
+1 WIFE @I199@
+1 CHIL @I200@
+1 CHIL @I201@
+0 @F179@ FAM
+1 REFN F179
+1 HUSB @I201@
+1 WIFE @I202@
+1 CHIL @I203@
+0 @F180@ FAM
+1 REFN F180
+1 HUSB @I203@
+1 WIFE @I204@
+1 CHIL @I205@
+1 CHIL @I206@
+1 CHIL @I207@
+1 CHIL @I1@
+0 @F181@ FAM
+1 REFN F181
+1 HUSB @I1@
+1 WIFE @I208@
+1 CHIL @I209@
+1 CHIL @I210@
+0 @F182@ FAM
+1 REFN F182
+1 HUSB @I211@
+1 CHIL @I212@
+1 CHIL @I215@
+0 @F183@ FAM
+1 REFN F183
+1 HUSB @I218@
+1 CHIL @I219@
+0 @F184@ FAM
+1 REFN F184
+1 HUSB @I217@
+1 CHIL @I220@
+0 @F185@ FAM
+1 REFN F185
+1 HUSB @I223@
+1 CHIL @I224@
+0 @F186@ FAM
+1 REFN F186
+1 HUSB @I7@
+1 WIFE @I227@
+1 CHIL @I228@
+0 @F187@ FAM
+1 REFN F187
+1 HUSB @I219@
+1 CHIL @I229@
+1 CHIL @I234@
+0 @F188@ FAM
+1 REFN F188
+1 HUSB @I7@
+1 WIFE @I229@
+1 CHIL @I230@
+1 CHIL @I231@
+1 CHIL @I232@
+1 CHIL @I233@
+0 @F189@ FAM
+1 REFN F189
+1 HUSB @I7@
+1 WIFE @I234@
+1 CHIL @I235@
+1 CHIL @I236@
+0 @F190@ FAM
+1 REFN F190
+1 HUSB @I8@
+1 WIFE @I241@
+1 CHIL @I242@
+0 @F191@ FAM
+1 REFN F191
+1 HUSB @I8@
+1 WIFE @I243@
+1 CHIL @I244@
+0 @F192@ FAM
+1 REFN F192
+1 HUSB @I242@
+1 CHIL @I245@
+0 @F193@ FAM
+1 REFN F193
+1 HUSB @I245@
+1 CHIL @I246@
+0 @F194@ FAM
+1 REFN F194
+1 HUSB @I9@
+1 WIFE @I248@
+1 CHIL @I249@
+0 @F195@ FAM
+1 REFN F195
+1 HUSB @I9@
+1 WIFE @I250@
+1 CHIL @I251@
+0 @F196@ FAM
+1 REFN F196
+1 HUSB @I9@
+1 WIFE @I252@
+1 CHIL @I253@
+0 @F197@ FAM
+1 REFN F197
+1 HUSB @I249@
+1 CHIL @I254@
+0 @F198@ FAM
+1 REFN F198
+1 HUSB @I251@
+1 WIFE @I255@
+1 CHIL @I256@
+1 CHIL @I257@
+0 @F199@ FAM
+1 REFN F199
+1 HUSB @I251@
+1 WIFE @I258@
+1 CHIL @I259@
+0 @F200@ FAM
+1 REFN F200
+1 HUSB @I251@
+1 WIFE @I261@
+1 CHIL @I262@
+0 @F201@ FAM
+1 REFN F201
+1 HUSB @I262@
+1 CHIL @I263@
+0 @F202@ FAM
+1 REFN F202
+1 HUSB @I263@
+1 CHIL @I264@
+0 @F203@ FAM
+1 REFN F203
+1 HUSB @I238@
+1 CHIL @I266@
+0 @F204@ FAM
+1 REFN F204
+1 HUSB @I10@
+1 WIFE @I272@
+1 CHIL @I273@
+1 CHIL @I274@
+0 @F205@ FAM
+1 REFN F205
+1 HUSB @I10@
+1 WIFE @I275@
+1 CHIL @I276@
+1 CHIL @I277@
+1 CHIL @I278@
+1 CHIL @I279@
+0 @F206@ FAM
+1 REFN F206
+1 HUSB @I11@
+1 WIFE @I257@
+1 CHIL @I280@
+0 @F207@ FAM
+1 REFN F207
+1 HUSB @I259@
+1 WIFE @I260@
+1 CHIL @I281@
+1 CHIL @I289@
+0 @F208@ FAM
+1 REFN F208
+1 HUSB @I259@
+1 CHIL @I286@
+1 CHIL @I290@
+0 @F209@ FAM
+1 REFN F209
+1 HUSB @I11@
+1 WIFE @I286@
+1 CHIL @I287@
+1 CHIL @I288@
+0 @F210@ FAM
+1 REFN F210
+1 HUSB @I11@
+1 WIFE @I290@
+1 CHIL @I291@
+1 CHIL @I292@
+0 @F211@ FAM
+1 REFN F211
+1 HUSB @I254@
+1 CHIL @I293@
+0 @F212@ FAM
+1 REFN F212
+1 HUSB @I11@
+1 WIFE @I293@
+1 CHIL @I294@
+0 @F213@ FAM
+1 REFN F213
+1 HUSB @I11@
+1 WIFE @I295@
+1 CHIL @I296@
+1 CHIL @I297@
+1 CHIL @I298@
+0 @F214@ FAM
+1 REFN F214
+1 HUSB @I11@
+1 WIFE @I299@
+1 CHIL @I300@
+1 CHIL @I301@
+0 @F215@ FAM
+1 REFN F215
+1 HUSB @I236@
+1 CHIL @I302@
+1 CHIL @I333@
+0 @F216@ FAM
+1 REFN F216
+1 HUSB @I12@
+1 WIFE @I302@
+1 CHIL @I303@
+1 CHIL @I304@
+1 CHIL @I14@
+0 @F217@ FAM
+1 REFN F217
+1 HUSB @I276@
+1 CHIL @I305@
+0 @F218@ FAM
+1 REFN F218
+1 HUSB @I300@
+1 CHIL @I318@
+0 @F219@ FAM
+1 REFN F219
+1 HUSB @I12@
+1 WIFE @I318@
+1 CHIL @I319@
+0 @F220@ FAM
+1 REFN F220
+1 HUSB @I12@
+1 WIFE @I320@
+1 CHIL @I321@
+1 CHIL @I322@
+0 @F221@ FAM
+1 REFN F221
+1 HUSB @I12@
+1 WIFE @I323@
+1 CHIL @I324@
+0 @F222@ FAM
+1 REFN F222
+1 HUSB @I12@
+1 WIFE @I325@
+1 CHIL @I326@
+0 @F223@ FAM
+1 REFN F223
+1 HUSB @I12@
+1 WIFE @I327@
+1 CHIL @I328@
+1 CHIL @I329@
+1 CHIL @I330@
+0 @F224@ FAM
+1 REFN F224
+1 HUSB @I12@
+1 WIFE @I331@
+1 CHIL @I332@
+0 @F225@ FAM
+1 REFN F225
+1 HUSB @I12@
+1 WIFE @I333@
+1 CHIL @I334@
+1 CHIL @I335@
+0 @F226@ FAM
+1 REFN F226
+1 HUSB @I13@
+1 WIFE @I336@
+1 CHIL @I337@
+0 @F227@ FAM
+1 REFN F227
+1 HUSB @I14@
+1 WIFE @I341@
+1 CHIL @I342@
+1 CHIL @I343@
+0 @F228@ FAM
+1 REFN F228
+1 HUSB @I14@
+1 WIFE @I344@
+1 CHIL @I345@
+0 @F229@ FAM
+1 REFN F229
+1 HUSB @I14@
+1 WIFE @I347@
+1 CHIL @I348@
+0 @F230@ FAM
+1 REFN F230
+1 HUSB @I14@
+1 CHIL @I349@
+0 @F231@ FAM
+1 REFN F231
+1 HUSB @I349@
+1 CHIL @I350@
+0 @F232@ FAM
+1 REFN F232
+1 HUSB @I264@
+1 WIFE @I265@
+1 CHIL @I351@
+0 @F233@ FAM
+1 REFN F233
+1 HUSB @I335@
+1 CHIL @I352@
+0 @F234@ FAM
+1 REFN F234
+1 HUSB @I15@
+1 WIFE @I352@
+1 CHIL @I353@
+1 CHIL @I354@
+0 @F235@ FAM
+1 REFN F235
+1 HUSB @I15@
+1 WIFE @I355@
+1 CHIL @I356@
+0 @F236@ FAM
+1 REFN F236
+1 HUSB @I306@
+1 CHIL @I357@
+0 @F237@ FAM
+1 REFN F237
+1 HUSB @I357@
+1 CHIL @I358@
+1 CHIL @I361@
+1 CHIL @I367@
+0 @F238@ FAM
+1 REFN F238
+1 HUSB @I16@
+1 WIFE @I361@
+1 CHIL @I362@
+1 CHIL @I363@
+1 CHIL @I364@
+1 CHIL @I365@
+1 CHIL @I366@
+0 @F239@ FAM
+1 REFN F239
+1 HUSB @I16@
+1 WIFE @I367@
+1 CHIL @I368@
+1 CHIL @I369@
+1 CHIL @I370@
+1 CHIL @I371@
+0 @F240@ FAM
+1 REFN F240
+1 HUSB @I16@
+1 WIFE @I372@
+1 CHIL @I373@
+1 CHIL @I374@
+1 CHIL @I375@
+0 @F241@ FAM
+1 REFN F241
+1 HUSB @I16@
+1 WIFE @I376@
+1 CHIL @I377@
+0 @F242@ FAM
+1 REFN F242
+1 HUSB @I350@
+1 CHIL @I378@
+0 @F243@ FAM
+1 REFN F243
+1 HUSB @I16@
+1 WIFE @I379@
+1 CHIL @I380@
+0 @F244@ FAM
+1 REFN F244
+1 HUSB @I16@
+1 WIFE @I381@
+1 CHIL @I382@
+1 CHIL @I383@
+0 @F245@ FAM
+1 REFN F245
+1 HUSB @I16@
+1 WIFE @I378@
+1 CHIL @I27@
+0 @F246@ FAM
+1 REFN F246
+1 HUSB @I11@
+1 WIFE @I289@
+0 @F247@ FAM
+1 REFN F247
+1 HUSB @I14@
+1 WIFE @I346@
+0 @F248@ FAM
+1 REFN F248
+1 HUSB @I16@
+1 WIFE @I384@
+0 @F249@ FAM
+1 REFN F249
+1 HUSB @I17@
+1 WIFE @I374@
+0 @F250@ FAM
+1 REFN F250
+1 HUSB @I17@
+1 WIFE @I377@
+0 @F251@ FAM
+1 REFN F251
+1 HUSB @I380@
+1 WIFE @I375@
+0 @F252@ FAM
+1 REFN F252
+1 HUSB @I360@
+1 WIFE @I369@
+0 @S2@ SOUR
+1 TITL English Wikipedia
+1 PUBL https://en.wikipedia.org
+1 NOTE Read on 30 December 2026.
+0 @S3@ SOUR
+1 TITL Wikidata
+1 PUBL https://www.wikidata.org
+1 NOTE Read on 30 December 2026.
+0 @S4@ SOUR
+1 TITL Japanese Wikipedia
+1 PUBL https://ja.wikipedia.org
+1 NOTE Read on 30 December 2026.
+0 @S5@ SOUR
+1 TITL Imperial Household Agency list of tombs, as given on Japanese Wikipedia
+1 PUBL https://www.kunaicho.go.jp/ryobo/
+1 NOTE Read on 30 December 2026.
+0 @S6@ SOUR
+1 TITL Nihon Shoki, finished in 720. Text on Chinese Wikisource
+1 PUBL https://zh.wikisource.org/wiki/日本書紀
+1 NOTE Read on 30 December 2026.
+0 @S7@ SOUR
+1 TITL Kojiki, finished in 712. As given on Japanese Wikipedia
+1 PUBL https://ja.wikipedia.org/wiki/古事記
+1 NOTE Read on 30 December 2026.
 0 TRLR
