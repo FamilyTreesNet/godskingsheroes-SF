@@ -8,7 +8,7 @@
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
 1 CHAR UTF-8
-1 NOTE Compiled by Doug White, 3 March 1995. Revised in December 2026.
+1 NOTE Compiled by Doug White. Revised in December 2026.
 2 CONT More about the sources is in Japanese+Imperial+Family.md.
 0 @S1@ SUBM
 1 NAME Doug White
@@ -3825,8 +3825,11 @@
 0 @I196@ INDI
 1 NAME Amaterasu
 1 SEX F
+1 BIRT
+2 DATE INT 860 B.C. (860 BC or before)
 1 FAMS @F176@
 1 NOTE A deity, or a child of deities, in the old chronicles.
+1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Amaterasu
 1 SOUR @S4@
@@ -3836,9 +3839,12 @@
 0 @I197@ INDI
 1 NAME Ame no Oshihomimi
 1 SEX M
+1 BIRT
+2 DATE INT 830 B.C. (830 BC or before)
 1 FAMC @F176@
 1 FAMS @F177@
 1 NOTE A deity, or a child of deities, in the old chronicles.
+1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Ame-no-oshihomimi
 1 SOUR @S4@
@@ -3848,12 +3854,15 @@
 0 @I198@ INDI
 1 NAME Ninigi
 1 SEX M
+1 BIRT
+2 DATE INT 800 B.C. (800 BC or before)
 1 BURI
 2 PLAC E no misasagi, Satsumasendai, Kagoshima, Japan
 2 SOUR @S5@
 1 FAMC @F177@
 1 FAMS @F178@
 1 NOTE A deity, or a child of deities, in the old chronicles.
+1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Ninigi-no-Mikoto
 1 SOUR @S4@
@@ -3863,8 +3872,11 @@
 0 @I199@ INDI
 1 NAME Konohanasakuya-hime
 1 SEX F
+1 BIRT
+2 DATE INT 800 B.C. (800 BC or before)
 1 FAMS @F178@
 1 NOTE A deity, or a child of deities, in the old chronicles. Daughter of the mountain god Ōyamatsumi.
+1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Konohanasakuya-hime
 1 SOUR @S4@
@@ -3874,8 +3886,11 @@
 0 @I200@ INDI
 1 NAME Hoderi
 1 SEX M
+1 BIRT
+2 DATE INT 770 B.C. (770 BC or before)
 1 FAMC @F178@
 1 NOTE A deity, or a child of deities, in the old chronicles. In other versions his name is Hosuseri. The Hayato people of southern Kyushu are said to descend from him.
+1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Hoderi
 1 SOUR @S4@
@@ -3885,12 +3900,15 @@
 0 @I201@ INDI
 1 NAME Hoori
 1 SEX M
+1 BIRT
+2 DATE INT 770 B.C. (770 BC or before)
 1 BURI
 2 PLAC Takaya no yama no e no misasagi, Kirishima, Kagoshima, Japan
 2 SOUR @S5@
 1 FAMC @F178@
 1 FAMS @F179@
 1 NOTE A deity, or a child of deities, in the old chronicles.
+1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Hoori
 1 SOUR @S4@
@@ -3900,8 +3918,11 @@
 0 @I202@ INDI
 1 NAME Toyotama-hime
 1 SEX F
+1 BIRT
+2 DATE INT 770 B.C. (770 BC or before)
 1 FAMS @F179@
 1 NOTE A deity, or a child of deities, in the old chronicles. Daughter of the sea god Watatsumi, and sister of Tamayori-hime.
+1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Toyotama-hime
 1 SOUR @S4@
@@ -3911,12 +3932,15 @@
 0 @I203@ INDI
 1 NAME Ugayafukiaezu
 1 SEX M
+1 BIRT
+2 DATE INT 740 B.C. (740 BC or before)
 1 BURI
 2 PLAC Ahira no yama no e no misasagi, Kanoya, Kagoshima, Japan
 2 SOUR @S5@
 1 FAMC @F179@
 1 FAMS @F180@
 1 NOTE A deity, or a child of deities, in the old chronicles.
+1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S6@
 2 PAGE Volume 3
 1 SOUR @S2@
@@ -3928,8 +3952,11 @@
 0 @I204@ INDI
 1 NAME Tamayori-hime
 1 SEX F
+1 BIRT
+2 DATE INT 740 B.C. (740 BC or before)
 1 FAMS @F180@
 1 NOTE A deity, or a child of deities, in the old chronicles. Daughter of the sea god Watatsumi, and sister of Toyotama-hime.
+1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S6@
 2 PAGE Volume 3
 1 SOUR @S2@
