@@ -15,7 +15,8 @@ The line of emperors now goes back past 1. Jimmu to Amaterasu, the goddess of th
 
 - **The years** are births. Jimmu's is the traditional one. The earlier ones are our estimates, counting back 30 years for each generation from his birth, only to show where these people belong in time. No source gives them, so the family file has them as "860 BC or before", with a note on each person. The Nihon Shoki counts far longer: in its [volume 3](https://zh.wikisource.org/wiki/日本書紀/卷第三), Jimmu says that more than 1,792,470 years have passed since his ancestor came down from heaven.
 - **Fighting with the sun:** the Nihon Shoki says Jimmu lost a battle while facing east, into the sun. He then went around to the other coast, and attacked toward the west with the sun behind him.
-- **His brothers** Itsuse <!-- I205 --> (died 663 BC by the traditional count), Inahi <!-- I206 --> and Mikeirino <!-- I207 --> were added too.
+- **Her father and brothers:** in the Kojiki, Amaterasu was born from the left eye of her father, Izanagi <!-- I385 --> (890 BC), when he washed in a river. Her brothers Tsukuyomi <!-- I386 --> (860 BC), the god of the moon, and Susanoo <!-- I387 --> (860 BC), the god of storms, came from his right eye and his nose. Izanagi gave her a necklace of jewels and [Takamagahara](https://en.wikipedia.org/wiki/Takamagahara), the high heaven, to rule. His wife, Izanami <!-- I388 --> (890 BC), had already died.
+- **Jimmu's brothers** Itsuse <!-- I205 --> (died 663 BC by the traditional count), Inahi <!-- I206 --> and Mikeirino <!-- I207 --> were added too.
 - **The mirror:** [Yata no Kagami](https://en.wikipedia.org/wiki/Yata_no_Kagami), the bronze mirror among the three treasures, stands for Amaterasu. The table below has the people in its story, and the family file has a note and a picture for each of them. The picture is an [artist's impression](https://commons.wikimedia.org/wiki/File:Yata_no_Kagami,_artist_impression.png) from Wikimedia Commons, in the public domain, since the public can't see the mirror.
 - **Legend, not history:** the people before Jimmu are gods or children of gods, and no evidence has been found that Jimmu himself existed. Jimmu's own dates are traditional.
 
@@ -28,7 +29,7 @@ The line of emperors now goes back past 1. Jimmu to Amaterasu, the goddess of th
 | 10. Sujin <!-- I10 --> | Was afraid to keep it in the palace after a series of plagues, and entrusted it to his daughter |
 | Toyosukiiri-hime <!-- I274 --> | Took it to the village of Kasanui |
 | 11. Suinin <!-- I11 --> | Had his daughter find it a lasting home |
-| Yamato-hime <!-- I284 --> | Took it from place to place until Amaterasu chose Ise, where it is said to be kept today |
+| Yamatohime-no-mikoto <!-- I284 --> | Took it from place to place until Amaterasu chose Ise, where it is said to be kept today |
 
 # Initial Tree Updates - Dates and locations added
 
@@ -38,21 +39,21 @@ The line of emperors now goes back past 1. Jimmu to Amaterasu, the goddess of th
 
 | | Prior file | This file |
 |---|---|---|
-| People | 186 | 383 |
-| Birth dates | 0 | 195 |
+| People | 186 | 387 |
+| Birth dates | 0 | 199 |
 | Death dates | 0 | 193 |
 | Burial places | 0 | 182 |
 | Marriage dates | 0 | 8 |
 | Sources for each person | none | Wikipedia articles, Wikidata numbers and the chronicles |
 | Character set | ANSEL in name, but with accented letters lost | UTF-8 |
 
-Everyone from the prior file keeps the same record number in the family file, so links to them still work, apart from Akiko<!-- I78 -->, who was in it twice. <!-- New people are I187 to I384, with their families from F168. -->
+Everyone from the prior file keeps the same record number in the family file, so links to them still work, apart from Akiko<!-- I78 -->, who was in it twice. <!-- New people are I187 to I388, with their families from F168. -->
 
 **Age of the prior file:** its header says 3 March 1995, but that can't be when it was finished. It includes Aiko, Princess Toshi<!-- I172 -->, who was born on 1 December 2001. It was uploaded to [SourceForge](https://sourceforge.net/projects/godskingsheroes/) on 6 October 2009, so it was finished between those two dates.
 
 ## Sources
 
-Everything was read on 30 December 2026.
+Everything was read on 30 December 2026, or for Izanagi, Izanami, Tsukuyomi and Susanoo on 31 December.
 
 - **English Wikipedia:** each person's article, and the [list of emperors](https://en.wikipedia.org/wiki/List_of_emperors_of_Japan) for the reigns.
 - **Wikidata:** each person's dates, parents and partners.
@@ -125,7 +126,7 @@ Only people needed to make a corrected link, or to finish the present family.
 
 ### The families of emperors 1 to 15
 
-189 people<!-- I196 to I384 -->: the wives and children that the two oldest chronicles give for each emperor, the brothers and parents of Jimmu, his line back to the sun goddess Amaterasu, the family of Yamato Takeru, and the relatives who link them. The Nihon Shoki comes first. 28 people are named only in the Kojiki, and their notes say so.
+193 people<!-- I196 to I388 -->: the wives and children that the two oldest chronicles give for each emperor, the brothers and parents of Jimmu, his line back to the sun goddess Amaterasu, her father, his wife and her brothers, the family of Yamato Takeru, and the relatives who link them. The Nihon Shoki comes first. 28 people are named only in the Kojiki, and their notes say so.
 
 In this table, a wife is followed by her children in parentheses. Emperors are in bold.
 
@@ -141,7 +142,7 @@ In this table, a wife is followed by her children in parentheses. Emperors are i
 | 8. Kōgen | Utsushikome (Ōhiko, **9. Kaika**, Sukunahiko Okokoro, Yamato Toto-hime); Ikagashikome (Hikofutsuoshi no Makoto); Haniyasu-hime (Takehaniyasuhiko) |
 | 9. Kaika | Ikagashikome (**10. Sujin**, Mimatsu-hime); Taniwa no Takano-hime (Hikoyumusumi); Hahatsu-hime (Hikoimasu); Washi-hime (Taketoyohazurawake) |
 | 10. Sujin | Mimaki-hime (**11. Suinin**, Hikoisachi, Kunikata-hime, Chichitsukuyamato-hime, Yamatohiko, Ikatsuruhiko); Tōtsu Ayume Maguwashi-hime (Toyokiirihiko, Toyosukiiri-hime); Owari no Ōama-hime (Yasakairihiko, Nunakiiri-hime, Tōchiniiri-hime, Ōirīki) |
-| 11. Suinin | Hibasu-hime (Inishikiirihiko, **12. Keikō**, Ōnakatsu-hime, Yamato-hime, Wakakiniirihiko); Saho-hime (Homutsuwake); Nubataniiri-hime (Nuteshiwake, Ikatarashi-hime); Azaminiiri-hime (Ikohayawake, Wakaasatsu-hime); Kaguya-hime (Onabe); Karihatatobe (Ochiwake, Ikatarashihiko, Itakeruwake); Kanihatatobe (Iwatsukuwake, Futajiiri-hime); Matono-hime |
+| 11. Suinin | Hibasu-hime (Inishikiirihiko, **12. Keikō**, Ōnakatsu-hime, Yamatohime-no-mikoto, Wakakiniirihiko); Saho-hime (Homutsuwake); Nubataniiri-hime (Nuteshiwake, Ikatarashi-hime); Azaminiiri-hime (Ikohayawake, Wakaasatsu-hime); Kaguya-hime (Onabe); Karihatatobe (Ochiwake, Ikatarashihiko, Itakeruwake); Kanihatatobe (Iwatsukuwake, Futajiiri-hime); Matono-hime |
 | 12. Keikō | Yasakairi-hime (**13. Seimu**, Iokiirihiko, Oshinowake, Wakayamatoneko, Ōsuwake, Nunoshi-hime, Nunaki-hime, Iokiiri-hime, Kagoyori-hime, Isakiirihiko, Kibi no Ehiko, Takakiiri-hime, Oto-hime); Harima no Inabi no Ōiratsume (Kushitsunowake, Ōusu, Yamato Takeru); Mizuha no Iratsume (Iono); Ikawa-hime (Kamukushi, Inaseirihiko); Takada-hime (Takekunikoriwake); Himuka no Kaminaga Ōtane (Himuka no Sotsuhiko); So no Take-hime (Kunichiwake, Kunisewake, Toyotowake); Himuka no Mihakashi-bime (Toyokuniwake); Inabi no Wakairatsume (Mawaka, Hikohito no Ōe) |
 | 13. Seimu | Ototakara no Iratsume (Wakanuke) |
 | Yamato Takeru | Futajiiri-hime (Inayoriwake, **14. Chūai**, Nunoshiiri-hime, Wakatake); Kibi no Anato no Take-hime (Takekaiko, Tōkiwake); Ototachibana-hime (Wakatakehiko no Ō); Yamashiro no Kukumamori-hime (Ashikami no Kamamiwake); Not named (Okinagatawake); Miyazu-hime |
@@ -152,7 +153,11 @@ The others link these families, or lead up to them:
 
 | Person | Father | Mother |
 |---|---|---|
-| Amaterasu <!-- I196 --> |  |  |
+| Izanagi <!-- I385 --> |  |  |
+| Izanami <!-- I388 --> |  |  |
+| Amaterasu <!-- I196 --> | Izanagi |  |
+| Tsukuyomi <!-- I386 --> | Izanagi |  |
+| Susanoo <!-- I387 --> | Izanagi |  |
 | Ame no Oshihomimi <!-- I197 --> |  | Amaterasu |
 | Ninigi <!-- I198 --> | Ame no Oshihomimi |  |
 | Konohanasakuya-hime <!-- I199 --> |  |  |
@@ -207,6 +212,7 @@ The others link these families, or lead up to them:
 
 Choices made where the chronicles differ:
 
+- **Izanagi's children:** the Kojiki has Amaterasu, Tsukuyomi and Susanoo born from him alone, after his wife Izanami died, and the file follows it, so she is linked as his wife but not as their mother. In the main text of the Nihon Shoki, she is their mother.
 - **Empresses 2 to 7:** the Nihon Shoki also gives other names for these empresses, from other versions of the story. The file has the ones in its main text.
 - **Jingū** is a descendant of 9. Kaika in both. The Nihon Shoki makes her his great-granddaughter, without naming everyone between them. The Kojiki names them, and has two more generations, which the file follows.
 - **Suinin's empress Hibasu-hime** is a daughter of Tanba no Michinushi, whose father is Hikoimasu in the main text and Hikoyumusumi in another version.

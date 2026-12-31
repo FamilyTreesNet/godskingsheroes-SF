@@ -1,7 +1,7 @@
 0 HEAD
 1 SOUR GODSKINGSHEROES
 2 NAME Godskingsheroes
-1 DATE 30 DEC 2026
+1 DATE 31 DEC 2026
 1 SUBM @S1@
 1 FILE Japanese+Imperial+Family.ged
 1 GEDC
@@ -233,8 +233,8 @@
 1 FAMS @F205@
 1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
 1 NOTE The sacred mirror Yata no Kagami, which stands for Amaterasu, was kept in the palace until his reign. After a series of plagues he was afraid to hav
-2 CONC e such a power so near, and entrusted the mirror to his daughter Toyosukiiri-hime, who took it to the village of Kasanui.
-2 CONT https://en.wikipedia.org/wiki/Yata_no_Kagami
+2 CONC e such a power so near, and entrusted the mirror to his daughter Toyosukiiri-hime, who took it to the village of Kasanui. https://en.wikipedia.org/wik
+2 CONC i/Yata_no_Kagami https://grokipedia.com/page/Yata_no_Kagami
 1 SOUR @S2@
 2 PAGE Emperor Sujin
 1 SOUR @S2@
@@ -266,9 +266,8 @@
 1 FAMS @F214@
 1 FAMS @F246@
 1 NOTE Traditional dates, worked out from the reigns and ages in old chronicles such as the Nihon Shoki. They are not historical evidence.
-1 NOTE He had his daughter Yamato-hime find a lasting home for Amaterasu, whom the sacred mirror Yata no Kagami stands for. She chose Ise, where the mirror i
-2 CONC s said to be kept today.
-2 CONT https://en.wikipedia.org/wiki/Yata_no_Kagami
+1 NOTE He had his daughter Yamatohime-no-mikoto find a lasting home for Amaterasu, whom the sacred mirror Yata no Kagami stands for. She chose Ise, where the mirror is said to be kept today. h
+2 CONC ttps://en.wikipedia.org/wiki/Yata_no_Kagami https://grokipedia.com/page/Yata_no_Kagami
 1 SOUR @S2@
 2 PAGE Emperor Suinin
 1 SOUR @S2@
@@ -3839,13 +3838,17 @@
 1 SEX F
 1 BIRT
 2 DATE INT 860 B.C. (860 BC or before)
+1 FAMC @F253@
 1 FAMS @F176@
-1 NOTE A deity, or a child of deities, in the old chronicles.
+1 NOTE A child of deities in the old chronicles.
+1 NOTE In the Kojiki, she was born from the left eye of her father, Izanagi. He gave her his necklace of jewels, and Takamagahara, the high heaven where th
+2 CONC e gods live, to rule. https://en.wikipedia.org/wiki/Takamagahara https://grokipedia.com/page/Takamagahara
 1 NOTE The sacred bronze mirror Yata no Kagami stands for her. In the chronicles, the other gods held it up to draw her out of the cave she was hiding in, an
 2 CONC d she later gave it to her grandson Ninigi, to honor as herself. It's one of the three treasures of the imperial house, and is said to be kept at he
-2 CONC r shrine in Ise, where the public can't see it.
-2 CONT https://en.wikipedia.org/wiki/Yata_no_Kagami
+2 CONC r shrine in Ise, where the public can't see it. https://en.wikipedia.org/wiki/Yata_no_Kagami https://grokipedia.com/page/Yata_no_Kagami
 1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
+1 SOUR @S7@
+2 PAGE Age of the gods
 1 SOUR @S2@
 2 PAGE Amaterasu
 1 SOUR @S2@
@@ -3862,7 +3865,7 @@
 2 DATE INT 830 B.C. (830 BC or before)
 1 FAMC @F176@
 1 FAMS @F177@
-1 NOTE A deity, or a child of deities, in the old chronicles.
+1 NOTE A child of deities in the old chronicles.
 1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Ame-no-oshihomimi
@@ -3880,10 +3883,10 @@
 2 SOUR @S5@
 1 FAMC @F177@
 1 FAMS @F178@
-1 NOTE A deity, or a child of deities, in the old chronicles.
+1 NOTE A child of deities in the old chronicles.
 1 NOTE Amaterasu gave him the sacred bronze mirror Yata no Kagami, with a jewel and a sword, when he came down from heaven to rule. She told him to honor th
-2 CONC e mirror as herself. The three became the treasures of the imperial house.
-2 CONT https://en.wikipedia.org/wiki/Yata_no_Kagami
+2 CONC e mirror as herself. The three became the treasures of the imperial house. https://en.wikipedia.org/wiki/Yata_no_Kagami https://grokipedia.com/page/Ya
+2 CONC ta_no_Kagami
 1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Ninigi-no-Mikoto
@@ -3900,7 +3903,7 @@
 1 BIRT
 2 DATE INT 800 B.C. (800 BC or before)
 1 FAMS @F178@
-1 NOTE A deity, or a child of deities, in the old chronicles. Daughter of the mountain god Ōyamatsumi.
+1 NOTE A child of deities in the old chronicles. Daughter of the mountain god Ōyamatsumi.
 1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Konohanasakuya-hime
@@ -3914,7 +3917,7 @@
 1 BIRT
 2 DATE INT 770 B.C. (770 BC or before)
 1 FAMC @F178@
-1 NOTE A deity, or a child of deities, in the old chronicles. In other versions his name is Hosuseri. The Hayato people of southern Kyushu are said to descend from him.
+1 NOTE A child of deities in the old chronicles. In other versions his name is Hosuseri. The Hayato people of southern Kyushu are said to descend from him.
 1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Hoderi
@@ -3932,7 +3935,7 @@
 2 SOUR @S5@
 1 FAMC @F178@
 1 FAMS @F179@
-1 NOTE A deity, or a child of deities, in the old chronicles.
+1 NOTE A child of deities in the old chronicles.
 1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Hoori
@@ -3946,7 +3949,7 @@
 1 BIRT
 2 DATE INT 770 B.C. (770 BC or before)
 1 FAMS @F179@
-1 NOTE A deity, or a child of deities, in the old chronicles. Daughter of the sea god Watatsumi, and sister of Tamayori-hime.
+1 NOTE A child of deities in the old chronicles. Daughter of the sea god Watatsumi, and sister of Tamayori-hime.
 1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S2@
 2 PAGE Toyotama-hime
@@ -3964,7 +3967,7 @@
 2 SOUR @S5@
 1 FAMC @F179@
 1 FAMS @F180@
-1 NOTE A deity, or a child of deities, in the old chronicles.
+1 NOTE A child of deities in the old chronicles.
 1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S6@
 2 PAGE Volume 3
@@ -3980,7 +3983,7 @@
 1 BIRT
 2 DATE INT 740 B.C. (740 BC or before)
 1 FAMS @F180@
-1 NOTE A deity, or a child of deities, in the old chronicles. Daughter of the sea god Watatsumi, and sister of Toyotama-hime.
+1 NOTE A child of deities in the old chronicles. Daughter of the sea god Watatsumi, and sister of Toyotama-hime.
 1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
 1 SOUR @S6@
 2 PAGE Volume 3
@@ -4848,8 +4851,7 @@
 1 FAMC @F204@
 1 NOTE The first to serve Amaterasu outside the palace, as the high priestesses of Ise later did.
 1 NOTE Her father, Emperor Sujin, entrusted her with the sacred mirror Yata no Kagami, which stands for Amaterasu. She took it from the palace to the villag
-2 CONC e of Kasanui.
-2 CONT https://en.wikipedia.org/wiki/Yata_no_Kagami
+2 CONC e of Kasanui. https://en.wikipedia.org/wiki/Yata_no_Kagami https://grokipedia.com/page/Yata_no_Kagami
 1 SOUR @S6@
 2 PAGE Volume 5
 1 SOUR @S2@
@@ -4974,20 +4976,24 @@
 1 SOUR @S6@
 2 PAGE Volume 6
 0 @I284@ INDI
-1 NAME Yamato-hime
+1 NAME Yamatohime-no-mikoto
 1 SEX F
 1 DEAT Y
 1 FAMC @F11@
 1 NOTE Said to have founded the Ise Shrine.
 1 NOTE She followed Toyosukiiri-hime in caring for the sacred mirror Yata no Kagami, which stands for Amaterasu, and took it from place to place until Amater
-2 CONC asu chose Ise. The shrine there is said to keep it today.
-2 CONT https://en.wikipedia.org/wiki/Yata_no_Kagami
+2 CONC asu chose Ise. The shrine there is said to keep it today. https://en.wikipedia.org/wiki/Yata_no_Kagami https://grokipedia.com/page/Yata_no_Kagami
+1 NOTE She was likely also Himiko, whose name means "sun child" or "sun daughter", as the historian Naitō Torajirō proposed. Other scholars have proposed other women. Queen Himiko ruled the la
+2 CONC nd of "Yamatai", and Yamatohime-no-mikoto left her home of [Yamato](https://en.wikipedia.org/wiki/Yamato_Province) to establish [Ise Shrine](https://en.wikipedia.org/wiki/Ise_Shrine). h
+2 CONC ttps://en.wikipedia.org/wiki/Himiko https://grokipedia.com/page/Himiko
 1 SOUR @S6@
 2 PAGE Volume 6
 1 SOUR @S2@
 2 PAGE Yamatohime-no-mikoto
 1 SOUR @S2@
 2 PAGE Yata no Kagami
+1 SOUR @S2@
+2 PAGE Himiko
 1 SOUR @S4@
 2 PAGE 倭姫命
 1 SOUR @S3@
@@ -5981,6 +5987,95 @@
 2 PAGE Volume 10
 1 SOUR @S3@
 2 PAGE Q108043809
+0 @I385@ INDI
+1 NAME Izanagi
+1 SEX M
+1 BIRT
+2 DATE INT 890 B.C. (890 BC or before)
+1 FAMS @F254@
+1 FAMS @F253@
+1 NOTE A creator deity in the old chronicles. With his wife Izanami he made the islands of Japan and many of the gods.
+1 NOTE In the Kojiki, he washed in a river after he came back from the land of the dead. Amaterasu was born from his left eye, Tsukuyomi from his right eye a
+2 CONC nd Susanoo from his nose. He gave them the high heaven, the night and the seas to rule. https://en.wikipedia.org/wiki/Izanagi https://grokipedia.com/p
+2 CONC age/Izanagi
+1 NOTE The main text of the Nihon Shoki makes Izanami the mother of the three. The Kojiki, which this file follows here, has them born from Izanagi alone, af
+2 CONC ter her death.
+1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
+1 SOUR @S7@
+2 PAGE Age of the gods
+1 SOUR @S6@
+2 PAGE Volume 1
+1 SOUR @S2@
+2 PAGE Izanagi
+1 SOUR @S4@
+2 PAGE イザナギ
+1 SOUR @S3@
+2 PAGE Q813858
+0 @I386@ INDI
+1 NAME Tsukuyomi
+1 SEX M
+1 BIRT
+2 DATE INT 860 B.C. (860 BC or before)
+1 FAMC @F253@
+1 NOTE The god of the moon in the old chronicles, and brother of Amaterasu and Susanoo.
+1 NOTE In the Kojiki, he was born from the right eye of his father, Izanagi, who gave him the night to rule. https://en.wikipedia.org/wiki/Tsukuyomi-no-Mikot
+2 CONC o
+1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
+1 SOUR @S7@
+2 PAGE Age of the gods
+1 SOUR @S6@
+2 PAGE Volume 1
+1 SOUR @S2@
+2 PAGE Tsukuyomi-no-Mikoto
+1 SOUR @S4@
+2 PAGE ツクヨミ
+1 SOUR @S3@
+2 PAGE Q595520
+0 @I387@ INDI
+1 NAME Susanoo
+1 SEX M
+1 BIRT
+2 DATE INT 860 B.C. (860 BC or before)
+1 FAMC @F253@
+1 NOTE The god of storms and the sea in the old chronicles, and younger brother of Amaterasu and Tsukuyomi.
+1 NOTE In the Kojiki, he was born from the nose of his father, Izanagi, who gave him the seas to rule. He wept for his mother instead, and Izanagi sent him a
+2 CONC way.
+1 NOTE His rage in heaven drove Amaterasu to hide in a cave, which left the world dark. The other gods drew her out and banished him. https://en.wikipedia.or
+2 CONC g/wiki/Susanoo-no-Mikoto
+1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
+1 SOUR @S7@
+2 PAGE Age of the gods
+1 SOUR @S6@
+2 PAGE Volume 1
+1 SOUR @S2@
+2 PAGE Susanoo-no-Mikoto
+1 SOUR @S4@
+2 PAGE スサノオ
+1 SOUR @S3@
+2 PAGE Q272993
+0 @I388@ INDI
+1 NAME Izanami
+1 SEX F
+1 BIRT
+2 DATE INT 890 B.C. (890 BC or before)
+1 DEAT Y
+1 FAMS @F254@
+1 NOTE A creator deity in the old chronicles. With her husband Izanagi she made the islands of Japan and many of the gods.
+1 NOTE In the Kojiki, she died giving birth to the god of fire. Izanagi went to the land of the dead to bring her back, but fled when he saw what she had bec
+2 CONC ome. https://en.wikipedia.org/wiki/Izanami https://grokipedia.com/page/Izanami
+1 NOTE The main text of the Nihon Shoki makes her the mother of Amaterasu, Tsukuyomi and Susanoo. The Kojiki, which this file follows here, has them born fro
+2 CONC m Izanagi alone, after her death.
+1 NOTE No source gives a date of birth. The year is an estimate, counting back 30 years for each generation from Jimmu's traditional birth in 711 BC.
+1 SOUR @S7@
+2 PAGE Age of the gods
+1 SOUR @S6@
+2 PAGE Volume 1
+1 SOUR @S2@
+2 PAGE Izanami
+1 SOUR @S4@
+2 PAGE イザナミ
+1 SOUR @S3@
+2 PAGE Q682306
 0 @F1@ FAM
 1 REFN F1
 1 HUSB @I1@
@@ -7039,6 +7134,16 @@
 1 REFN F252
 1 HUSB @I360@
 1 WIFE @I369@
+0 @F253@ FAM
+1 REFN F253
+1 HUSB @I385@
+1 CHIL @I196@
+1 CHIL @I386@
+1 CHIL @I387@
+0 @F254@ FAM
+1 REFN F254
+1 HUSB @I385@
+1 WIFE @I388@
 0 @S2@ SOUR
 1 TITL English Wikipedia
 1 PUBL https://en.wikipedia.org
